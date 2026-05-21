@@ -1066,7 +1066,7 @@
     const rightColLeft = rcRect.left - cvRect.left;
     const wrapRight = wrRect.right - cvRect.left;
     const x0 = rightColLeft + 12;
-    const x1 = Math.max(x0 + 240, wrapRight - 56);
+    const x1 = Math.max(x0 + 240, wrapRight - 56, W - 80);
     // Plot starts just below the stat-row so curves + gridlines never collide
     // with the header/pills/KPIs; keeps it a flat band in the lower area.
     const statBottom = statRow ? (statRow.getBoundingClientRect().bottom - cvRect.top) : H * 0.44;
