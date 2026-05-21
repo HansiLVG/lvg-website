@@ -175,7 +175,7 @@
   .hero h1 {
     font-family: var(--serif);
     font-weight: 400;
-    font-size: clamp(54px, 6.4vw, 88px);
+    font-size: clamp(54px, 6.4vw, 130px);
     line-height: 1.02;
     letter-spacing: -0.018em;
     color: var(--ink);
@@ -189,7 +189,7 @@
   .hero-sub {
     font-family: var(--sans);
     font-weight: 300;
-    font-size: 17px;
+    font-size: clamp(17px, 1.1vw, 22px);
     line-height: 1.6;
     max-width: 42ch;
     color: var(--ink-muted);
@@ -250,7 +250,7 @@
   .trust-row .stat { display: flex; flex-direction: column; gap: 2px; }
   .trust-row .stat .num {
     font-family: var(--serif);
-    font-size: 28px;
+    font-size: clamp(28px, 2vw, 42px);
     line-height: 1;
     color: var(--ink);
     letter-spacing: -0.01em;
@@ -385,7 +385,7 @@
     align-items: baseline;
     gap: 4px;
     font-family: var(--serif);
-    font-size: 26px;
+    font-size: clamp(26px, 1.7vw, 36px);
     line-height: 1;
     color: var(--ink);
     letter-spacing: -0.015em;
@@ -1406,9 +1406,17 @@
     el.style.setProperty('--metric-color', state.displayColor[k]);
     const rect = hero.getBoundingClientRect();
     const cvRect = canvas.getBoundingClientRect();
-    el.style.left = (cvRect.left - rect.left + px) + 'px';
+    const rawLeft = cvRect.left - rect.left + px;
+    el.style.left = rawLeft + 'px';
     el.style.top  = (cvRect.top - rect.top + py - 18) + 'px';
     chipsLyr.appendChild(el);
+    // Clamp after DOM insert so we can measure the rendered width.
+    // Chip is centered at el.style.left via CSS translate(-50%,-50%).
+    // Ensure neither edge crosses the plot boundary.
+    const halfW = el.offsetWidth / 2;
+    const base  = cvRect.left - rect.left;
+    const clampedLeft = Math.max(base + b.x0 + halfW, Math.min(base + b.x1 - halfW, rawLeft));
+    el.style.left = clampedLeft + 'px';
     requestAnimationFrame(() => {
       el.style.transition = 'opacity 0.5s ease, transform 5.6s linear';
       el.style.opacity = 0.78;
