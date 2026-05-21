@@ -72,7 +72,7 @@
   /* ── Hero shell ───────────────────────────────────────────── */
   .hero {
     position: relative;
-    min-height: 100vh;
+    min-height: min(100vh, 1100px);
     display: flex;
     align-items: center;
     padding: 60px 0 60px;
@@ -815,6 +815,8 @@
    ═════════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
+  // ?pause freezes animation after one complete frame — for screenshots.
+  const STATIC = new URLSearchParams(location.search).has('pause');
 
   /* ── Dataset (Mai 2025 – Apr 2026) ───────────────────────── */
   const MONTHS  = ['Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez', 'Jan', 'Feb', 'Mär', 'Apr'];
@@ -1613,8 +1615,15 @@
   syncStatRowUI();
   new ResizeObserver(() => resize()).observe(hero);
   resize();
-  state.drawStart = 0;
-  raf = requestAnimationFrame(tick);
+  if (STATIC) {
+    // Render one fully-drawn frame then stop — no ongoing RAF.
+    state.drawDur = 0;
+    state.drawStart = performance.now() - 99999;
+    render(performance.now());
+  } else {
+    state.drawStart = 0;
+    raf = requestAnimationFrame(tick);
+  }
 
 })();
 </script>
