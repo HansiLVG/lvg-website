@@ -23,7 +23,6 @@
 <meta name="twitter:description" content="Amazon PPC Freelancer aus Berlin. Kampagnen-Management, Account-Audit und Strategie für deinen Amazon Ads Account. Persönlich, transparent, messbar." />
 <meta name="twitter:image" content="https://lvg-ppc.de/assets/hero-background.webp" />
 
-<link rel="preload" href="assets/hero-background.webp" as="image" type="image/webp" />
 <link rel="stylesheet" href="assets/fonts/fonts.css" />
 <style>
   :root {
@@ -44,12 +43,6 @@
     --pad-x: 64px;
     --serif: "Instrument Serif", "Iowan Old Style", "Apple Garamond", Georgia, serif;
     --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-
-    /* Hero — baked-in final values */
-    --hero-right-top: 6vh;
-    --hero-right-offset: -80px;
-    --hero-bg-opacity: 0.64;
-    --hero-scrim: 0.38;
 
     /* Über mich photo mask */
     --ueber-photo-mask: 27%;
@@ -355,39 +348,42 @@
     align-items: center;
     padding: 120px 0 80px;
     overflow: hidden;
+    background: var(--cta-dark);
   }
-  .hero-bg {
-    position: absolute;
-    inset: -8% 0;
-    background-image: url("assets/hero-background.webp");
-    background-size: cover;
-    background-position: center;
-    opacity: var(--hero-bg-opacity, 0.64);
-    z-index: 0;
-    will-change: transform, filter;
-    filter: saturate(1.05) contrast(1.04) blur(2.7px);
-    transition: filter 400ms ease, opacity 250ms ease;
-  }
-  .hero-scrim {
+  #hero-canvas {
     position: absolute;
     inset: 0;
+    width: 100%;
+    height: 100%;
     z-index: 0;
     pointer-events: none;
-    background:
-      linear-gradient(
-        to top,
-        rgba(250,250,250, var(--hero-scrim, 0.38)) 0%,
-        rgba(250,250,250, calc(var(--hero-scrim, 0.38) * 0.78)) 38%,
-        rgba(250,250,250, calc(var(--hero-scrim, 0.38) * 0.30)) 68%,
-        transparent 92%
-      );
   }
-  .hero-vignette {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background: radial-gradient(ellipse at center, transparent 30%, rgba(10,10,10,0.10) 100%);
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .hero .label { color: rgba(250,250,250,0.45); }
+  .hero .tri { border-bottom-color: var(--accent-soft); }
+  .hero h1 { color: var(--paper); }
+  .hero h1 .accent { color: #7dc49a; }
+  .hero .hero-sub { color: rgba(250,250,250,0.68); }
+  .hero .btn-secondary {
+    color: rgba(250,250,250,0.90);
+    border-color: rgba(250,250,250,0.28);
+  }
+  .hero .btn-secondary:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(250,250,250,0.48);
+  }
+  .hero .hero-buttons { justify-content: flex-start; }
+  .hero .scroll-cue { color: rgba(250,250,250,0.50); }
+  .hero .scroll-cue:hover {
+    color: rgba(250,250,250,0.85);
+    transform: translateX(-50%) translateY(2px);
+  }
+  .hero .cue-line {
+    background: linear-gradient(to bottom, rgba(250,250,250,0.04) 0%, rgba(250,250,250,0.25) 100%);
   }
 
   .scroll-cue {
@@ -1319,7 +1315,7 @@
     .section-pad { padding: 80px 0; }
     .hero { padding: 96px 0 72px; align-items: flex-start; }
     .hero-grid { grid-template-columns: 1fr; gap: 36px; }
-    .hero-right { text-align: left; align-items: flex-start; padding-top: 12px; align-self: auto; transform: none; }
+    .hero-left { gap: 18px; }
     .scroll-cue { display: none; }
     .hero-sub { max-width: 100%; }
     .hero-buttons { justify-content: flex-start; }
@@ -1603,9 +1599,7 @@
 
   <!-- ─── HERO ──────────────────────────────────────────── -->
   <section class="hero" id="hero" data-screen-label="Hero">
-    <div class="hero-bg" data-parallax="0.7"></div>
-    <div class="hero-scrim" aria-hidden="true"></div>
-    <div class="hero-vignette"></div>
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <a class="scroll-cue reveal" href="#vertrauen" style="--reveal-delay: 0.50s;" aria-label="Weiter scrollen">
       <span class="cue-line"></span>
       <span>Scrollen</span>
@@ -1613,7 +1607,7 @@
     </a>
     <div class="wrap">
       <div class="hero-grid">
-        <div>
+        <div class="hero-left">
           <div class="reveal" style="--reveal-delay: 0s;">
             <span class="label"><span class="tri"></span>AMAZON PPC SPEZIALIST · BERLIN</span>
           </div>
@@ -1621,8 +1615,6 @@
             Dein ACOS runter.<br />
             Deine Marge <span class="accent">rauf.</span>
           </h1>
-        </div>
-        <div class="hero-right">
           <p class="hero-sub reveal" style="--reveal-delay: 0.20s;">
             Kein Generalist. Keine Agentur. Kein Junior.
             Nur ich, deine Kampagnen und messbare Ergebnisse.
@@ -2459,6 +2451,245 @@
       });
     }
   }
+})();
+</script>
+
+<script>
+/* ── Hero Canvas — PPC Performance Graph ─────────────── */
+(function () {
+  'use strict';
+  const canvas = document.getElementById('hero-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const mob = window.matchMedia('(max-width: 900px)').matches;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let dpr = 1, W = 0, H = 0;
+  function resize() {
+    dpr = window.devicePixelRatio || 1;
+    const r = canvas.getBoundingClientRect();
+    W = r.width; H = r.height;
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.scale(dpr, dpr);
+  }
+
+  const MONTHS = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul'];
+  const AFTER  = [2.1, 2.5, 3.1, 3.8, 4.4, 5.1, 5.8];
+  const BEFORE = [2.1, 2.0, 2.2, 1.9, 2.1, 1.8, 2.0];
+  const MIN_V = 1.3, MAX_V = 6.8;
+
+  function bds() { return { x0: W * 0.22, x1: W * 0.90, y0: H * 0.18, y1: H * 0.78 }; }
+  function pt(i, v, b) {
+    return {
+      x: b.x0 + (i / (MONTHS.length - 1)) * (b.x1 - b.x0),
+      y: b.y1 - ((v - MIN_V) / (MAX_V - MIN_V)) * (b.y1 - b.y0),
+    };
+  }
+
+  let progress = 0, startTime = null, pulseT = 0;
+  const DRAW_MS = 2200;
+  const CHIP_TEXTS = ['+127 % ROAS', 'CPC −34 %', '€ 2.400 / Mon.', 'ACoS 38→22 %', '5× ROAS Q4', 'CTR +48 %'];
+  let chips = [], lastChipTime = -9999;
+  let mx = -1, my = -1, hovered = -1;
+
+  function visiblePts(vals, prog, b) {
+    const n = vals.length - 1, d = prog * n, full = Math.floor(d), frac = d - full;
+    const pts = vals.slice(0, full + 2).map((v, i) => pt(i, v, b));
+    if (frac < 1 && full < vals.length - 1) {
+      const a = pt(full, vals[full], b), c = pt(full + 1, vals[full + 1], b);
+      pts[full + 1] = { x: a.x + (c.x - a.x) * frac, y: a.y + (c.y - a.y) * frac };
+    }
+    return pts;
+  }
+
+  function curvePath(pts) {
+    if (pts.length < 2) return;
+    ctx.moveTo(pts[0].x, pts[0].y);
+    for (let i = 1; i < pts.length - 1; i++) {
+      ctx.quadraticCurveTo(pts[i].x, pts[i].y,
+        (pts[i].x + pts[i + 1].x) / 2, (pts[i].y + pts[i + 1].y) / 2);
+    }
+    ctx.lineTo(pts[pts.length - 1].x, pts[pts.length - 1].y);
+  }
+
+  function drawGrid(b) {
+    ctx.save();
+    ctx.strokeStyle = 'rgba(250,250,250,0.05)'; ctx.lineWidth = 1;
+    for (let i = 0; i <= 5; i++) {
+      const y = b.y0 + (i / 5) * (b.y1 - b.y0);
+      ctx.beginPath(); ctx.moveTo(b.x0, y); ctx.lineTo(b.x1, y); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawLabels(b) {
+    ctx.save();
+    ctx.fillStyle = 'rgba(250,250,250,0.28)';
+    ctx.font = '400 ' + Math.max(10, W * 0.010) + 'px Inter, sans-serif';
+    ctx.textAlign = 'center';
+    MONTHS.forEach((m, i) => { ctx.fillText(m, pt(i, MIN_V, b).x, b.y1 + 22); });
+    ctx.restore();
+  }
+
+  function drawBeforeLine(b) {
+    const pts = visiblePts(BEFORE, progress, b);
+    ctx.save();
+    ctx.beginPath(); curvePath(pts);
+    ctx.strokeStyle = '#888'; ctx.globalAlpha = 0.20;
+    ctx.lineWidth = 1.5; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawAfterLine(b) {
+    const pts = visiblePts(AFTER, progress, b);
+    if (pts.length < 2) return;
+
+    // Area fill under curve
+    const grad = ctx.createLinearGradient(0, b.y0, 0, b.y1);
+    grad.addColorStop(0, 'rgba(45,95,63,0.20)');
+    grad.addColorStop(1, 'rgba(45,95,63,0.00)');
+    ctx.save();
+    ctx.beginPath(); curvePath(pts);
+    ctx.lineTo(pts[pts.length - 1].x, b.y1); ctx.lineTo(pts[0].x, b.y1); ctx.closePath();
+    ctx.fillStyle = grad; ctx.globalAlpha = 0.7; ctx.fill();
+    ctx.restore();
+
+    // Line
+    ctx.save();
+    ctx.beginPath(); curvePath(pts);
+    ctx.strokeStyle = '#2d5f3f'; ctx.globalAlpha = 0.95;
+    ctx.lineWidth = 2.5; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke();
+    ctx.restore();
+
+    // Dots on visible data points
+    const visible = Math.min(Math.floor(progress * (MONTHS.length - 1)) + 1, MONTHS.length);
+    for (let i = 0; i < visible; i++) {
+      const p = pt(i, AFTER[i], b);
+      const isH = hovered === i;
+      const r = isH ? 7 : 4.5 * (reduced ? 1 : 1 + 0.18 * Math.sin(pulseT * 0.045 + i * 1.1));
+      if (isH) {
+        ctx.save(); ctx.beginPath(); ctx.arc(p.x, p.y, 14, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(45,95,63,0.18)'; ctx.fill(); ctx.restore();
+      }
+      ctx.save(); ctx.beginPath(); ctx.arc(p.x, p.y, r + 2, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(45,95,63,0.30)'; ctx.globalAlpha = isH ? 0.9 : 0.5; ctx.fill(); ctx.restore();
+      ctx.save(); ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+      ctx.fillStyle = '#2d5f3f'; ctx.fill(); ctx.restore();
+      ctx.save(); ctx.beginPath(); ctx.arc(p.x, p.y, r * 0.38, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(250,250,250,0.85)'; ctx.fill(); ctx.restore();
+    }
+  }
+
+  function drawLegend(b) {
+    if (progress < 1) return;
+    const last = pt(MONTHS.length - 1, AFTER[MONTHS.length - 1], b);
+    const bLast = pt(MONTHS.length - 1, BEFORE[MONTHS.length - 1], b);
+    ctx.save();
+    ctx.font = '400 ' + Math.max(9, W * 0.009) + 'px Inter, sans-serif';
+    ctx.textAlign = 'left'; ctx.globalAlpha = 0.55;
+    ctx.fillStyle = '#7dc49a'; ctx.fillText('mit Optimierung ▲', last.x + 14, last.y - 2);
+    ctx.fillStyle = '#888'; ctx.fillText('ohne', last.x + 14, bLast.y + 14);
+    ctx.restore();
+  }
+
+  function drawChips(now, b) {
+    if (mob || reduced || progress < 1) return;
+    if (now - lastChipTime > 4500 + Math.random() * 2000) {
+      const i = Math.floor(Math.random() * MONTHS.length);
+      const p = pt(i, AFTER[i], b);
+      chips.push({
+        text: CHIP_TEXTS[Math.floor(Math.random() * CHIP_TEXTS.length)],
+        x: p.x + (Math.random() - 0.5) * 70, y: p.y - 24, life: 0, max: 115,
+      });
+      lastChipTime = now;
+    }
+    chips = chips.filter(c => c.life < c.max);
+    chips.forEach(c => {
+      c.life++; c.y -= 0.45;
+      const alpha = c.life < 14 ? c.life / 14 : c.life > c.max - 18 ? (c.max - c.life) / 18 : 1;
+      ctx.save();
+      ctx.font = '500 ' + Math.max(10, W * 0.0105) + 'px Inter, sans-serif';
+      ctx.textAlign = 'center';
+      const pw = ctx.measureText(c.text).width + 16, ph = 24;
+      ctx.globalAlpha = alpha * 0.92; ctx.fillStyle = 'rgba(45,95,63,0.85)';
+      ctx.beginPath(); ctx.roundRect(c.x - pw / 2, c.y - ph / 2, pw, ph, 6); ctx.fill();
+      ctx.globalAlpha = alpha; ctx.fillStyle = '#fff';
+      ctx.fillText(c.text, c.x, c.y + 4.5);
+      ctx.restore();
+    });
+  }
+
+  function drawTooltip(b) {
+    if (hovered < 0 || progress < 1) return;
+    const p = pt(hovered, AFTER[hovered], b);
+    ctx.save();
+    ctx.strokeStyle = 'rgba(250,250,250,0.10)'; ctx.lineWidth = 1; ctx.setLineDash([4, 5]);
+    ctx.beginPath(); ctx.moveTo(p.x, b.y0); ctx.lineTo(p.x, b.y1); ctx.stroke();
+    ctx.setLineDash([]); ctx.restore();
+    const TW = 106, TH = 44;
+    const tx = Math.max(6, Math.min(W - TW - 6, p.x - TW / 2));
+    const ty = p.y - TH - 14 < 6 ? p.y + 16 : p.y - TH - 14;
+    ctx.save();
+    ctx.fillStyle = 'rgba(8,8,8,0.90)';
+    ctx.beginPath(); ctx.roundRect(tx, ty, TW, TH, 7); ctx.fill();
+    ctx.fillStyle = '#4a7c59'; ctx.font = '400 11px Inter, sans-serif'; ctx.textAlign = 'left';
+    ctx.fillText(MONTHS[hovered] + ' 2024', tx + 10, ty + 16);
+    ctx.fillStyle = '#fafafa'; ctx.font = '600 14px Inter, sans-serif';
+    ctx.fillText('ROAS ' + AFTER[hovered].toFixed(1) + '\xd7', tx + 10, ty + 34);
+    ctx.restore();
+  }
+
+  function findHovered(b) {
+    if (mx < 0 || progress < 1) { hovered = -1; return; }
+    let best = -1, bestD = 40;
+    AFTER.forEach((v, i) => {
+      const p = pt(i, v, b); const d = Math.hypot(mx - p.x, my - p.y);
+      if (d < bestD) { bestD = d; best = i; }
+    });
+    hovered = best;
+  }
+
+  function render(now) {
+    if (!startTime) startTime = now;
+    if (!reduced) {
+      const t = Math.min(1, (now - startTime) / DRAW_MS);
+      progress = t < 1 ? 1 - Math.pow(1 - t, 2.8) : 1;
+    } else { progress = 1; }
+    ctx.clearRect(0, 0, W, H);
+    const b = bds();
+    findHovered(b); drawGrid(b); drawLabels(b);
+    drawBeforeLine(b); drawAfterLine(b); drawLegend(b);
+    drawChips(now, b); drawTooltip(b);
+    if (!reduced) pulseT++;
+  }
+
+  let raf = null, active = true;
+  function tick(now) { if (!active) return; render(now); raf = requestAnimationFrame(tick); }
+
+  document.addEventListener('visibilitychange', () => {
+    active = !document.hidden;
+    if (active && !mob && !reduced) {
+      if (progress < 1) startTime = null;
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+  });
+
+  if (!mob) {
+    const hero = document.getElementById('hero');
+    if (hero) {
+      hero.addEventListener('mousemove', e => {
+        const r = canvas.getBoundingClientRect();
+        mx = e.clientX - r.left; my = e.clientY - r.top;
+      }, { passive: true });
+      hero.addEventListener('mouseleave', () => { mx = -1; my = -1; hovered = -1; });
+    }
+  }
+
+  new ResizeObserver(() => resize()).observe(canvas);
+  resize();
+  if (mob || reduced) { progress = 1; requestAnimationFrame(now => render(now)); }
+  else { raf = requestAnimationFrame(tick); }
 })();
 </script>
 
