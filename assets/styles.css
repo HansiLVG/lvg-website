@@ -214,18 +214,6 @@ body {
   overflow-x: hidden;
 }
 
-/* ─── HERO-BLEED (Aurora-Übergang in nächste Sektion) ──────── */
-.hero-bleed {
-  position: relative;
-  height: 160px;
-  margin-top: -160px;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse 90% 100% at 20% 0%, color-mix(in srgb, var(--accent) 10%, transparent),   transparent 75%),
-    radial-gradient(ellipse 80% 100% at 80% 10%, rgba(30,64,175,0.12),  transparent 75%),
-    radial-gradient(ellipse 70% 100% at 50% 20%, rgba(107,33,168,0.08), transparent 75%);
-}
 img, svg { display: block; max-width: 100%; }
 button { font: inherit; cursor: pointer; }
 input { font: inherit; }
@@ -691,38 +679,6 @@ section[id] { scroll-margin-top: 72px; }
   overflow: hidden;
   isolation: isolate;
 }
-#gradient-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -3;
-  --gradient-color-1: #22c55e;
-  --gradient-color-2: #1e40af;
-  --gradient-color-3: #6b21a8;
-  --gradient-color-4: #0f172a;
-  opacity: 0.85;
-}
-.hero-grid {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 40%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 40%, transparent 100%);
-}
-.hero-fade {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse 80% 85% at 50% 45%, transparent 0%, var(--bg) 92%),
-    linear-gradient(to bottom, transparent 0%, transparent 75%, var(--bg) 100%);
-  pointer-events: none;
-}
 .hero-inner {
   max-width: 880px;
   position: relative;
@@ -754,57 +710,13 @@ section[id] { scroll-margin-top: 72px; }
   flex-wrap: wrap;
 }
 
-/* Sub-page hero (smaller, no WebGL — used on Leistungsseiten etc.) */
+/* Sub-page hero (kleiner, auf Leistungsseiten etc.) */
 .sub-hero {
   position: relative;
   padding-top: 168px;
   padding-bottom: 96px;
   overflow: hidden;
   isolation: isolate;
-}
-.sub-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background:
-    radial-gradient(ellipse 60% 60% at 20% 20%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
-    radial-gradient(ellipse 50% 60% at 90% 80%, color-mix(in srgb, var(--accent-blue) 10%, transparent), transparent 60%);
-}
-/* Sub-hero mit WebGL-Shader (Kontaktseite etc.) — ::before-Fallback ausblenden */
-.sub-hero.sub-hero-shader::before { display: none; }
-#gradient-canvas-sub {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -3;
-  --gradient-color-1: #22c55e;
-  --gradient-color-2: #1e40af;
-  --gradient-color-3: #6b21a8;
-  --gradient-color-4: #0f172a;
-  opacity: 0.55;
-}
-.sub-hero-fade {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse 75% 65% at 50% 40%, transparent 0%, var(--bg) 85%),
-    linear-gradient(to bottom, transparent 0%, transparent 55%, var(--bg) 100%);
-  pointer-events: none;
-}
-.sub-hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-  background-size: 40px 40px;
-  mask-image: radial-gradient(ellipse 70% 80% at 50% 40%, #000 30%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 40%, #000 30%, transparent 100%);
 }
 .sub-hero .hero-inner { max-width: 820px; }
 .sub-hero h1 {
@@ -2055,7 +1967,7 @@ section[id] { scroll-margin-top: 72px; }
 .faq-all-link:hover,
 .faq-all-link:active { color: var(--heading); }
 
-/* ─── FINAL CTA (mit WebGL Shader Background) ──────────────── */
+/* ─── FINAL CTA ────────────────────────────────────────────── */
 .final-cta {
   text-align: center;
   padding: var(--section-gap) 0;
@@ -2064,75 +1976,7 @@ section[id] { scroll-margin-top: 72px; }
   overflow: hidden;
   isolation: isolate;
 }
-.final-cta::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 50%;
-  transform: translateX(-50%);
-  width: 60%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  opacity: 0.6;
-  z-index: 1;
-}
-#gradient-canvas-cta {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -3;
-  --gradient-color-1: #22c55e;
-  --gradient-color-2: #1e40af;
-  --gradient-color-3: #6b21a8;
-  --gradient-color-4: #0f172a;
-  opacity: 0.55;
-}
 
-/* ─── SHADER-VARIANTEN (Design-Tests) ─────────────────────────────────────
-   Zum Testen im Browser: data-shader="A" auf <html> setzen + reload.
-   Original (kein Attribut): Grün + Tiefblau + Violett + Dunkel.
-
-   Variante A  Grün + Orange + Violett + Dunkel  (warm, energetisch)
-   Variante B  Grün + Orange + Tiefblau + Dunkel (warm-kalt-Kontrast, kein Violett)
-   Variante C  Orange-Glut + Grün + Tiefblau + Dunkel (Orange glüht als Basis durch)
-   ─────────────────────────────────────────────────────────────────────────── */
-
-[data-shader="A"] #gradient-canvas,
-[data-shader="A"] #gradient-canvas-sub,
-[data-shader="A"] #gradient-canvas-cta {
-  --gradient-color-1: #22c55e;
-  --gradient-color-2: #ea580c;
-  --gradient-color-3: #6b21a8;
-  --gradient-color-4: #0f172a;
-}
-
-[data-shader="B"] #gradient-canvas,
-[data-shader="B"] #gradient-canvas-sub,
-[data-shader="B"] #gradient-canvas-cta {
-  --gradient-color-1: #22c55e;
-  --gradient-color-2: #f97316;
-  --gradient-color-3: #1e40af;
-  --gradient-color-4: #0f172a;
-}
-
-[data-shader="C"] #gradient-canvas,
-[data-shader="C"] #gradient-canvas-sub,
-[data-shader="C"] #gradient-canvas-cta {
-  --gradient-color-1: #c2410c;
-  --gradient-color-2: #22c55e;
-  --gradient-color-3: #1e40af;
-  --gradient-color-4: #0f172a;
-}
-
-.cta-fade {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse 80% 70% at 50% 50%, transparent 0%, var(--bg) 85%),
-    linear-gradient(to bottom, var(--bg) 0%, transparent 20%, transparent 80%, var(--bg) 100%);
-  pointer-events: none;
-}
 /* Kontakt-Cards im CTA: links-bündig statt zentriert geerbt */
 .final-cta .kontakt-card { text-align: left; }
 .final-cta .kontakt-card .k-label,
@@ -3708,19 +3552,9 @@ main a[href*="/glossar/"]:hover {
 }
 
 /* ─── REDESIGN 2026-12: STREIFEN, HELL ALS STANDARD ─────────────
-   Mesh-Shader und Gitter sind abgelöst. Wiedererkennung trägt das
-   Streifenband mit diagonalem Bruch (gleiches Motiv wie LinkedIn-Header). */
-#gradient-canvas,
-#gradient-canvas-sub,
-#gradient-canvas-cta,
-.hero-grid,
-.hero-fade,
-.sub-hero-fade,
-.cta-fade,
-.hero-bleed { display: none !important; }
-.sub-hero::before,
-.sub-hero::after,
-.final-cta::before { display: none; }
+   Mesh-Shader und Gitter sind abgelöst (Dezember 2026 komplett entfernt).
+   Wiedererkennung trägt das Streifenband mit diagonalem Bruch
+   (gleiches Motiv wie LinkedIn-Header). */
 
 /* Navigation: leicht gerundete Leiste statt Pille (Entscheidung Juli 2026) */
 .nav-inner { border-radius: 12px; max-width: var(--maxw); }

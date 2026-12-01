@@ -132,9 +132,7 @@
   </nav>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
@@ -277,8 +275,6 @@
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
     <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
     <div class="wrap">
       <span class="eyebrow reveal">Kontakt</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">Lass uns reden. <span class="arrow">↗</span></h2>
@@ -381,26 +377,6 @@
     </div>
   </footer>
 
-  <script src="../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed', err); }
-      });
-    });
-  </script>
   <script src="../assets/app.js" defer></script>
 </body>
 </html>

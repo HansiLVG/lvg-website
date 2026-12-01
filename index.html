@@ -3,8 +3,6 @@
 <head>
   <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
   <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
-  <!-- Shader-Vergleichsschalter: ?shader=A|B|C in der URL schaltet die Farbvariante (Doku: Vault „Hero-Shader Aurora-Varianten"). Ohne Parameter unsichtbar. -->
-  <script>(function(){var s=new URLSearchParams(location.search).get('shader');if(s)document.documentElement.setAttribute('data-shader',s);})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
