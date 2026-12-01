@@ -3826,6 +3826,18 @@ main a[href*="/glossar/"]:hover {
   .hero-ctas { margin-top: 28px; }
 }
 
+/* Unterseiten-Hero: dasselbe Band als Abschluss der Hero-Fläche */
+.sub-hero { padding-top: 152px; padding-bottom: calc(64px + 3 * 18px + 40px); }
+.sub-hero > .stripes { position: absolute; left: 0; right: 0; bottom: 40px; }
+/* Ohne Pille steht die Headline oben, der Einleitungstext brauchte eigenen Abstand */
+.sub-hero h1:first-child { margin-top: 0; }
+.sub-hero .lead { margin-top: 24px; }
+.sub-hero .hero-ctas { margin-top: 32px; }
+@media (max-width: 720px) {
+  .sub-hero { padding-top: 112px; padding-bottom: calc(48px + 3 * 12px + 32px); }
+  .sub-hero > .stripes { bottom: 32px; }
+}
+
 /* Abschluss-CTA: Band als Oberkante */
 .final-cta { border-top: none; }
 .final-cta > .stripes { position: absolute; top: 0; left: 0; right: 0; }
