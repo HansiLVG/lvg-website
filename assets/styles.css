@@ -340,7 +340,7 @@ section[id] { scroll-margin-top: 72px; }
 .nav-links a:hover { color: var(--text); }
 .nav-links a.active { color: var(--accent); }
 .nav-right { display: flex; align-items: center; gap: 16px; flex: 1; justify-content: flex-end; }
-@media (max-width: 880px) { .nav-right .nav-cta-secondary { display: none; } }
+@media (max-width: 1100px) { .nav-right .nav-cta-secondary { display: none; } }
 .nav-hamb {
   display: none;
   background: none;
@@ -355,7 +355,7 @@ section[id] { scroll-margin-top: 72px; }
   pointer-events: auto;
   display: none;
 }
-@media (max-width: 880px) {
+@media (max-width: 1100px) {
   .nav-mobile {
     display: grid;
     grid-template-rows: 0fr;
@@ -513,7 +513,7 @@ section[id] { scroll-margin-top: 72px; }
   box-shadow: 0 12px 40px rgba(var(--shadow-rgb), calc(0.40 * var(--shadow-k)));
 }
 
-@media (max-width: 880px) {
+@media (max-width: 1100px) {
   .nav-links { display: none; }
   .nav-hamb { display: inline-flex; }
   /* Mobile: Lupe in die rechte Leiste, CTA kompakter */
@@ -3725,11 +3725,33 @@ main a[href*="/glossar/"]:hover {
 /* Navigation: leicht gerundete Leiste statt Pille (Entscheidung Juli 2026) */
 .nav-inner { border-radius: 12px; max-width: var(--maxw); }
 /* Logo nie stauchen, auch wenn die rechte Seite (mit Hell/Dunkel-Schalter) breiter wird */
-@media (min-width: 881px) {
+@media (min-width: 1101px) {
   .nav-brand { min-width: max-content; }
   .nav-brand img { max-width: none; }
 }
 .nav-links a, .nav-group-trigger { white-space: nowrap; }
+/* Logo und Seiteninhalt stehen auf einer Kante: die Leiste ist so breit wie
+   .wrap und hat innen denselben Seitenabstand */
+@media (min-width: 1101px) {
+  .nav { padding: 0; }
+  .nav-inner { padding-left: var(--pad-x); padding-right: var(--pad-x); gap: 16px; }
+}
+/* Bis 1600 px etwas dichter, damit alle Einträge in eine Zeile passen */
+@media (min-width: 1101px) and (max-width: 1599px) {
+  .nav-links { gap: 22px; }
+  .nav-right { gap: 10px; }
+  .nav-links a, .nav-group-trigger { letter-spacing: 0.08em; }
+}
+@media (min-width: 1101px) and (max-width: 1429px) {
+  .nav-inner { gap: 12px; }
+  .nav-links { gap: 18px; }
+  .nav-right { gap: 8px; }
+  .nav-links a, .nav-group-trigger { letter-spacing: 0.06em; }
+  .nav-brand img { height: 32px; }
+}
+@media (max-width: 1100px) {
+  .nav-inner { padding-left: var(--pad-x); padding-right: var(--pad-x); }
+}
 
 /* Logo auf hellem Grund: Tinte-Variante als Hintergrund, das img bleibt
    unsichtbar im DOM (Alt-Text für Screenreader), keine Markup-Änderung nötig */
@@ -3768,6 +3790,42 @@ main a[href*="/glossar/"]:hover {
   .hero { padding-bottom: calc(64px + 3 * 12px + 32px); }
   .hero > .stripes { bottom: 32px; }
 }
+/* Hero-Claim: Block sitzt vertikal mittig zwischen Nav und Streifenband und
+   füllt den ersten Bildschirm. Breiterer Satzspiegel, damit der Claim als
+   „Dein Amazon-Werbebudget / verbrennt." bricht und nicht im Kompositum.
+   Die Unterzeile ist eine Stufe kleiner, so trägt die erste Zeile. */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: clamp(640px, 100svh, 1000px);
+  padding-top: 112px;
+}
+.hero > .wrap { width: 100%; }
+.hero .hero-inner { max-width: 1040px; }
+.hero h1 {
+  margin-top: 0;
+  font-size: clamp(2.3rem, 5.2vw, 4.75rem);
+}
+.hero h1 .sub-line {
+  font-size: 0.78em;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  margin-top: 14px;
+  text-wrap: pretty;
+}
+.hero .lead { max-width: 720px; }
+@media (max-width: 1024px) {
+  .hero { min-height: 0; padding-top: 136px; }
+}
+@media (max-width: 720px) {
+  .hero { padding-top: 104px; }
+  .hero h1 { font-size: clamp(2.1rem, 9.6vw, 2.6rem); line-height: 1.04; }
+  .hero h1 .sub-line { font-size: 0.74em; margin-top: 10px; }
+  .hero .lead { margin-top: 20px; }
+  .hero-ctas { margin-top: 28px; }
+}
+
 /* Abschluss-CTA: Band als Oberkante */
 .final-cta { border-top: none; }
 .final-cta > .stripes { position: absolute; top: 0; left: 0; right: 0; }
@@ -3822,7 +3880,7 @@ main a[href*="/glossar/"]:hover {
 
 /* Mobil: Schalter sitzt im Ausklappmenü statt in der vollen Leiste */
 .nav-mobile-theme { display: none; }
-@media (max-width: 880px) {
+@media (max-width: 1100px) {
   .nav-right .nav-theme-btn { display: none; }
   .nav-mobile-theme {
     display: flex; align-items: center; gap: 10px;
