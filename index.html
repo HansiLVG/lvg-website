@@ -1,6 +1,8 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <!-- Shader-Vergleichsschalter: ?shader=A|B|C in der URL schaltet die Farbvariante (Doku: Vault „Hero-Shader Aurora-Varianten"). Ohne Parameter unsichtbar. -->
   <script>(function(){var s=new URLSearchParams(location.search).get('shader');if(s)document.documentElement.setAttribute('data-shader',s);})();</script>
   <meta charset="utf-8" />
@@ -225,9 +227,6 @@
 
   <!-- ═══════════ HERO ═══════════ -->
   <header class="hero" id="top">
-    <canvas id="gradient-canvas" data-transition-in></canvas>
-    <div class="hero-grid"></div>
-    <div class="hero-fade"></div>
 
     <div class="wrap">
       <div class="hero-inner">
@@ -263,10 +262,8 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
-
-  <!-- Aurora-Bleed: lässt Hero-Shader sanft in die nächste Sektion fließen -->
-  <div class="hero-bleed" aria-hidden="true"></div>
 
   <!-- ═══════════ VERTRAUEN (Stats + Zertifikate) ═══════════ -->
   <section class="stats" id="vertrauen">
@@ -837,10 +834,9 @@
     </div>
   </section>
 
-  <!-- ═══════════ FINAL CTA (mit Shader + 3 Kontakt-Cards) ═══════════ -->
+  <!-- ═══════════ FINAL CTA (Streifenband + 3 Kontakt-Cards) ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
 
     <div class="wrap">
       <span class="eyebrow reveal">Kontakt</span>
@@ -956,29 +952,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="assets/whatamesh.js" defer></script>
-  <script>
-    // Gradient init: WebGL mesh ist Hauptvisual.
-    // Statischer CSS-Gradient als Fallback (kein WebGL, Cache-Pflege, etc.).
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-
-      ['gradient-canvas', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
 
   <script>
     // ACOS Rechner: Kurzversion (Vollversion: /rechner/acos/)
