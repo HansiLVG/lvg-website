@@ -3669,6 +3669,15 @@ main a[href*="/glossar/"]:hover {
   .hero-figures .hf-label { font-size: 12px; }
 }
 
+/* Hervorgehobene Preis-Karte: ruhige Fläche mit Petrol-Rand statt
+   drehendem Verlaufsrand (der schien als Farbschleier durch die Karte). */
+.pk-card.pk-featured {
+  background: var(--bg-card);
+  border: 2px solid var(--accent);
+  animation: none;
+}
+.pk-card.pk-featured:hover { border-color: var(--accent); }
+
 /* „Empfohlen" auf der Preis-Karte: schlichtes Etikett, das an der
    Oberkante hängt, keine Kapsel. */
 .pk-badge {
