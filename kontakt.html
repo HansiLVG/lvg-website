@@ -382,7 +382,16 @@
   </script>
   <script>
     window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-    formspree('initForm', { formElement: '#kontakt-form', formId: 'xojbqrad' });
+    formspree('initForm', {
+      formElement: '#kontakt-form',
+      formId: 'xojbqrad',
+      // Danke-Text steht über dem Formular und wäre nach dem Absenden außer Sicht.
+      // Mit onSuccess setzt die Bibliothek das Formular nicht mehr selbst zurück.
+      onSuccess: function (ctx) {
+        ctx.form.reset();
+        document.getElementById('form-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
   </script>
   <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 
