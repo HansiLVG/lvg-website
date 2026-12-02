@@ -3678,6 +3678,15 @@ main a[href*="/glossar/"]:hover {
 }
 .pk-card.pk-featured:hover { border-color: var(--accent); }
 
+/* Dasselbe für die hervorgehobene Zertifikatskarte und den Rechner-Button:
+   ruhiger Petrol-Rand statt drehendem Verlaufsrand. */
+.cert-card--aurora,
+.btn-aurora {
+  background: var(--bg-card);
+  border: 2px solid var(--accent);
+  animation: none;
+}
+
 /* „Empfohlen" auf der Preis-Karte: schlichtes Etikett, das an der
    Oberkante hängt, keine Kapsel. */
 .pk-badge {
