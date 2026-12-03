@@ -6,6 +6,24 @@
 (function () {
   'use strict';
 
+  /* ─── Sprache: kommt aus <html lang>. Deutsch ist Standard, /en/ setzt lang="en". ─── */
+  var LANG = (document.documentElement.lang || 'de').slice(0, 2);
+  var I18N = {
+    de: {
+      themeToggle: 'Dunkelmodus ein- oder ausschalten', dark: 'Dunkelmodus', light: 'Hellmodus',
+      searchOpen: 'Suche öffnen', searchLabel: 'Suche', searchPlaceholder: 'Seite, Begriff oder Thema suchen…',
+      searchHint: 'Enter zum Öffnen des ersten Treffers', searchIndex: '/search-index.json',
+      certLabel: 'Zertifikat', close: 'Schließen'
+    },
+    en: {
+      themeToggle: 'Toggle dark mode', dark: 'Dark mode', light: 'Light mode',
+      searchOpen: 'Open search', searchLabel: 'Search', searchPlaceholder: 'Search pages, terms or topics…',
+      searchHint: 'Press Enter to open the first result', searchIndex: '/en/search-index.json',
+      certLabel: 'Certificate', close: 'Close'
+    }
+  };
+  var T = I18N[LANG] || I18N.de;
+
   /* ─── Hell/Dunkel ─────────────────────────────────────────────────
      Standard ist hell. Wer dunkel wählt, bekommt data-theme="dark" auf <html>,
      die Wahl bleibt per localStorage seitenübergreifend erhalten. Ein Inline-Skript
@@ -18,7 +36,7 @@
     var btn = document.createElement('button');
     btn.className = 'nav-theme-btn';
     btn.type = 'button';
-    btn.setAttribute('aria-label', 'Dunkelmodus ein- oder ausschalten');
+    btn.setAttribute('aria-label', T.themeToggle);
     btn.innerHTML =
       '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>' +
       '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
@@ -37,7 +55,7 @@
       var mBtn = document.createElement('button');
       mBtn.className = 'nav-mobile-theme';
       mBtn.type = 'button';
-      var label = function () { return root.getAttribute('data-theme') === 'dark' ? 'Hellmodus' : 'Dunkelmodus'; };
+      var label = function () { return root.getAttribute('data-theme') === 'dark' ? T.light : T.dark; };
       mBtn.textContent = label();
       mBtn.addEventListener('click', function () { btn.click(); mBtn.textContent = label(); });
       mobileInner.appendChild(mBtn);
@@ -386,7 +404,7 @@
 
     var btn = document.createElement('button');
     btn.className = 'nav-search-btn';
-    btn.setAttribute('aria-label', 'Suche öffnen');
+    btn.setAttribute('aria-label', T.searchOpen);
     btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>';
     navLinks.insertBefore(btn, navLinks.firstChild);
 
@@ -396,7 +414,7 @@
     if (navRight) {
       mbtn = document.createElement('button');
       mbtn.className = 'nav-search-btn nav-search-mobile';
-      mbtn.setAttribute('aria-label', 'Suche öffnen');
+      mbtn.setAttribute('aria-label', T.searchOpen);
       mbtn.innerHTML = btn.innerHTML;
       navRight.insertBefore(mbtn, navRight.querySelector('.nav-hamb'));
     }
@@ -404,16 +422,16 @@
     var overlay = document.createElement('div');
     overlay.className = 'search-overlay';
     overlay.setAttribute('role', 'dialog');
-    overlay.setAttribute('aria-label', 'Suche');
+    overlay.setAttribute('aria-label', T.searchLabel);
     overlay.innerHTML =
       '<div class="search-overlay-box">' +
         '<div class="search-input-wrap">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>' +
-          '<input class="search-input" type="search" placeholder="Seite, Begriff oder Thema suchen…" autocomplete="off" />' +
+          '<input class="search-input" type="search" placeholder="' + T.searchPlaceholder + '" autocomplete="off" />' +
           '<button class="search-close" type="button">ESC</button>' +
         '</div>' +
         '<div class="search-results" id="search-results" hidden></div>' +
-        '<p class="search-hint">Enter zum Öffnen des ersten Treffers</p>' +
+        '<p class="search-hint">' + T.searchHint + '</p>' +
       '</div>';
     document.body.appendChild(overlay);
 
@@ -425,7 +443,7 @@
       overlay.classList.add('open');
       input.focus();
       if (!index) {
-        fetch('/search-index.json')
+        fetch(T.searchIndex)
           .then(function (r) { return r.json(); })
           .then(function (data) { index = data; })
           .catch(function () { index = []; });
@@ -491,10 +509,10 @@
     box.className = 'lightbox';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    box.setAttribute('aria-label', 'Zertifikat');
+    box.setAttribute('aria-label', T.certLabel);
     box.innerHTML =
       '<div class="lightbox-backdrop"></div>' +
-      '<button class="lightbox-close" type="button" aria-label="Schließen">&times;</button>' +
+      '<button class="lightbox-close" type="button" aria-label="' + T.close + '">&times;</button>' +
       '<img class="lightbox-img" src="" alt="" />';
     document.body.appendChild(box);
 

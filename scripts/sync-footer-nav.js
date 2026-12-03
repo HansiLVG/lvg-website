@@ -19,12 +19,14 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const PARTIAL = path.join(ROOT, '_partials', 'footer-nav.html');
+const PARTIAL_EN = path.join(ROOT, '_partials', 'footer-nav.en.html');
 
 const START = '<!-- FOOTER-NAV:START · zentrale Quelle: _partials/footer-nav.html · generiert via scripts/sync-footer-nav.js, nicht manuell editieren -->';
 const END = '<!-- FOOTER-NAV:END -->';
 
-const partial = fs.readFileSync(PARTIAL, 'utf8').replace(/\s+$/, '');
-const block = `      ${START}\n${partial}\n      ${END}`;
+const mkBlock = file => `      ${START}\n${fs.readFileSync(file, 'utf8').replace(/\s+$/, '')}\n      ${END}`;
+const block = mkBlock(PARTIAL);
+const blockEn = mkBlock(PARTIAL_EN); // Seiten unter /en/ bekommen das englische Raster
 
 // Marker-Region (Folgelaeufe) bzw. roher Grid-Block (Erstlauf)
 const markerRe = /[ \t]*<!-- FOOTER-NAV:START[\s\S]*?<!-- FOOTER-NAV:END -->/;
@@ -43,11 +45,12 @@ function walk(dir, out = []) {
 let changed = 0, skipped = 0, missed = 0;
 for (const file of walk(ROOT)) {
   const src = fs.readFileSync(file, 'utf8');
+  const blk = path.relative(ROOT, file).split(path.sep)[0] === 'en' ? blockEn : block;
   let next;
   if (markerRe.test(src)) {
-    next = src.replace(markerRe, block);
+    next = src.replace(markerRe, () => blk);
   } else if (gridRe.test(src)) {
-    next = src.replace(gridRe, block);
+    next = src.replace(gridRe, () => blk);
   } else {
     continue; // Seite ohne SEO-Footer (z. B. 404) -> ueberspringen
   }

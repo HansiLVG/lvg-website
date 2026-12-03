@@ -3546,6 +3546,8 @@ main a[href*="/glossar/"]:hover {
 @media (min-width: 1101px) {
   .nav-brand { min-width: max-content; }
   .nav-brand img { max-width: none; }
+  /* Gleich breiter Hauptknopf in beiden Sprachen, damit die Leiste beim Umschalten nicht springt */
+  .nav-right .btn-primary { min-width: 160px; justify-content: center; text-align: center; }
 }
 .nav-links a, .nav-group-trigger { white-space: nowrap; }
 /* Logo und Seiteninhalt stehen auf einer Kante: die Leiste ist so breit wie
@@ -3554,16 +3556,28 @@ main a[href*="/glossar/"]:hover {
   .nav { padding: 0; }
   .nav-inner { padding-left: var(--pad-x); padding-right: var(--pad-x); gap: 16px; }
 }
-/* Bis 1600 px etwas dichter, damit alle Einträge in eine Zeile passen */
-@media (min-width: 1101px) and (max-width: 1599px) {
-  .nav-links { gap: 22px; }
-  .nav-right { gap: 10px; }
+/* Aufbau der Leiste ab 1101 px: Logo links, Schalter, Brief-Symbol und Gespräch-Knopf
+   rechts, die Links dazwischen. Das Brief-Symbol ("Schreib mir") kommt ab 1440 px dazu,
+   darunter fehlt der Platz. Die Knopfbreite ist fest, damit beim Sprachwechsel nichts springt. */
+@media (min-width: 1101px) {
+  .nav-right .nav-cta-secondary { display: none; }
   .nav-links a, .nav-group-trigger { letter-spacing: 0.08em; }
+  .nav-links { gap: 24px; }
+  .nav-inner { gap: 8px; }
+}
+@media (min-width: 1440px) {
+  .nav-right .nav-cta-secondary { display: inline-flex; }
+}
+/* Ab 1700 px reicht der Platz, die Links stehen exakt in der Mitte der Leiste
+   (Logo-Seite und rechte Seite sind gleich breit) */
+@media (min-width: 1700px) {
+  .nav-links { gap: 28px; }
+}
+/* Darunter teilen sich die Links den Platz gleichmäßig zwischen Logo und rechter Gruppe */
+@media (min-width: 1101px) and (max-width: 1699px) {
+  .nav-brand, .nav-right { flex: none; }
 }
 @media (min-width: 1101px) and (max-width: 1429px) {
-  .nav-inner { gap: 12px; }
-  .nav-links { gap: 18px; }
-  .nav-right { gap: 8px; }
   .nav-links a, .nav-group-trigger { letter-spacing: 0.06em; }
   .nav-brand img { height: 32px; }
 }
@@ -3796,6 +3810,45 @@ main a[href*="/glossar/"]:hover {
 .nav-theme-btn .icon-sun { display: none; }
 :root[data-theme="dark"] .nav-theme-btn .icon-sun { display: block; }
 :root[data-theme="dark"] .nav-theme-btn .icon-moon { display: none; }
+
+/* "Schreib mir" als Brief-Symbol, gleiche Maße wie der Hell/Dunkel-Schalter */
+.nav-msg {
+  align-items: center; justify-content: center;
+  width: 36px; height: 36px; box-sizing: border-box;
+  border-radius: 9px; border: 1px solid var(--border-strong);
+  color: var(--text-soft);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.nav-msg:hover { color: var(--text); border-color: var(--accent-border); }
+.nav-msg svg { width: 16px; height: 16px; }
+/* Sprachumschalter: ein einziger Knopf, ein Klick irgendwo darauf wechselt die Sprache.
+   Die aktive Sprache steht fett, Maße wie der Hell/Dunkel-Schalter daneben. */
+.nav-lang {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  box-sizing: border-box; width: 62px; height: 36px;
+  border-radius: 9px; border: 1px solid var(--border-strong);
+  font-family: var(--sans); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.nav-lang:hover { color: var(--text); border-color: var(--accent-border); }
+.nav-lang [aria-current="true"] { color: var(--heading); font-weight: 700; }
+.nav-lang .sep { opacity: 0.5; }
+
+/* Rechte Seite der Leiste: [DE / EN | Mond] teilen sich einen Rahmen (beides Darstellung),
+   Brief-Symbol und Gespräch-Knopf stehen einzeln, alle drei dicht beieinander. */
+@media (min-width: 1101px) {
+  .nav-right { gap: 0; }
+  .nav-right .nav-lang { border-radius: 9px 0 0 9px; }
+  .nav-right .nav-theme-btn { border-radius: 0 9px 9px 0; margin-left: -1px; }
+  .nav-right .nav-lang:hover, .nav-right .nav-theme-btn:hover { position: relative; z-index: 1; }
+  .nav-right .nav-theme-btn ~ .btn-primary { margin-left: 8px; }
+}
+@media (min-width: 1440px) {
+  .nav-right .nav-msg { margin-left: 8px; }
+}
+@media (max-width: 1100px) { .nav-right .nav-lang { display: none; } }
 
 /* Mobil: Schalter sitzt im Ausklappmenü statt in der vollen Leiste */
 .nav-mobile-theme { display: none; }
