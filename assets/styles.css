@@ -3591,14 +3591,17 @@ main a[href*="/glossar/"]:hover {
 .stripes > span:nth-child(1) { background: var(--stripe-1); }
 .stripes > span:nth-child(2) { background: var(--stripe-2); }
 .stripes > span:nth-child(3) { background: var(--stripe-3); }
-.stripes > span:nth-child(-n+2)::after {
+/* Petrol und Blau sind EINE Fläche über zwei Reihen: eine Bruchkante ohne Versatz,
+   und an der Naht kann kein Orange durchschimmern (bei halben Pixeln passierte das). */
+.stripes > span:nth-child(1)::after {
   content: "";
   position: absolute;
-  top: 0; bottom: 0; right: 0;
-  clip-path: polygon(var(--sh) 0, 100% 0, 100% 100%, 0 100%);
+  z-index: 1;
+  top: 0; right: 0; left: var(--brk);
+  height: calc(2 * var(--sh));
+  clip-path: polygon(calc(2 * var(--sh)) 0, 100% 0, 100% 100%, 0 100%);
+  background: linear-gradient(var(--stripe-4) var(--sh), var(--stripe-5) var(--sh));
 }
-.stripes > span:nth-child(1)::after { left: calc(var(--brk) + var(--sh)); background: var(--stripe-4); }
-.stripes > span:nth-child(2)::after { left: var(--brk); background: var(--stripe-5); }
 @media (max-width: 720px) { .stripes { --sh: 12px; --brk: 56%; } }
 
 /* Hero: Creme-Fläche, Band läuft unten über die volle Breite */
