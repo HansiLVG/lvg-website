@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Bulk Sheet in Amazon PPC Explained · Glossary · BidWolf</title>
+  <meta name="description" content="Bulk sheet in Amazon PPC: edit campaigns, keywords and bids in bulk with Excel. Workflow, optimization levers and typical upload errors." />
+
+  <link rel="canonical" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+  <link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/bulk-sheet/" />
+  <link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+  <link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:site_name" content="BidWolf" />
+  <meta property="og:title" content="Bulk Sheet in Amazon PPC Explained" />
+  <meta property="og:description" content="Edit campaigns, keywords and bids in bulk with Excel. Workflow, levers and typical mistakes." />
+  <meta property="og:url" content="https://bidwolf.de/en/glossary/bulk-sheet/" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="BidWolf, Amazon PPC specialist in Berlin" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bulk Sheet in Amazon PPC Explained" />
+  <meta name="twitter:description" content="Edit campaigns, keywords and bids in bulk with Excel. Workflow, levers and typical mistakes." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://bidwolf.de/en/glossary/bulk-sheet/#term",
+    "name": "Bulk Sheet",
+    "alternateName": ["Amazon Bulk Sheet", "Bulk Operations"],
+    "description": "A bulk sheet is an Excel or CSV file for editing Amazon PPC campaigns, keywords and bids in bulk. The standard workflow for accounts of medium size and above.",
+    "inDefinedTermSet": "https://bidwolf.de/en/glossary/",
+    "url": "https://bidwolf.de/en/glossary/bulk-sheet/"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bidwolf.de/en/" },
+      { "@type": "ListItem", "position": 2, "name": "Glossary", "item": "https://bidwolf.de/en/glossary/" },
+      { "@type": "ListItem", "position": 3, "name": "Bulk Sheet", "item": "https://bidwolf.de/en/glossary/bulk-sheet/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <nav class="nav is-transparent" id="nav">
+    <div class="nav-inner">
+      <a href="/en/" class="nav-brand" aria-label="BidWolf home">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+      </a>
+      <div class="nav-links">
+        <div class="nav-group">
+          <a href="/en/services/" class="nav-group-trigger">
+            Services
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/amazon-ppc-audit/" role="menuitem"><strong>Account audit</strong><small>Diagnosis in 48 hours</small></a>
+            <a href="/en/amazon-ppc-strategy/" role="menuitem"><strong>Strategy and setup</strong><small>A rebuild from the ground up</small></a>
+            <a href="/en/amazon-ppc-management/" role="menuitem"><strong>Campaign management</strong><small>Ongoing optimization</small></a>
+            <a href="/en/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing optimization</small></a>
+          </div>
+        </div>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <div class="nav-group">
+          <a href="/en/calculators/" class="nav-group-trigger active">
+            Resources
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC articles</small></a>
+            <a href="/en/glossary/" role="menuitem"><strong>Glossary</strong><small>PPC terms explained</small></a>
+            <a href="/en/calculators/" role="menuitem"><strong>Calculators</strong><small>ACOS, bid, budget</small></a>
+            <a href="/en/faq/" role="menuitem"><strong>FAQ</strong><small>Common questions, answered honestly</small></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a class="nav-lang" href="/glossar/bulk-sheet/" hreflang="de" lang="de" aria-label="Deutsche Version" title="Deutsche Version">
+          <span>DE</span><span class="sep" aria-hidden="true">/</span><span aria-current="true">EN</span>
+        </a>
+        <a href="/en/contact/#form" class="nav-cta-secondary nav-msg" aria-label="Message me" title="Message me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="/en/contact/#booking" class="btn btn-primary btn-sm">Book a call <span class="arrow">↗</span></a>
+        <button class="nav-hamb" aria-label="Open menu" id="hamb">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <div class="nav-mobile-inner">
+        <a href="/en/services/">Services</a>
+        <a href="/en/amazon-ppc-audit/" class="nav-sub">Account audit</a>
+        <a href="/en/amazon-ppc-strategy/" class="nav-sub">Strategy and setup</a>
+        <a href="/en/amazon-ppc-management/" class="nav-sub">Campaign management</a>
+        <a href="/en/amazon-seo/" class="nav-sub nav-sub-end">Amazon SEO</a>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <a href="/en/blog/">Blog</a>
+        <a href="/en/glossary/">Glossary</a>
+        <a href="/en/calculators/">Calculators</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/glossar/bulk-sheet/" hreflang="de" lang="de">Deutsch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ COOKIE BANNER ═══════════ -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie notice">
+    <div class="cookie-banner-grid">
+      <p>This website uses cookies for anonymous statistics (Google Analytics, IP anonymized). Details in the <a href="/datenschutz.html" hreflang="de" lang="de">privacy policy (German)</a>.</p>
+      <div class="cookie-banner-buttons">
+        <button class="btn btn-ghost btn-sm" id="cookie-decline" type="button">Decline</button>
+        <button class="btn btn-primary btn-sm" id="cookie-accept" type="button">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ SUB-HERO ═══════════ -->
+  <header class="sub-hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <h1 class="reveal" style="--reveal-delay: 0.06s;">
+          Bulk sheet. <span class="arrow">↗</span>
+        </h1>
+        <p class="lead reveal" style="--reveal-delay: 0.14s;">
+          A bulk sheet is an Excel or CSV file you use to create and edit campaigns, keywords, bids and negative keywords in bulk. The standard workflow for accounts of medium size and above.
+        </p>
+        <div class="hero-ctas reveal" style="--reveal-delay: 0.2s;">
+          <a href="#was-ist" class="btn btn-primary">To the article <span class="arrow">↗</span></a>
+          <a href="/en/contact/#booking" class="btn btn-ghost">Book a call</a>
+        </div>
+      </div>
+    </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <!-- ═══════════ ARTICLE ═══════════ -->
+  <main>
+    <section class="article-section" id="was-ist">
+      <div class="article-wrap">
+
+        <p class="article-meta-line reveal">
+          <a href="/en/glossary/">← Glossary</a>
+          &nbsp;·&nbsp; Campaign maintenance &nbsp;·&nbsp; Efficiency
+        </p>
+
+        <h2 class="article-h1 reveal" style="--reveal-delay: 0.06s; font-size: clamp(28px, 4vw, 44px);">
+          What is a bulk sheet in Amazon PPC?
+        </h2>
+
+        <p class="glossar-lede reveal" style="--reveal-delay: 0.12s;">
+          From about 20 campaigns or 500 keywords on, the advertising console UI is too slow. If you do not master the bulk sheet, you depend on expensive tools or leave efficiency on the table.
+        </p>
+
+        <div class="article-body">
+
+          <h2>What is a bulk sheet?</h2>
+
+          <p>A bulk sheet is the export of all advertising objects in your Amazon Ads account as a spreadsheet file. You download the file from the advertising console, edit it in Excel or Google Sheets and upload it again. Amazon applies your changes in one batch. Sponsored Products, Sponsored Brands and Sponsored Display each have their own bulk sheet format.</p>
+
+          <h2>How does the workflow work?</h2>
+
+          <p>The format is a table with columns such as Campaign ID, Ad Group ID, Keyword Text, Match Type, Bid, State and Operation. The Operation column controls what Amazon does with the row: Create for new objects, Update for changes, Archive for pausing.</p>
+
+          <p><strong>Standard workflow:</strong></p>
+          <ol>
+            <li>Download the current bulk sheet from the advertising console</li>
+            <li>Make a backup copy before you change anything</li>
+            <li>Edit in Excel or Google Sheets</li>
+            <li>Upload the edited file</li>
+            <li>Check Amazon's validation report</li>
+          </ol>
+
+          <div class="highlight-box">
+            <p><strong>Scale in practice</strong></p>
+            <p style="margin-top: 8px;">You are rolling out a new brand with 200 SKUs. For each SKU you want three match types and 50 keywords. That is 200 times 3 times 50, so 30,000 rows. Not feasible manually in the advertising console. With a bulk sheet you build the table with formulas in 10 to 30 minutes and upload it in one go.</p>
+          </div>
+
+          <h2>Optimization levers</h2>
+
+          <p><strong>1. Build templates per account.</strong> Create an Excel template with your standard columns, naming conventions and match type columns. That lets you build new campaign structures in minutes instead of hours.</p>
+
+          <p><strong>2. Prepare bid rules in Excel with formulas.</strong> Keywords with ACOS below target get +10%, keywords without a conversion in 30 days get reduced. You apply that to 1,000 rows in one step.</p>
+
+          <p><strong>3. Weekly negative keyword maintenance via bulk sheet.</strong> A bulk sheet with last week's negative keywords from the <a href="/en/glossary/search-term-report/">search term report</a> is built and rolled out in 5 minutes.</p>
+
+          <p><strong>4. Take validation errors seriously.</strong> After every upload Amazon reports which rows were faulty. If you do not check the report, you believe you changed something that never arrived.</p>
+
+          <p><strong>5. Back up before every upload.</strong> A bulk sheet can pause hundreds of campaigns at once. Without a backup, undoing it is manual work.</p>
+
+          <h2>Common mistakes</h2>
+
+          <p><strong>Uploading without a backup.</strong> Bids set to €0.02, campaigns paused: without a backup, undoing it is extremely tedious.</p>
+
+          <p><strong>Setting the Operation column wrong.</strong> Writing Create where Update belongs creates duplicates. Writing Update where Create belongs gives you errors in the validation report.</p>
+
+          <p><strong>Leaving required fields empty.</strong> Match Type, Campaign State or Bid are required fields. Empty cells lead to rows that Amazon silently ignores.</p>
+
+          <p><strong>Huge files in one upload.</strong> From about 50,000 rows on, the risk of timeouts and partial imports gets too high. Split larger operations into several files.</p>
+
+          <h2>How it differs from bid management tools</h2>
+
+          <p>Tools such as Helium 10 Adtomic or Adspert reduce the need for bulk sheets for standard tasks. They do not replace the bulk sheet completely, though. Structural changes such as creating new campaign templates or mass cloning are faster and more transparent in the spreadsheet.</p>
+
+          <h2>Related terms</h2>
+
+          <ul>
+            <li><a href="/en/glossary/match-types/"><strong>Match types</strong></a>: one of the central columns in the bulk sheet</li>
+            <li><a href="/en/glossary/negative-keywords/"><strong>Negative keywords</strong></a>: weekly maintenance via bulk sheet is the most efficient way</li>
+            <li><a href="/en/glossary/search-term-report/"><strong>Search term report</strong></a>: provides the basis for weekly negative keyword hygiene</li>
+            <li><a href="/en/glossary/cpc/"><strong>CPC</strong></a>: the Bid column in the bulk sheet controls the maximum CPC</li>
+          </ul>
+
+          <div class="highlight-box">
+            <p><strong>In short:</strong> the bulk sheet is the efficiency tool for medium and large Amazon PPC accounts. Build a template, prepare bid rules as formulas, always make a backup, always check the validation report.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FINAL CTA ═══════════ -->
+  <section class="final-cta" id="kontakt">
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="wrap">
+      <span class="eyebrow reveal">Management</span>
+      <h2 class="reveal" style="--reveal-delay: 0.06s;">Is your account growing and manual UI work costing too much time? <span class="arrow">↗</span></h2>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">In ongoing management I take over bulk sheet maintenance completely: templates, bid rules and weekly negative keyword hygiene from the search term report.</p>
+      <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
+        <a class="kontakt-card kontakt-card-primary" href="/en/contact/#booking">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <div class="k-label">Book an intro call</div>
+          <div class="k-sub">15 min via Cal.eu</div>
+          <span class="k-arrow">↗</span>
+        </a>
+        <a class="kontakt-card" href="/en/amazon-ppc-management/">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <div class="k-label">Campaign management</div>
+          <div class="k-sub">Bulk sheet maintenance included</div>
+          <span class="k-arrow">↗</span>
+        </a>
+        <a class="kontakt-card" href="/en/amazon-ppc-audit/">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <div class="k-label">Account audit</div>
+          <div class="k-sub">Diagnosis in 48 hours</div>
+          <span class="k-arrow">↗</span>
+        </a>
+      </div>
+      <div class="trust reveal" style="--reveal-delay: 0.24s;">
+        <span>Amazon Ads Certified</span>
+        <span>Direct contact</span>
+        <span>Cancel monthly after the minimum term</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SEO FOOTER ═══════════ -->
+  <aside class="seo-footer" aria-label="Sitemap">
+    <div class="wrap">
+      <!-- FOOTER-NAV:START · zentrale Quelle: _partials/footer-nav.html · generiert via scripts/sync-footer-nav.js, nicht manuell editieren -->
+      <div class="seo-footer-grid">
+        <div class="seo-footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="/en/amazon-ppc-audit/">Account audit</a></li>
+            <li><a href="/en/amazon-ppc-strategy/">Strategy and setup</a></li>
+            <li><a href="/en/amazon-ppc-management/">Campaign management</a></li>
+            <li><a href="/en/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/en/switch-amazon-ppc-agency/">Switch agency</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/glossary/">Glossary</a></li>
+            <li><a href="/en/calculators/">Calculators</a></li>
+            <li><a href="/en/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/en/about/">About me</a></li>
+            <li><a href="/en/proof/">Proof</a></li>
+            <li><a href="/en/pricing/">Pricing</a></li>
+            <li><a href="/en/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="/impressum.html" hreflang="de" lang="de">Legal notice (German)</a></li>
+            <li><a href="/datenschutz.html" hreflang="de" lang="de">Privacy policy (German)</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- FOOTER-NAV:END -->
+      <div class="seo-footer-text">
+        <p>
+          The <strong>bulk sheet</strong> in <strong>Amazon PPC</strong> allows bulk editing of campaigns, keywords and bids with Excel. The standard workflow for accounts of medium size and above. <strong>Leon-Vincent Gamradt</strong>, Amazon PPC specialist in Berlin, takes over all bulk sheet maintenance in <a href="/en/amazon-ppc-management/">ongoing management</a>, including weekly negative keyword hygiene.
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+        <span class="copy">© 2026 BidWolf · A brand of LVG PPC</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ SCRIPTS ═══════════ -->
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

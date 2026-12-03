@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>CPC in Amazon PPC: Definition, Calculation · BidWolf</title>
+  <meta name="description" content="CPC in Amazon PPC explained simply. Definition, difference from bid, auction mechanics and optimization levers. From an Amazon PPC specialist in Berlin." />
+
+  <link rel="canonical" href="https://bidwolf.de/en/glossary/cpc/" />
+  <link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/cpc/" />
+  <link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/cpc/" />
+  <link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/cpc/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:site_name" content="BidWolf" />
+  <meta property="og:title" content="CPC in Amazon PPC: Definition, Calculation, Optimization" />
+  <meta property="og:description" content="CPC explained simply: difference from bid, auction mechanics and optimization levers." />
+  <meta property="og:url" content="https://bidwolf.de/en/glossary/cpc/" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="BidWolf, Amazon PPC specialist in Berlin" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CPC in Amazon PPC: Definition, Calculation, Optimization" />
+  <meta name="twitter:description" content="CPC explained simply: difference from bid, auction mechanics and optimization levers." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://bidwolf.de/en/glossary/cpc/#term",
+    "name": "CPC",
+    "alternateName": ["Cost per Click", "Click price"],
+    "description": "CPC (cost per click) is the average price you pay on Amazon for a click on your Sponsored ad. Formula: CPC = ad spend ÷ clicks.",
+    "inDefinedTermSet": "https://bidwolf.de/en/glossary/",
+    "url": "https://bidwolf.de/en/glossary/cpc/",
+    "termCode": "CPC"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bidwolf.de/en/" },
+      { "@type": "ListItem", "position": 2, "name": "Glossary", "item": "https://bidwolf.de/en/glossary/" },
+      { "@type": "ListItem", "position": 3, "name": "CPC", "item": "https://bidwolf.de/en/glossary/cpc/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <nav class="nav is-transparent" id="nav">
+    <div class="nav-inner">
+      <a href="/en/" class="nav-brand" aria-label="BidWolf home">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+      </a>
+      <div class="nav-links">
+        <div class="nav-group">
+          <a href="/en/services/" class="nav-group-trigger">
+            Services
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/amazon-ppc-audit/" role="menuitem"><strong>Account audit</strong><small>Diagnosis in 48 hours</small></a>
+            <a href="/en/amazon-ppc-strategy/" role="menuitem"><strong>Strategy and setup</strong><small>A rebuild from the ground up</small></a>
+            <a href="/en/amazon-ppc-management/" role="menuitem"><strong>Campaign management</strong><small>Ongoing optimization</small></a>
+            <a href="/en/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing optimization</small></a>
+          </div>
+        </div>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <div class="nav-group">
+          <a href="/en/calculators/" class="nav-group-trigger active">
+            Resources
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC articles</small></a>
+            <a href="/en/glossary/" role="menuitem"><strong>Glossary</strong><small>PPC terms explained</small></a>
+            <a href="/en/calculators/" role="menuitem"><strong>Calculators</strong><small>ACOS, bid, budget</small></a>
+            <a href="/en/faq/" role="menuitem"><strong>FAQ</strong><small>Common questions, answered honestly</small></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a class="nav-lang" href="/glossar/cpc/" hreflang="de" lang="de" aria-label="Deutsche Version" title="Deutsche Version">
+          <span>DE</span><span class="sep" aria-hidden="true">/</span><span aria-current="true">EN</span>
+        </a>
+        <a href="/en/contact/#form" class="nav-cta-secondary nav-msg" aria-label="Message me" title="Message me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="/en/contact/#booking" class="btn btn-primary btn-sm">Book a call <span class="arrow">↗</span></a>
+        <button class="nav-hamb" aria-label="Open menu" id="hamb">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <div class="nav-mobile-inner">
+        <a href="/en/services/">Services</a>
+        <a href="/en/amazon-ppc-audit/" class="nav-sub">Account audit</a>
+        <a href="/en/amazon-ppc-strategy/" class="nav-sub">Strategy and setup</a>
+        <a href="/en/amazon-ppc-management/" class="nav-sub">Campaign management</a>
+        <a href="/en/amazon-seo/" class="nav-sub nav-sub-end">Amazon SEO</a>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <a href="/en/blog/">Blog</a>
+        <a href="/en/glossary/">Glossary</a>
+        <a href="/en/calculators/">Calculators</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/glossar/cpc/" hreflang="de" lang="de">Deutsch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ COOKIE BANNER ═══════════ -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie notice">
+    <div class="cookie-banner-grid">
+      <p>This website uses cookies for anonymous statistics (Google Analytics, IP anonymized). Details in the <a href="/datenschutz.html" hreflang="de" lang="de">privacy policy (German)</a>.</p>
+      <div class="cookie-banner-buttons">
+        <button class="btn btn-ghost btn-sm" id="cookie-decline" type="button">Decline</button>
+        <button class="btn btn-primary btn-sm" id="cookie-accept" type="button">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ SUB-HERO ═══════════ -->
+  <header class="sub-hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <h1 class="reveal" style="--reveal-delay: 0.06s;">
+          CPC. <span class="arrow">↗</span>
+        </h1>
+        <p class="lead reveal" style="--reveal-delay: 0.14s;">
+          CPC stands for cost per click and is the average price you pay on Amazon for each click on your Sponsored ad. The direct driver of your ad spend.
+        </p>
+        <div class="hero-ctas reveal" style="--reveal-delay: 0.2s;">
+          <a href="#formel" class="btn btn-primary">See the calculation <span class="arrow">↗</span></a>
+          <a href="/en/contact/#booking" class="btn btn-ghost">Book a call</a>
+        </div>
+      </div>
+    </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <!-- ═══════════ ARTIKEL ═══════════ -->
+  <main>
+    <section class="article-section">
+      <div class="article-wrap">
+
+        <p class="article-meta-line reveal">
+          <a href="/en/glossary/">← Glossary</a>
+          &nbsp;·&nbsp; Amazon PPC &nbsp;·&nbsp; KPI
+        </p>
+
+        <h2 class="article-h1 reveal" style="--reveal-delay: 0.06s; font-size: clamp(28px, 4vw, 44px);">
+          What does CPC mean in Amazon PPC?
+        </h2>
+
+        <p class="glossar-lede reveal" style="--reveal-delay: 0.12s;">
+          CPC is the metric that shows what a single click really costs. On Amazon it is the result of an auction, not a fixed value you set.
+        </p>
+
+        <div class="article-body">
+
+          <h2 id="formel">The formula</h2>
+
+          <div class="highlight-box">
+            <p><strong>CPC = ad spend ÷ clicks</strong></p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Example: €250 in ad spend and 500 clicks give an average CPC of €0.50.</p>
+          </div>
+
+          <p>This formula shows the average click price after the fact. Beforehand, you do not control CPC directly but through your bid. What you actually pay is decided by the Amazon auction.</p>
+
+          <h2>Bid and CPC are not the same thing</h2>
+
+          <p>This is the most common beginner mistake. Your <strong>bid</strong> is the maximum you are willing to pay. The <strong>CPC</strong> is what you end up actually paying. Amazon uses a variant of a second-price auction: you pay enough to beat the next bidder, plus a small increment, not your full maximum.</p>
+
+          <div class="highlight-box">
+            <p><strong>Rule of thumb:</strong> Your actual CPC is often 20 to 40% below your bid.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">So if you bid €1.00, you do not pay €1.00 on average, but more like €0.60 to €0.80. With low competition, even considerably less.</p>
+          </div>
+
+          <h2>What drives CPC?</h2>
+
+          <ul>
+            <li><strong>Competition on the keyword:</strong> The more sellers bid on the same keyword, the more expensive the clicks.</li>
+            <li><strong>Match type:</strong> Exact is usually more expensive than broad, because the auction is more targeted.</li>
+            <li><strong>Placement:</strong> Top-of-search placements cost more than rest of search or product pages.</li>
+            <li><strong>Quality of your listing:</strong> Ads with a high <a href="/en/glossary/ctr/">CTR</a> and good conversion often get bid advantages in the auction.</li>
+            <li><strong>Time of day and seasonality:</strong> Q4 and sales events push CPCs up considerably.</li>
+          </ul>
+
+          <h2>Optimization levers: how to lower your CPC</h2>
+
+          <ul>
+            <li><strong>Negative keywords:</strong> Exclude irrelevant search terms so you do not bid in expensive auctions that bring you nothing.</li>
+            <li><strong>Match type strategy:</strong> Run search terms with a good ACOS in exact with a high bid, and exclude them as negatives in broad and auto. That way you only pay high where it pays off.</li>
+            <li><strong>Placement modifier:</strong> If top of search does not convert better for you than other placements, lower the modifier.</li>
+            <li><strong>Improve listing conversion:</strong> A higher <a href="/en/glossary/conversion-rate/">conversion rate</a> improves your competitive position in the auction over time.</li>
+            <li><strong>Targeted bid adjustments instead of blanket bid cuts:</strong> Manage per keyword and placement rather than cutting everywhere across the board.</li>
+          </ul>
+
+          <h2>Common mistakes around CPC</h2>
+
+          <p><strong>Mistake 1: Looking at CPC in isolation.</strong> A low CPC is not automatically good. If the clicks do not convert, even cheap traffic is wasted. Always read CPC together with <a href="/en/glossary/acos/">ACOS</a>, <a href="/en/glossary/conversion-rate/">conversion rate</a> and revenue.</p>
+
+          <p><strong>Mistake 2: Equating bid with CPC.</strong> Anyone who thinks a bid of €1.00 automatically means €1.00 per click plans too conservatively. Bid is the maximum, CPC is reality.</p>
+
+          <p><strong>Mistake 3: Cutting the bid immediately when CPC rises.</strong> If you reflexively cut bids when click prices rise, you lose <a href="/en/glossary/impression-share/">impression share</a> and with it visibility. Check conversion and ACOS first, then react.</p>
+
+          <p><strong>Mistake 4: Blanket bid increases for more volume.</strong> If you simply raise all bids by 20%, you drive up CPCs in places where it achieves nothing. Bid increases need a reason per keyword.</p>
+
+          <h2>Related terms</h2>
+
+          <ul>
+            <li><a href="/en/glossary/acos/"><strong>ACOS</strong></a>: The direct influence of CPC on advertising efficiency</li>
+            <li><a href="/en/glossary/roas/"><strong>ROAS</strong></a>: The inverse of ACOS, also directly dependent on CPC</li>
+            <li><a href="/en/glossary/ctr/"><strong>CTR</strong></a>: A high CTR often lowers CPC in the long run</li>
+            <li><a href="/en/glossary/impression-share/"><strong>Impression share</strong></a>: Impressions lost because bids are too low</li>
+            <li><a href="/en/glossary/conversion-rate/"><strong>Conversion rate</strong></a>: Makes expensive clicks affordable</li>
+          </ul>
+
+          <div class="highlight-box">
+            <p><strong>In short:</strong> CPC is not your bid, it is the result of the auction. You do not lower CPC with blanket bid cuts, but with targeting hygiene and a listing that wins in the auction.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FINAL CTA ═══════════ -->
+  <section class="final-cta" id="kontakt">
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="wrap">
+      <span class="eyebrow reveal">Audit</span>
+      <h2 class="reveal" style="--reveal-delay: 0.06s;">CPCs exploding, ACOS climbing with them? <span class="arrow">↗</span></h2>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">In 48 hours I analyze where your account bids in expensive auctions without paying off. With concrete levers for your bid strategy.</p>
+      <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
+        <a class="kontakt-card kontakt-card-primary" href="/en/contact/#booking">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <div class="k-label">Book an intro call</div>
+          <div class="k-sub">15 min via Cal.eu</div>
+          <span class="k-arrow">↗</span>
+        </a>
+        <a class="kontakt-card" href="/en/contact/#form">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/>
+            </svg>
+          </div>
+          <div class="k-label">Fill in the form</div>
+          <div class="k-sub">Budget, setup and goals in one step</div>
+          <span class="k-arrow">↗</span>
+        </a>
+        <a class="kontakt-card" href="https://www.linkedin.com/in/leon-vincent-gamradt" target="_blank" rel="noopener noreferrer me">
+          <div class="k-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.063 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div class="k-label">LinkedIn</div>
+          <div class="k-sub">Connect or send a message</div>
+          <span class="k-arrow">↗</span>
+        </a>
+      </div>
+      <div class="trust reveal" style="--reveal-delay: 0.24s;">
+        <span>Amazon Ads Certified</span>
+        <span>Direct contact</span>
+        <span>Cancel monthly after the minimum term</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SEO FOOTER ═══════════ -->
+  <aside class="seo-footer" aria-label="Sitemap">
+    <div class="wrap">
+      <!-- FOOTER-NAV:START · zentrale Quelle: _partials/footer-nav.html · generiert via scripts/sync-footer-nav.js, nicht manuell editieren -->
+      <div class="seo-footer-grid">
+        <div class="seo-footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="/en/amazon-ppc-audit/">Account audit</a></li>
+            <li><a href="/en/amazon-ppc-strategy/">Strategy and setup</a></li>
+            <li><a href="/en/amazon-ppc-management/">Campaign management</a></li>
+            <li><a href="/en/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/en/switch-amazon-ppc-agency/">Switch agency</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/glossary/">Glossary</a></li>
+            <li><a href="/en/calculators/">Calculators</a></li>
+            <li><a href="/en/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/en/about/">About me</a></li>
+            <li><a href="/en/proof/">Proof</a></li>
+            <li><a href="/en/pricing/">Pricing</a></li>
+            <li><a href="/en/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="/impressum.html" hreflang="de" lang="de">Legal notice (German)</a></li>
+            <li><a href="/datenschutz.html" hreflang="de" lang="de">Privacy policy (German)</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- FOOTER-NAV:END -->
+      <div class="seo-footer-text">
+        <p>
+          <strong>CPC</strong> (cost per click) is the average click price on <strong>Amazon Ads</strong>. Unlike the bid (your maximum), CPC only emerges in the auction. Anyone who wants to lower CPCs works on targeting hygiene, match type strategy and listing quality, not on blanket bid cuts. <strong>Leon-Vincent Gamradt</strong> offers <a href="/en/amazon-ppc-audit/">account audits</a> and <a href="/en/amazon-ppc-management/">campaign management</a> with a clear focus on CPC and <strong>ACOS</strong>.
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+        <span class="copy">© 2026 BidWolf · A brand of LVG PPC</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ SCRIPTS ═══════════ -->
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

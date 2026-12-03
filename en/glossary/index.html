@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Amazon PPC Glossary · Terms Explained Simply · BidWolf</title>
+  <meta name="description" content="Amazon PPC glossary by Leon-Vincent Gamradt: ACOS, TACOS, ROAS and more. Definitions, formulas and optimization levers from real account work." />
+
+  <link rel="canonical" href="https://bidwolf.de/en/glossary/" />
+  <link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/" />
+  <link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/" />
+  <link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:site_name" content="BidWolf" />
+  <meta property="og:title" content="Amazon PPC Glossary · Terms Explained Simply" />
+  <meta property="og:description" content="Definitions, formulas and optimization levers for the most important Amazon PPC terms, from real account work." />
+  <meta property="og:url" content="https://bidwolf.de/en/glossary/" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="BidWolf, Amazon PPC specialist in Berlin" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amazon PPC Glossary · Terms Explained Simply" />
+  <meta name="twitter:description" content="Definitions, formulas and optimization levers for the most important Amazon PPC terms, from real account work." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=3" />
+
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "@id": "https://bidwolf.de/en/glossary/#termset",
+    "url": "https://bidwolf.de/en/glossary/",
+    "name": "Amazon PPC Glossary",
+    "description": "Glossary of key Amazon PPC terms with definitions, formulas and optimization levers.",
+    "inLanguage": "en-US",
+    "hasDefinedTerm": [
+      { "@id": "https://bidwolf.de/en/glossary/acos/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/tacos/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/roas/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/cpc/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/ctr/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/conversion-rate/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/impression-share/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/sponsored-products/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/sponsored-brands/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/sponsored-display/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/match-types/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/negative-keywords/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/auto-vs-manual-campaign/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/placement-top-of-search/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/search-term-report/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/bid-strategy/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/amazon-marketing-cloud/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/bulk-sheet/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/amazon-dsp/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/brand-store/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/sponsored-brands-video/#term" },
+      { "@id": "https://bidwolf.de/en/glossary/amazon-attribution/#term" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <nav class="nav is-transparent" id="nav">
+    <div class="nav-inner">
+      <a href="/en/" class="nav-brand" aria-label="BidWolf home">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+      </a>
+      <div class="nav-links">
+        <div class="nav-group">
+          <a href="/en/services/" class="nav-group-trigger">
+            Services
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/amazon-ppc-audit/" role="menuitem"><strong>Account audit</strong><small>Diagnosis in 48 hours</small></a>
+            <a href="/en/amazon-ppc-strategy/" role="menuitem"><strong>Strategy and setup</strong><small>A rebuild from the ground up</small></a>
+            <a href="/en/amazon-ppc-management/" role="menuitem"><strong>Campaign management</strong><small>Ongoing optimization</small></a>
+            <a href="/en/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing optimization</small></a>
+          </div>
+        </div>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <div class="nav-group">
+          <a href="/en/calculators/" class="nav-group-trigger active">
+            Resources
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="/en/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC articles</small></a>
+            <a href="#" role="menuitem" class="active"><strong>Glossary</strong><small>PPC terms explained</small></a>
+            <a href="/en/calculators/" role="menuitem"><strong>Calculators</strong><small>ACOS, bid, budget</small></a>
+            <a href="/en/faq/" role="menuitem"><strong>FAQ</strong><small>Common questions, answered honestly</small></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a class="nav-lang" href="/glossar/" hreflang="de" lang="de" aria-label="Deutsche Version" title="Deutsche Version">
+          <span>DE</span><span class="sep" aria-hidden="true">/</span><span aria-current="true">EN</span>
+        </a>
+        <a href="/en/contact/#form" class="nav-cta-secondary nav-msg" aria-label="Message me" title="Message me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="/en/contact/#booking" class="btn btn-primary btn-sm">Book a call <span class="arrow">↗</span></a>
+        <button class="nav-hamb" aria-label="Open menu" id="hamb">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <div class="nav-mobile-inner">
+        <a href="/en/services/">Services</a>
+        <a href="/en/amazon-ppc-audit/" class="nav-sub">Account audit</a>
+        <a href="/en/amazon-ppc-strategy/" class="nav-sub">Strategy and setup</a>
+        <a href="/en/amazon-ppc-management/" class="nav-sub">Campaign management</a>
+        <a href="/en/amazon-seo/" class="nav-sub nav-sub-end">Amazon SEO</a>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/about/">About</a>
+        <a href="/en/blog/">Blog</a>
+        <a href="#" class="active">Glossary</a>
+        <a href="/en/calculators/">Calculators</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/glossar/" hreflang="de" lang="de">Deutsch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ COOKIE BANNER ═══════════ -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie notice">
+    <div class="cookie-banner-grid">
+      <p>This website uses cookies for anonymous statistics (Google Analytics, IP anonymized). Details in the <a href="/datenschutz.html" hreflang="de" lang="de">privacy policy (German)</a>.</p>
+      <div class="cookie-banner-buttons">
+        <button class="btn btn-ghost btn-sm" id="cookie-decline" type="button">Decline</button>
+        <button class="btn btn-primary btn-sm" id="cookie-accept" type="button">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ SUB-HERO ═══════════ -->
+  <header class="sub-hero">
+    <div class="sub-hero-inner wrap">
+      <span class="eyebrow">Amazon PPC Glossary</span>
+      <h1 class="reveal" style="--reveal-delay: 0.06s;">Amazon PPC terms explained simply.</h1>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">
+        The most important Amazon PPC terms with formulas, worked examples and optimization levers. From real account work, not from a textbook.
+      </p>
+    </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <!-- ═══════════ GLOSSARY LIST ═══════════ -->
+  <main>
+    <section class="list-section">
+      <div class="wrap" style="max-width: 800px;">
+
+        <!-- Filter bar -->
+        <div class="glossar-filter-bar reveal">
+          <div class="glossar-filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="kennzahlen">Metrics</button>
+            <button class="filter-btn" data-filter="anzeigenformate">Ad formats</button>
+            <button class="filter-btn" data-filter="kampagnensteuerung">Campaign control</button>
+            <button class="filter-btn" data-filter="analyse">Analysis &amp; tools</button>
+          </div>
+          <input class="glossar-search" type="search" placeholder="Search for a term…" aria-label="Search the glossary" />
+        </div>
+
+        <div class="blog-list">
+
+          <a class="blog-card reveal" href="/en/glossary/acos/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Efficiency · Campaign level</div>
+            <div class="blog-card-title">ACOS</div>
+            <p class="blog-card-teaser">
+              Advertising Cost of Sales. The ratio of ad spend to ad revenue. The central efficiency metric in Amazon PPC management, but only meaningful in relation to margin.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/tacos/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Strategy · Account level</div>
+            <div class="blog-card-title">TACOS</div>
+            <p class="blog-card-teaser">
+              Total Advertising Cost of Sales. Ad spend in relation to total revenue. The most important metric at account level, because it also includes organic sales.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/roas/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Efficiency · Performance marketing</div>
+            <div class="blog-card-title">ROAS</div>
+            <p class="blog-card-teaser">
+              Return on Ad Spend. Ad revenue per €1 invested in advertising. On Amazon the inverse of ACOS, and in performance marketing often the more familiar language.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/cpc/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Costs · Auction</div>
+            <div class="blog-card-title">CPC</div>
+            <p class="blog-card-teaser">
+              Cost per Click. The actual price per click, not to be confused with the bid. The result of the Amazon auction and a direct driver of ACOS and ROAS.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/ctr/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Funnel · Ad performance</div>
+            <div class="blog-card-title">CTR</div>
+            <p class="blog-card-teaser">
+              Click-Through Rate. The share of impressions that lead to a click. Measures whether your ad works in the search results. Determined primarily by main image, title and reviews.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/conversion-rate/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Funnel · Listing</div>
+            <div class="blog-card-title">Conversion Rate</div>
+            <p class="blog-card-teaser">
+              The share of clicks that lead to an order. Much higher on Amazon than in web shops and the real lever behind ACOS, ROAS and TACOS. It is decided in the listing, not in the campaign manager.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/impression-share/" data-cat="kennzahlen">
+            <div class="blog-card-meta">KPI · Visibility · Auction</div>
+            <div class="blog-card-title">Impression Share</div>
+            <p class="blog-card-teaser">
+              The share of impressions you received out of the impressions you could have received. Shows where you are giving away reach, especially relevant for defending brand keywords.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/sponsored-products/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Campaign format · Targeting · Amazon Advertising</div>
+            <div class="blog-card-title">Sponsored Products</div>
+            <p class="blog-card-teaser">
+              The most widely used ad format on Amazon. Keyword-based or product-based CPC ads that appear in search results and on product detail pages. The foundation of every Amazon PPC strategy.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/sponsored-brands/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Campaign format · Brand · Amazon Advertising</div>
+            <div class="blog-card-title">Sponsored Brands</div>
+            <p class="blog-card-teaser">
+              The visibility format on Amazon: appears at the very top of search results and shows a logo, a headline and up to three products. Requires Brand Registry.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/sponsored-display/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Campaign format · Retargeting · Amazon Advertising</div>
+            <div class="blog-card-title">Sponsored Display</div>
+            <p class="blog-card-teaser">
+              Amazon's display retargeting format. Appears on product detail pages, in search results and outside Amazon. No keyword targeting, but audience and product targeting.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/match-types/" data-cat="kampagnensteuerung">
+            <div class="blog-card-meta">Targeting · Campaign mechanics · Keywords</div>
+            <div class="blog-card-title">Match Types</div>
+            <p class="blog-card-teaser">
+              Exact, Phrase or Broad: match types control how closely a search query has to match a keyword. The choice sets the trade-off between reach and control.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/negative-keywords/" data-cat="kampagnensteuerung">
+            <div class="blog-card-meta">Targeting · Optimization · ACOS</div>
+            <div class="blog-card-title">Negative Keywords</div>
+            <p class="blog-card-teaser">
+              Search terms for which an ad should not be served. The most effective single tool for lowering ACOS. Without regular upkeep, every Broad campaign burns a considerable amount of budget.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/auto-vs-manual-campaign/" data-cat="kampagnensteuerung">
+            <div class="blog-card-meta">Campaign structure · Targeting · Strategy</div>
+            <div class="blog-card-title">Auto vs. Manual Campaign</div>
+            <p class="blog-card-teaser">
+              Auto campaigns leave targeting to Amazon and serve discovery. Manual campaigns give you full keyword control. The two complement each other with a clear division of roles.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/placement-top-of-search/" data-cat="kampagnensteuerung">
+            <div class="blog-card-meta">Campaign mechanics · Visibility · Bid optimization</div>
+            <div class="blog-card-title">Placement: Top of Search</div>
+            <p class="blog-card-teaser">
+              The most expensive and often highest-converting ad position on Amazon. The placement modifier adds a percentage markup to the base bid for top-of-search positions.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/search-term-report/" data-cat="analyse">
+            <div class="blog-card-meta">Analysis · Reporting · Amazon PPC</div>
+            <div class="blog-card-title">Search Term Report</div>
+            <p class="blog-card-teaser">
+              The search term report shows the exact search queries your ads were served for. The most important source for negative keywords, keyword expansion and conversion analysis.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/bid-strategy/" data-cat="kampagnensteuerung">
+            <div class="blog-card-meta">Campaign control · Bids · Optimization</div>
+            <div class="blog-card-title">Bid Strategy</div>
+            <p class="blog-card-teaser">
+              Dynamic Bids Down Only, Up and Down or Fixed Bids: the choice of bid strategy determines how aggressively Amazon adjusts your bids in real time. Chosen wrongly, it costs you ACOS points. Used right, it lowers ACOS.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/amazon-marketing-cloud/" data-cat="analyse">
+            <div class="blog-card-meta">Attribution · Cross-channel · Advanced analytics</div>
+            <div class="blog-card-title">Amazon Marketing Cloud</div>
+            <p class="blog-card-teaser">
+              AMC is Amazon's SQL-based analysis environment for anonymized event data. Enables cross-channel attribution, path analysis and custom audiences that do not exist in the standard dashboard.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/bulk-sheet/" data-cat="analyse">
+            <div class="blog-card-meta">Campaign upkeep · Efficiency · Bulk editing</div>
+            <div class="blog-card-title">Bulk Sheet</div>
+            <p class="blog-card-teaser">
+              Amazon Advertising's Excel-based export and import format. Enables bulk changes to keywords, bids and campaigns that you would otherwise click through one by one in the UI. Indispensable beyond a certain account size.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/amazon-dsp/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Display · Programmatic · Upper funnel</div>
+            <div class="blog-card-title">Amazon DSP</div>
+            <p class="blog-card-teaser">
+              Amazon's programmatic display platform. Audiences based on purchase behavior, remarketing outside Amazon and upper-funnel reach for brands that want to go beyond sponsored ads.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/brand-store/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Brand · Landing page · Brand Registry</div>
+            <div class="blog-card-title">Brand Store</div>
+            <p class="blog-card-teaser">
+              The free brand shop on Amazon and the only place without competitor ads. As a landing page for Sponsored Brands and external traffic, it belongs in every serious PPC setup.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/sponsored-brands-video/" data-cat="anzeigenformate">
+            <div class="blog-card-meta">Video · Ad format · Search results</div>
+            <div class="blog-card-title">Sponsored Brands Video</div>
+            <p class="blog-card-teaser">
+              Video ads right in the Amazon search results: autoplay without sound, its own placement, CPC billing. In many accounts the format with the highest click-through rate.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+          <a class="blog-card reveal" href="/en/glossary/amazon-attribution/" data-cat="analyse">
+            <div class="blog-card-meta">Analysis · External traffic · Brand Referral Bonus</div>
+            <div class="blog-card-title">Amazon Attribution</div>
+            <p class="blog-card-teaser">
+              Measures what external traffic from Google, Meta or your newsletter triggers on Amazon: clicks, add-to-carts, purchases per channel. Including the credit through the Brand Referral Bonus.
+            </p>
+            <span class="blog-card-link">Read definition ↗</span>
+          </a>
+
+        </div>
+        <p class="glossar-no-results" id="glossar-no-results">No term found.</p>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ FINAL CTA ═══════════ -->
+    <section class="final-cta" id="kontakt">
+      <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="wrap">
+        <span class="eyebrow reveal">Contact</span>
+        <h2 class="reveal" style="--reveal-delay: 0.06s;">Theory understood, account still unclear? <span class="arrow">↗</span></h2>
+        <p class="lead reveal" style="--reveal-delay: 0.12s;">A 15-minute intro call, no pitch. I'll tell you where your account stands right now and what makes sense next.</p>
+        <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
+          <a class="kontakt-card kontakt-card-primary" href="/en/contact/#booking">
+            <div class="k-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <div class="k-label">Book an intro call</div>
+            <div class="k-sub">15 min via Cal.eu</div>
+            <span class="k-arrow">↗</span>
+          </a>
+          <a class="kontakt-card" href="/en/contact/#form">
+            <div class="k-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/>
+              </svg>
+            </div>
+            <div class="k-label">Fill in the form</div>
+            <div class="k-sub">Budget, setup and goals in one step</div>
+            <span class="k-arrow">↗</span>
+          </a>
+          <a class="kontakt-card" href="https://www.linkedin.com/in/leon-vincent-gamradt" target="_blank" rel="noopener noreferrer me">
+            <div class="k-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.063 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="k-label">LinkedIn</div>
+            <div class="k-sub">Connect or send a message</div>
+            <span class="k-arrow">↗</span>
+          </a>
+        </div>
+        <div class="trust reveal" style="--reveal-delay: 0.24s;">
+          <span>Amazon Ads Certified</span>
+          <span>Direct contact</span>
+          <span>Cancel monthly after the minimum term</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ SEO FOOTER ═══════════ -->
+  <aside class="seo-footer" aria-label="Sitemap">
+    <div class="wrap">
+      <!-- FOOTER-NAV:START · zentrale Quelle: _partials/footer-nav.html · generiert via scripts/sync-footer-nav.js, nicht manuell editieren -->
+      <div class="seo-footer-grid">
+        <div class="seo-footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="/en/amazon-ppc-audit/">Account audit</a></li>
+            <li><a href="/en/amazon-ppc-strategy/">Strategy and setup</a></li>
+            <li><a href="/en/amazon-ppc-management/">Campaign management</a></li>
+            <li><a href="/en/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/en/switch-amazon-ppc-agency/">Switch agency</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/glossary/">Glossary</a></li>
+            <li><a href="/en/calculators/">Calculators</a></li>
+            <li><a href="/en/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/en/about/">About me</a></li>
+            <li><a href="/en/proof/">Proof</a></li>
+            <li><a href="/en/pricing/">Pricing</a></li>
+            <li><a href="/en/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="seo-footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="/impressum.html" hreflang="de" lang="de">Legal notice (German)</a></li>
+            <li><a href="/datenschutz.html" hreflang="de" lang="de">Privacy policy (German)</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- FOOTER-NAV:END -->
+      <div class="seo-footer-text">
+        <p>
+          The <strong>Amazon PPC glossary</strong> by <strong>Leon-Vincent Gamradt</strong> explains the most important terms around <strong>Amazon Advertising</strong>: ACOS, TACOS, ROAS, CPC, Sponsored Products and more. Definitions, formulas, worked examples and optimization levers from day-to-day account work. For deeper insights, see the <a href="/en/blog/">blog</a>, and for hands-on execution, <a href="/en/amazon-ppc-management/">campaign management</a> or an <a href="/en/amazon-ppc-audit/">account audit</a>.
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/logo-primary.svg?v=4" alt="BidWolf" />
+        <span class="copy">© 2026 BidWolf · A brand of LVG PPC</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+  <script>
+    (function () {
+      var cards = Array.from(document.querySelectorAll('.blog-card[data-cat]'));
+      var btns  = Array.from(document.querySelectorAll('.filter-btn'));
+      var input = document.querySelector('.glossar-search');
+      var noRes = document.getElementById('glossar-no-results');
+      var activeFilter = 'all';
+
+      function applyFilter() {
+        var q = input ? input.value.toLowerCase().trim() : '';
+        var visible = 0;
+        cards.forEach(function (card) {
+          var catOk  = activeFilter === 'all' || card.dataset.cat === activeFilter;
+          var textOk = !q || card.textContent.toLowerCase().includes(q);
+          var show   = catOk && textOk;
+          card.classList.toggle('is-hidden', !show);
+          if (show) visible++;
+        });
+        if (noRes) noRes.classList.toggle('visible', visible === 0);
+      }
+
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          activeFilter = btn.dataset.filter;
+          applyFilter();
+        });
+      });
+
+      if (input) input.addEventListener('input', applyFilter);
+    })();
+  </script>
+</body>
+</html>
