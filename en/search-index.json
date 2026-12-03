@@ -1,0 +1,12 @@
+[
+  {"title":"Home","desc":"Amazon PPC management from Berlin. A flat monthly fee, every decision measured against your break-even ACOS.","url":"/en/","cat":"Page"},
+  {"title":"Services","desc":"Account audit, strategy and setup, campaign management and listing optimization. Which service fits which situation.","url":"/en/services/","cat":"Page"},
+  {"title":"Account audit","desc":"Analysis of your Amazon Ads account in 48 hours. Campaign structure, keywords, bids, budgets.","url":"/en/services/#audit","cat":"Service"},
+  {"title":"Strategy and setup","desc":"Rebuilding your Amazon PPC structure. Keyword research, campaign architecture, targeting strategy.","url":"/en/services/#setup","cat":"Service"},
+  {"title":"Campaign management","desc":"Ongoing management of Sponsored Products, Brands and Display. Weekly update, monthly report, flat fee.","url":"/en/amazon-ppc-management/","cat":"Service"},
+  {"title":"Amazon SEO","desc":"Listing optimization: title, bullet points, backend keywords and A+ content.","url":"/en/services/#seo","cat":"Service"},
+  {"title":"Pricing","desc":"Starter from €900, Growth from €2,100, Scale from €3,200 per month. Ramp-up phase for new brands, audit from €350.","url":"/en/pricing/","cat":"Page"},
+  {"title":"About","desc":"Leon-Vincent Gamradt, Amazon PPC specialist from Berlin. 5 years, 100+ accounts, certified five times.","url":"/en/about/","cat":"Page"},
+  {"title":"Contact","desc":"Book a 15-minute intro call, write an email or use the form.","url":"/en/contact/","cat":"Page"},
+  {"title":"FAQ","desc":"Common questions on costs, minimum term, onboarding, reporting and results, answered honestly.","url":"/en/faq/","cat":"Page"}
+]
