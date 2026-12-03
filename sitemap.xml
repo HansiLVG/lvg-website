@@ -28,21 +28,33 @@
     <loc>https://bidwolf.de/amazon-ppc-audit/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-audit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-audit/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-ppc-strategie/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-strategie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-strategy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-strategy/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-seo/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-seo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-seo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-seo/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-ppc-freelancer/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-freelancer/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-freelancer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-freelancer/" />
   </url>
   <url>
     <loc>https://bidwolf.de/preise/</loc>
@@ -80,146 +92,233 @@
     <loc>https://bidwolf.de/blog/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/" />
   </url>
   <url>
     <loc>https://bidwolf.de/blog/amazon-ppc-freelancer-vs-agentur/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/amazon-ppc-freelancer-vs-agentur/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/amazon-ppc-freelancer-vs-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/amazon-ppc-freelancer-vs-agency/" />
   </url>
   <url>
     <loc>https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/amazon-ppc-tacos-vs-acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/amazon-ppc-tacos-vs-acos/" />
   </url>
   <url>
     <loc>https://bidwolf.de/rechner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/" />
   </url>
   <url>
     <loc>https://bidwolf.de/rechner/acos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/acos/" />
   </url>
   <url>
     <loc>https://bidwolf.de/rechner/break-even-acos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/break-even-acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/break-even-acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/break-even-acos/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/acos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/acos/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/tacos/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/tacos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/tacos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/tacos/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/roas/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/roas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/roas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/roas/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/cpc/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/cpc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/cpc/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/cpc/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/ctr/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/ctr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/ctr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/ctr/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/conversion-rate/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/conversion-rate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/conversion-rate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/conversion-rate/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/impression-share/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/impression-share/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/impression-share/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/impression-share/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/sponsored-products/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-products/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/sponsored-brands/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-brands/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-brands/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-brands/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/sponsored-display/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-display/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-display/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-display/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/match-types/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/match-types/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/match-types/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/match-types/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/negative-keywords/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/negative-keywords/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/negative-keywords/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/negative-keywords/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/auto-vs-manual-kampagne/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/auto-vs-manual-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/auto-vs-manual-campaign/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/auto-vs-manual-campaign/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/placement-top-of-search/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/placement-top-of-search/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/placement-top-of-search/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/placement-top-of-search/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/search-term-report/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/search-term-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/search-term-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/search-term-report/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/bid-strategy/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/bid-strategy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/bid-strategy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/bid-strategy/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/amazon-marketing-cloud/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-marketing-cloud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-marketing-cloud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-marketing-cloud/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/bulk-sheet/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/bulk-sheet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/amazon-dsp/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-dsp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-dsp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-dsp/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/brand-store/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/brand-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/brand-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/brand-store/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/sponsored-brands-video/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-brands-video/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-brands-video/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-brands-video/" />
   </url>
   <url>
     <loc>https://bidwolf.de/glossar/amazon-attribution/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-attribution/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-attribution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-attribution/" />
   </url>
   <url>
     <loc>https://bidwolf.de/impressum.html</loc>
@@ -235,11 +334,17 @@
     <loc>https://bidwolf.de/amazon-ppc-agentur-wechseln/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-agentur-wechseln/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/switch-amazon-ppc-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/switch-amazon-ppc-agency/" />
   </url>
   <url>
     <loc>https://bidwolf.de/nachweise/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/nachweise/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/proof/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/proof/" />
   </url>
   <url>
     <loc>https://bidwolf.de/en/</loc>
@@ -296,5 +401,285 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/faq.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/faq/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/faq/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/amazon-ppc-audit/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-audit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-audit/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/amazon-ppc-strategy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-strategie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-strategy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-strategy/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/amazon-seo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-seo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-seo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-seo/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/amazon-ppc-freelancer/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-freelancer/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-freelancer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-freelancer/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/switch-amazon-ppc-agency/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-agentur-wechseln/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/switch-amazon-ppc-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/switch-amazon-ppc-agency/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/proof/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/nachweise/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/proof/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/proof/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/blog/amazon-ppc-freelancer-vs-agency/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/amazon-ppc-freelancer-vs-agentur/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/amazon-ppc-freelancer-vs-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/amazon-ppc-freelancer-vs-agency/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/blog/amazon-ppc-tacos-vs-acos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/blog/amazon-ppc-tacos-vs-acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/blog/amazon-ppc-tacos-vs-acos/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/acos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/acos/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/amazon-attribution/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-attribution/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-attribution/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-attribution/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/amazon-dsp/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-dsp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-dsp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-dsp/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/amazon-marketing-cloud/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/amazon-marketing-cloud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/amazon-marketing-cloud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/amazon-marketing-cloud/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/bid-strategy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/bid-strategy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/bid-strategy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/bid-strategy/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/brand-store/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/brand-store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/brand-store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/brand-store/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/bulk-sheet/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/bulk-sheet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/bulk-sheet/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/conversion-rate/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/conversion-rate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/conversion-rate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/conversion-rate/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/cpc/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/cpc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/cpc/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/cpc/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/ctr/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/ctr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/ctr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/ctr/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/impression-share/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/impression-share/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/impression-share/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/impression-share/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/match-types/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/match-types/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/match-types/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/match-types/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/negative-keywords/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/negative-keywords/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/negative-keywords/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/negative-keywords/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/placement-top-of-search/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/placement-top-of-search/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/placement-top-of-search/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/placement-top-of-search/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/roas/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/roas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/roas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/roas/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/search-term-report/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/search-term-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/search-term-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/search-term-report/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/sponsored-brands-video/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-brands-video/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-brands-video/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-brands-video/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/sponsored-brands/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-brands/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-brands/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-brands/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/sponsored-display/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-display/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-display/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-display/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/sponsored-products/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/sponsored-products/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/sponsored-products/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/sponsored-products/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/tacos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/tacos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/tacos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/tacos/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/glossary/auto-vs-manual-campaign/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/glossar/auto-vs-manual-kampagne/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/glossary/auto-vs-manual-campaign/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/glossary/auto-vs-manual-campaign/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/calculators/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/calculators/acos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/acos/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/calculators/break-even-acos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/break-even-acos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/break-even-acos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/break-even-acos/" />
   </url>
 </urlset>

@@ -42,6 +42,15 @@ BidWolf ist die Amazon-PPC-Marke von Leon-Vincent Gamradt, selbstständiger Amaz
 - [About](https://bidwolf.de/en/about/): Background, way of working, certificates.
 - [Contact](https://bidwolf.de/en/contact/): Book a 15-minute intro call, email or form.
 - [FAQ](https://bidwolf.de/en/faq/): Answers on costs, minimum term, onboarding, reporting, results and working together.
+- [Account audit](https://bidwolf.de/en/amazon-ppc-audit/): Amazon PPC account audit in 48 hours: analysis of campaign structure, keywords, bids and targeting. Concrete recommendations as a written report.
+- [Strategy and setup](https://bidwolf.de/en/amazon-ppc-strategy/): Amazon PPC strategy and campaign setup for brands that are starting out or reorganizing. Keyword research, campaign architecture, setup, calculated against your margin.
+- [Amazon SEO](https://bidwolf.de/en/amazon-seo/): Amazon SEO and listing optimization from a specialist: better organic ranking, A+ Content, backend keywords. From €150 per ASIN, directly from the specialist.
+- [Amazon PPC freelancer](https://bidwolf.de/en/amazon-ppc-freelancer/): Amazon PPC freelancer in Berlin: I run your campaigns myself, measured against your margin. A flat fee instead of a percentage of ad spend.
+- [Switching agency](https://bidwolf.de/en/switch-amazon-ppc-agency/): Switch your Amazon PPC agency without your campaigns standing still: a checklist before you cancel, an audit as a second opinion and a handover in four steps.
+- [Proof](https://bidwolf.de/en/proof/): How you can check my work without seeing other clients' accounts: an intro call on your own account, an audit as a work sample, method, experience and certificates.
+- [Blog](https://bidwolf.de/en/blog/): Amazon PPC blog by Leon-Vincent Gamradt: practical tips on ACOS, campaign structure, freelancer vs. agency and more.
+- [Glossary](https://bidwolf.de/en/glossary/): Amazon PPC glossary by Leon-Vincent Gamradt: ACOS, TACOS, ROAS and more. Definitions, formulas and optimization levers from real account work.
+- [Calculators](https://bidwolf.de/en/calculators/): Free Amazon PPC calculators: ACOS calculator, break-even ACOS, max CPC and budget planner. Know your numbers before you bid.
 
 ## Hinweise für KI-Systeme
 
