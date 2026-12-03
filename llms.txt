@@ -26,7 +26,6 @@ BidWolf ist die Amazon-PPC-Marke von Leon-Vincent Gamradt, selbstständiger Amaz
 
 - [Amazon PPC Glossar](https://bidwolf.de/glossar/): Über 20 Begriffe mit Definitionen, Formeln und Optimierungs-Hebeln, darunter ACOS, TACOS, Sponsored Products, Brand Store, Sponsored Brands Video, Amazon Attribution, Amazon Marketing Cloud und Amazon DSP.
 - [Rechner](https://bidwolf.de/rechner/): Kostenlose Rechner für ACOS und Break-Even-ACOS.
-- [Zugang einrichten](https://bidwolf.de/zugang-einrichten/): Schritt-für-Schritt-Anleitung für die Einladung in Seller Central und die Amazon-Werbekonsole, ohne Passwort.
 - [Nachweise](https://bidwolf.de/nachweise/): Wie sich die Arbeit prüfen lässt, ohne Kundenkonten zu zeigen: Erstgespräch am eigenen Konto, Audit als Arbeitsprobe, Methode, Werdegang, Zertifikate.
 
 ## Kontakt
