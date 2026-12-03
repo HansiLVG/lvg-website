@@ -69,7 +69,7 @@ Streifenpalette (in beiden Modi gleich): `--stripe-1` Rostrot `#CC4422` · `--st
 
 ## Streifenband
 
-Wiederkehrendes Motiv, gleiche Form wie der LinkedIn-Header: drei Reihen Rost, Orange, Senf, die oberen zwei brechen im 45°-Winkel auf Petrol und Blau.
+Wiederkehrendes Motiv, gleiche Form wie der LinkedIn-Header: drei Reihen Rost, Orange, Senf, die oberen zwei brechen im 45°-Winkel auf Petrol und Blau. Die Bruchkante steigt nach rechts wie das ↗ (seit 03.12.2026, unten bricht die Reihe zuerst). Gilt auch für OG-Bild und LinkedIn-Header.
 
 ```html
 <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>

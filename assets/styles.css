@@ -3578,7 +3578,8 @@ main a[href*="/glossar/"]:hover {
 }
 :root:not([data-theme="dark"]) .nav-brand img { opacity: 0; }
 
-/* Streifenband: drei Reihen, die oberen zwei brechen im 45°-Winkel von warm auf kühl */
+/* Streifenband: drei Reihen, die oberen zwei brechen im 45°-Winkel von warm auf kühl.
+   Die Bruchkante steigt nach rechts (wie das ↗), unten bricht die Reihe zuerst. */
 .stripes {
   --sh: 18px;   /* Höhe je Streifen */
   --brk: 62%;   /* Beginn des Bruchs in der obersten Reihe */
@@ -3594,10 +3595,10 @@ main a[href*="/glossar/"]:hover {
   content: "";
   position: absolute;
   top: 0; bottom: 0; right: 0;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, var(--sh) 100%);
+  clip-path: polygon(var(--sh) 0, 100% 0, 100% 100%, 0 100%);
 }
-.stripes > span:nth-child(1)::after { left: var(--brk); background: var(--stripe-4); }
-.stripes > span:nth-child(2)::after { left: calc(var(--brk) + var(--sh)); background: var(--stripe-5); }
+.stripes > span:nth-child(1)::after { left: calc(var(--brk) + var(--sh)); background: var(--stripe-4); }
+.stripes > span:nth-child(2)::after { left: var(--brk); background: var(--stripe-5); }
 @media (max-width: 720px) { .stripes { --sh: 12px; --brk: 56%; } }
 
 /* Hero: Creme-Fläche, Band läuft unten über die volle Breite */

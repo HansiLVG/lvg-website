@@ -176,13 +176,14 @@ def icon_image(size, bg, pad_ratio):
 
 
 def draw_stripes(d, width, y, sh, brk):
-    """Streifenband wie .stripes in styles.css: drei Reihen, oben zwei mit 45°-Bruch."""
+    """Streifenband wie .stripes in styles.css: drei Reihen, oben zwei mit 45°-Bruch.
+    Die Bruchkante steigt nach rechts, die untere Reihe bricht zuerst."""
     for i, farbe in enumerate(STRIPES[:3]):
         d.rectangle([0, y + i * sh, width, y + (i + 1) * sh], fill=farbe)
     for i, farbe in enumerate(STRIPES[3:]):
-        links = brk + i * sh
+        links = brk + (1 - i) * sh
         y0, y1 = y + i * sh, y + (i + 1) * sh
-        d.polygon([(links, y0), (width, y0), (width, y1), (links + sh, y1)], fill=farbe)
+        d.polygon([(links + sh, y0), (width, y0), (width, y1), (links, y1)], fill=farbe)
 
 
 def og_image():
