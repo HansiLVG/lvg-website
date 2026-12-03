@@ -1,10 +1,12 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>CPC bei Amazon PPC: Definition, Berechnung, Optimierung · BidWolf</title>
+  <title>CPC bei Amazon PPC: Definition, Berechnung · BidWolf</title>
   <meta name="description" content="CPC bei Amazon PPC einfach erklärt. Definition, Unterschied zu Bid, Auction-Mechanik und Optimierungs-Hebel. Vom Amazon PPC Spezialisten aus Berlin." />
 
   <link rel="canonical" href="https://bidwolf.de/glossar/cpc/" />
@@ -16,7 +18,7 @@
   <meta property="og:title" content="CPC bei Amazon PPC: Definition, Berechnung, Optimierung" />
   <meta property="og:description" content="CPC einfach erklärt: Unterschied zu Bid, Auction-Mechanik und Optimierungs-Hebel." />
   <meta property="og:url" content="https://bidwolf.de/glossar/cpc/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CPC bei Amazon PPC: Definition, Berechnung, Optimierung" />
   <meta name="twitter:description" content="CPC einfach erklärt: Unterschied zu Bid, Auction-Mechanik und Optimierungs-Hebel." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -42,7 +44,7 @@
     "@id": "https://bidwolf.de/glossar/cpc/#term",
     "name": "CPC",
     "alternateName": ["Cost per Click", "Klickpreis"],
-    "description": "CPC (Cost per Click) ist der durchschnittliche Preis, den Du auf Amazon für einen Klick auf Deine Sponsored-Anzeige zahlst. Formel: CPC = Werbeausgaben ÷ Klicks.",
+    "description": "CPC (Cost per Click) ist der durchschnittliche Preis, den du auf Amazon für einen Klick auf deine Sponsored-Anzeige zahlst. Formel: CPC = Werbeausgaben ÷ Klicks.",
     "inDefinedTermSet": "https://bidwolf.de/glossar/",
     "url": "https://bidwolf.de/glossar/cpc/",
     "termCode": "CPC"
@@ -77,7 +79,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -85,17 +87,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -119,7 +120,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -139,20 +140,14 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · KPI · Amazon PPC
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           CPC. <span class="arrow">↗</span>
         </h1>
         <p class="lead reveal" style="--reveal-delay: 0.14s;">
-          CPC steht für Cost per Click (Klickpreis) und ist der durchschnittliche Preis, den Du auf Amazon je Klick auf Deine Sponsored-Anzeige zahlst. Der direkte Treiber Deiner Werbeausgaben.
+          CPC steht für Cost per Click (Klickpreis) und ist der durchschnittliche Preis, den du auf Amazon je Klick auf deine Sponsored-Anzeige zahlst. Der direkte Treiber deiner Werbeausgaben.
         </p>
         <div class="hero-ctas reveal" style="--reveal-delay: 0.2s;">
           <a href="#formel" class="btn btn-primary">Zur Berechnung <span class="arrow">↗</span></a>
@@ -160,6 +155,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -177,7 +173,7 @@
         </h2>
 
         <p class="glossar-lede reveal" style="--reveal-delay: 0.12s;">
-          CPC ist die Kennzahl, die zeigt, was ein einzelner Klick wirklich kostet. Auf Amazon ist sie das Ergebnis einer Auktion, nicht ein fixer Wert, den Du einstellst.
+          CPC ist die Kennzahl, die zeigt, was ein einzelner Klick wirklich kostet. Auf Amazon ist sie das Ergebnis einer Auktion, nicht ein fixer Wert, den du einstellst.
         </p>
 
         <div class="article-body">
@@ -186,18 +182,18 @@
 
           <div class="highlight-box">
             <p><strong>CPC = Werbeausgaben ÷ Klicks</strong></p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 250 EUR Werbeausgaben und 500 Klicks ergeben einen durchschnittlichen CPC von 0,50 EUR.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 250 € Werbeausgaben und 500 Klicks ergeben einen durchschnittlichen CPC von 0,50 €.</p>
           </div>
 
-          <p>Diese Formel zeigt den durchschnittlichen Klickpreis im Nachhinein. Im Vorhinein steuerst Du den CPC nicht direkt, sondern über Dein Gebot (Bid). Was Du tatsächlich zahlst, entscheidet die Amazon-Auktion.</p>
+          <p>Diese Formel zeigt den durchschnittlichen Klickpreis im Nachhinein. Im Vorhinein steuerst du den CPC nicht direkt, sondern über dein Gebot (Bid). Was du tatsächlich zahlst, entscheidet die Amazon-Auktion.</p>
 
           <h2>Bid und CPC sind nicht dasselbe</h2>
 
-          <p>Das ist der häufigste Anfänger-Fehler. Dein <strong>Bid</strong> ist das Maximum, das Du bereit bist zu zahlen. Der <strong>CPC</strong> ist das, was Du am Ende tatsächlich zahlst. Amazon nutzt eine Second-Price-Auction-Variante: Du zahlst genug, um den nächsten Bieter zu schlagen, plus einen kleinen Aufschlag, nicht Dein volles Maximum.</p>
+          <p>Das ist der häufigste Anfänger-Fehler. Dein <strong>Bid</strong> ist das Maximum, das du bereit bist zu zahlen. Der <strong>CPC</strong> ist das, was du am Ende tatsächlich zahlst. Amazon nutzt eine Second-Price-Auction-Variante: Du zahlst genug, um den nächsten Bieter zu schlagen, plus einen kleinen Aufschlag, nicht dein volles Maximum.</p>
 
           <div class="highlight-box">
-            <p><strong>Faustregel:</strong> Dein tatsächlicher CPC liegt oft 20 bis 40 Prozent unter Deinem Bid.</p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Wenn Du also 1,00 EUR bietest, zahlst Du im Schnitt nicht 1,00 EUR, sondern eher 0,60 bis 0,80 EUR. Bei niedrigem Wettbewerb noch deutlich weniger.</p>
+            <p><strong>Faustregel:</strong> Dein tatsächlicher CPC liegt oft 20 bis 40% unter deinem Bid.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Wenn du also 1,00 € bietest, zahlst du im Schnitt nicht 1,00 €, sondern eher 0,60 bis 0,80 €. Bei niedrigem Wettbewerb noch deutlich weniger.</p>
           </div>
 
           <h2>Was treibt den CPC?</h2>
@@ -206,17 +202,17 @@
             <li><strong>Wettbewerb auf dem Keyword:</strong> Je mehr Seller auf dasselbe Keyword bieten, desto teurer die Klicks.</li>
             <li><strong>Match Type:</strong> Exact ist meist teurer als Broad, weil die Auktion gezielter ist.</li>
             <li><strong>Placement:</strong> Top-of-Search-Plätze kosten mehr als Rest of Search oder Product Pages.</li>
-            <li><strong>Qualität Deines Listings:</strong> Anzeigen mit hoher <a href="../ctr/">CTR</a> und guter Conversion bekommen oft Bid-Vorteile in der Auktion.</li>
+            <li><strong>Qualität deines Listings:</strong> Anzeigen mit hoher <a href="../ctr/">CTR</a> und guter Conversion bekommen oft Bid-Vorteile in der Auktion.</li>
             <li><strong>Tageszeit und Saisonalität:</strong> Q4 und Sales-Tage treiben CPCs deutlich nach oben.</li>
           </ul>
 
-          <h2>Optimierungs-Hebel: So senkst Du Deinen CPC</h2>
+          <h2>Optimierungs-Hebel: So senkst du deinen CPC</h2>
 
           <ul>
-            <li><strong>Negative Keywords:</strong> Irrelevante Suchbegriffe ausschließen, damit Du nicht in teuren Auktionen mitbietest, die Dir nichts bringen.</li>
-            <li><strong>Match-Type-Strategie:</strong> Suchbegriffe mit gutem ACOS in Exact mit hohem Bid führen, in Broad/Auto als Negative ausschließen. So zahlst Du nur dort hoch, wo es sich rechnet.</li>
-            <li><strong>Placement-Modifier:</strong> Wenn Top-of-Search bei Dir nicht besser konvertiert als andere Placements, den Modifier senken.</li>
-            <li><strong>Listing-Conversion verbessern:</strong> Höhere <a href="../conversion-rate/">Conversion Rate</a> verbessert über die Zeit Deine Wettbewerbsposition in der Auktion.</li>
+            <li><strong>Negative Keywords:</strong> Irrelevante Suchbegriffe ausschließen, damit du nicht in teuren Auktionen mitbietest, die dir nichts bringen.</li>
+            <li><strong>Match-Type-Strategie:</strong> Suchbegriffe mit gutem ACOS in Exact mit hohem Bid führen, in Broad/Auto als Negative ausschließen. So zahlst du nur dort hoch, wo es sich rechnet.</li>
+            <li><strong>Placement-Modifier:</strong> Wenn Top-of-Search bei dir nicht besser konvertiert als andere Placements, den Modifier senken.</li>
+            <li><strong>Listing-Conversion verbessern:</strong> Höhere <a href="../conversion-rate/">Conversion Rate</a> verbessert über die Zeit deine Wettbewerbsposition in der Auktion.</li>
             <li><strong>Bid-Anpassungen statt pauschaler Bid-Senkungen:</strong> Lieber pro Keyword und Placement steuern als überall pauschal kürzen.</li>
           </ul>
 
@@ -224,11 +220,11 @@
 
           <p><strong>Fehler 1: CPC isoliert betrachten.</strong> Ein niedriger CPC ist nicht automatisch gut. Wenn die Klicks nicht konvertieren, ist auch billiger Traffic verschwendet. CPC immer im Zusammenhang mit <a href="../acos/">ACOS</a>, <a href="../conversion-rate/">Conversion Rate</a> und Umsatz lesen.</p>
 
-          <p><strong>Fehler 2: Bid mit CPC gleichsetzen.</strong> Wer denkt, ein Bid von 1,00 EUR bedeutet automatisch 1,00 EUR Kosten je Klick, plant zu konservativ. Bid ist Maximum, CPC ist Realität.</p>
+          <p><strong>Fehler 2: Bid mit CPC gleichsetzen.</strong> Wer denkt, ein Bid von 1,00 € bedeutet automatisch 1,00 € Kosten je Klick, plant zu konservativ. Bid ist Maximum, CPC ist Realität.</p>
 
-          <p><strong>Fehler 3: Bei steigendem CPC sofort den Bid senken.</strong> Wenn Du bei steigenden Klickpreisen reflexartig die Gebote senkst, verlierst Du <a href="../impression-share/">Impression Share</a> und damit Sichtbarkeit. Erst Konversion und ACOS checken, dann reagieren.</p>
+          <p><strong>Fehler 3: Bei steigendem CPC sofort den Bid senken.</strong> Wenn du bei steigenden Klickpreisen reflexartig die Gebote senkst, verlierst du <a href="../impression-share/">Impression Share</a> und damit Sichtbarkeit. Erst Konversion und ACOS checken, dann reagieren.</p>
 
-          <p><strong>Fehler 4: Pauschale Bid-Erhöhungen für mehr Volumen.</strong> Wer einfach alle Bids um 20 Prozent anhebt, treibt CPCs an Stellen hoch, an denen es nichts bringt. Bid-Erhöhungen brauchen einen Grund pro Keyword.</p>
+          <p><strong>Fehler 4: Pauschale Bid-Erhöhungen für mehr Volumen.</strong> Wer einfach alle Bids um 20% anhebt, treibt CPCs an Stellen hoch, an denen es nichts bringt. Bid-Erhöhungen brauchen einen Grund pro Keyword.</p>
 
           <h2>Verwandte Begriffe</h2>
 
@@ -241,7 +237,7 @@
           </ul>
 
           <div class="highlight-box">
-            <p><strong>Kurz zusammengefasst:</strong> CPC ist nicht Dein Bid, sondern das Ergebnis der Auktion. Den CPC senkt man nicht durch pauschale Bid-Kürzung, sondern durch Targeting-Hygiene und ein Listing, das in der Auktion gewinnt.</p>
+            <p><strong>Kurz zusammengefasst:</strong> CPC ist nicht dein Bid, sondern das Ergebnis der Auktion. Den CPC senkt man nicht durch pauschale Bid-Kürzung, sondern durch Targeting-Hygiene und ein Listing, das in der Auktion gewinnt.</p>
           </div>
 
         </div>
@@ -251,12 +247,11 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">CPCs explodieren, ACOS steigt mit? <span class="arrow">↗</span></h2>
-      <p class="lead reveal" style="--reveal-delay: 0.12s;">In 48 Stunden analysiere ich, wo Dein Account in teuren Auktionen mitbietet, ohne dass es sich rechnet. Mit konkreten Hebeln zur Bid-Strategie.</p>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">In 48 Stunden analysiere ich, wo dein Account in teuren Auktionen mitbietet, ohne dass es sich rechnet. Mit konkreten Hebeln zur Bid-Strategie.</p>
       <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
         <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
           <div class="k-icon">
@@ -290,7 +285,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -307,6 +302,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -322,6 +318,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -337,7 +334,7 @@
       <!-- FOOTER-NAV:END -->
       <div class="seo-footer-text">
         <p>
-          <strong>CPC</strong> (Cost per Click) ist der durchschnittliche Klickpreis auf <strong>Amazon Ads</strong>. Anders als der Bid (Dein Maximum) entsteht der CPC erst in der Auktion. Wer CPCs senken will, arbeitet an Targeting-Hygiene, Match-Type-Strategie und Listing-Qualität, nicht an pauschalen Bid-Senkungen. <strong>Leon-Vincent Gamradt</strong> bietet <a href="../../amazon-ppc-audit/">Account-Audits</a> und <a href="../../amazon-ppc-management/">Kampagnen-Management</a> mit klarem Fokus auf CPC und <strong>ACOS</strong>.
+          <strong>CPC</strong> (Cost per Click) ist der durchschnittliche Klickpreis auf <strong>Amazon Ads</strong>. Anders als der Bid (dein Maximum) entsteht der CPC erst in der Auktion. Wer CPCs senken will, arbeitet an Targeting-Hygiene, Match-Type-Strategie und Listing-Qualität, nicht an pauschalen Bid-Senkungen. <strong>Leon-Vincent Gamradt</strong> bietet <a href="../../amazon-ppc-audit/">Account-Audits</a> und <a href="../../amazon-ppc-management/">Kampagnen-Management</a> mit klarem Fokus auf CPC und <strong>ACOS</strong>.
         </p>
       </div>
     </div>
@@ -354,26 +351,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

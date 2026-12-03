@@ -1,10 +1,12 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Search Term Report bei Amazon PPC erklärt · Glossar · BidWolf</title>
+  <title>Search Term Report bei Amazon PPC · BidWolf</title>
   <meta name="description" content="Search Term Report bei Amazon. Was er zeigt, wie du Negative Keywords findest und neue Manual-Keywords ableitest. Mit Praxis-Tipps vom PPC-Spezialisten." />
 
   <link rel="canonical" href="https://bidwolf.de/glossar/search-term-report/" />
@@ -16,7 +18,7 @@
   <meta property="og:title" content="Search Term Report bei Amazon PPC erklärt" />
   <meta property="og:description" content="Der Search Term Report zeigt, für welche echten Kundensuchanfragen deine Ads ausgespielt wurden. Negative Keywords finden, Manual-Keywords ableiten." />
   <meta property="og:url" content="https://bidwolf.de/glossar/search-term-report/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Search Term Report bei Amazon PPC erklärt" />
   <meta name="twitter:description" content="Der Search Term Report zeigt, für welche echten Kundensuchanfragen deine Ads ausgespielt wurden. Negative Keywords finden, Manual-Keywords ableiten." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -76,7 +78,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -84,17 +86,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -118,7 +119,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -138,15 +139,9 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · Analyse · Reporting
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           Search Term Report. <span class="arrow">↗</span>
         </h1>
@@ -159,6 +154,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -204,7 +200,7 @@
 
           <div class="highlight-box">
             <p><strong>Rechenbeispiel</strong></p>
-            <p style="margin-top: 8px;">Du hast Broad-Match "yogamatte" eingebucht. Der Report zeigt, dass darüber "yogamatte hund" 23 Klicks zu 0,52 EUR ausgelöst hat. Spend 11,96 EUR, Sales 0 EUR. Klarer Negativ-Kandidat. Gleichzeitig siehst du, dass "yogamatte 6mm rutschfest" 18 Klicks zu 0,48 EUR gebracht hat, 4 Orders, ACOS 14 Prozent. Das gehört in eine eigene Exact-Match-Kampagne.</p>
+            <p style="margin-top: 8px;">Du hast Broad-Match "yogamatte" eingebucht. Der Report zeigt, dass darüber "yogamatte hund" 23 Klicks zu 0,52 € ausgelöst hat. Spend 11,96 €, Sales 0 €. Klarer Negativ-Kandidat. Gleichzeitig siehst du, dass "yogamatte 6mm rutschfest" 18 Klicks zu 0,48 € gebracht hat, 4 Orders, ACOS 14%. Das gehört in eine eigene Exact-Match-Kampagne.</p>
           </div>
 
           <h2>Warum ist der Search Term Report so wichtig?</h2>
@@ -233,7 +229,7 @@
 
           <p><strong>Report nicht regelmäßig ziehen.</strong> Wer einmal im Quartal schaut, verliert über Wochen Geld an irrelevante Begriffe.</p>
 
-          <p><strong>Nur auf ACOS schauen.</strong> Ein Search Term mit ACOS 35 Prozent kann profitabel sein, wenn deine Marge stimmt. Ein Search Term mit ACOS 15 Prozent kann unprofitabel sein, wenn er nur Kannibalisierung deiner organischen Sales ist.</p>
+          <p><strong>Nur auf ACOS schauen.</strong> Ein Search Term mit ACOS 35% kann profitabel sein, wenn deine Marge stimmt. Ein Search Term mit ACOS 15% kann unprofitabel sein, wenn er nur Kannibalisierung deiner organischen Sales ist.</p>
 
           <p><strong>Negative Keywords an der falschen Stelle.</strong> Ein Phrase-Match-Negative in einer Exact-Match-Kampagne wirkt nicht wie erwartet. Match-Type-Logik bei Negatives beachten.</p>
 
@@ -258,12 +254,11 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">Dein Search Term Report hat hunderte Zeilen und du weißt nicht, wo anfangen? <span class="arrow">↗</span></h2>
-      <p class="lead reveal" style="--reveal-delay: 0.12s;">Jedes Audit beginnt mit einer kompletten STR-Analyse der letzten 60 Tage. Ich finde typischerweise 15 bis 30 Prozent ungenutzte Negative Keywords und 5 bis 10 neue Manual-Kandidaten pro Konto.</p>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">Jedes Audit beginnt mit einer kompletten STR-Analyse der letzten 60 Tage. Ich finde typischerweise 15 bis 30% ungenutzte Negative Keywords und 5 bis 10 neue Manual-Kandidaten pro Konto.</p>
       <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
         <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
           <div class="k-icon">
@@ -299,7 +294,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -316,6 +311,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -331,6 +327,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -363,26 +360,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

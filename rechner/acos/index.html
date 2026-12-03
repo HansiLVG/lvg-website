@@ -1,11 +1,13 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>ACOS-Rechner · Amazon PPC Einsparpotenzial berechnen · bidwolf.de</title>
-  <meta name="description" content="Berechne kostenlos, wie viel Dein ACOS kostet: Einsparpotenzial pro Monat und Jahr, ROAS-Toggle, Break-Even. Direkt im Browser, ohne Anmeldung." />
+  <title>ACOS-Rechner für Amazon PPC · BidWolf</title>
+  <meta name="description" content="Berechne kostenlos, wie viel dein ACOS kostet: Einsparpotenzial pro Monat und Jahr, ROAS-Toggle, Break-Even. Direkt im Browser, ohne Anmeldung." />
 
   <link rel="canonical" href="https://bidwolf.de/rechner/acos/" />
   <meta name="robots" content="index, follow" />
@@ -14,21 +16,21 @@
   <meta property="og:locale" content="de_DE" />
   <meta property="og:site_name" content="BidWolf" />
   <meta property="og:title" content="ACOS-Rechner · Amazon PPC Einsparpotenzial berechnen" />
-  <meta property="og:description" content="Wie viel kostet Dich Dein aktueller ACOS? Berechne Einsparpotenzial, Ziel-ACOS und Wachstumspotenzial direkt im Browser." />
+  <meta property="og:description" content="Wie viel kostet dich dein aktueller ACOS? Berechne Einsparpotenzial, Ziel-ACOS und Wachstumspotenzial direkt im Browser." />
   <meta property="og:url" content="https://bidwolf.de/rechner/acos/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="BidWolf, Amazon PPC Spezialist Berlin" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ACOS-Rechner · Amazon PPC Einsparpotenzial berechnen" />
-  <meta name="twitter:description" content="Wie viel kostet Dich Dein aktueller ACOS? Berechne Einsparpotenzial, Ziel-ACOS und Wachstumspotenzial direkt im Browser." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:description" content="Wie viel kostet dich dein aktueller ACOS? Berechne Einsparpotenzial, Ziel-ACOS und Wachstumspotenzial direkt im Browser." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -72,7 +74,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -80,17 +82,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
             <a href="/glossar/" role="menuitem"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
+            <a href="/rechner/" role="menuitem" class="active"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -115,7 +116,7 @@
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
         <a href="/glossar/">Glossar</a>
-        <a href="#" class="active">Rechner</a>
+        <a href="/rechner/" class="active">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
       </div>
@@ -134,16 +135,15 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="sub-hero-inner wrap">
       <span class="eyebrow"><a href="/rechner/">Amazon PPC Rechner</a> · ACOS</span>
-      <h1 class="reveal" style="--reveal-delay: 0.06s;">Was kostet Dich Dein aktueller ACOS?</h1>
+      <h1 class="reveal" style="--reveal-delay: 0.06s;">Was kostet dich dein aktueller ACOS?</h1>
       <p class="lead reveal" style="--reveal-delay: 0.12s;">
-        Gib Deinen monatlichen Ad Spend und ACOS ein. Der Rechner zeigt Dir sofort, wie weit Du von einem effizienten Ziel-ACOS entfernt bist und was das in Euro bedeutet.
+        Gib deinen monatlichen Ad Spend und ACOS ein. Der Rechner zeigt dir sofort, wie weit du von einem effizienten Ziel-ACOS entfernt bist und was das in Euro bedeutet.
       </p>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ACOS RECHNER (VOLLVERSION) ═══════════ -->
@@ -178,10 +178,10 @@
                   <div class="calc-scale-bar"></div>
                   <div class="calc-scale-marker" id="calc-scale-marker" style="left: 50%;"></div>
                   <div class="calc-scale-labels" id="calc-scale-labels">
-                    <span>0 %</span>
-                    <span>20 %</span>
-                    <span>40 %</span>
-                    <span>60 %+</span>
+                    <span>0%</span>
+                    <span>20%</span>
+                    <span>40%</span>
+                    <span>60%+</span>
                   </div>
                 </div>
               </div>
@@ -189,7 +189,7 @@
 
             <div class="calc-outputs">
               <div class="calc-out-row" id="calc-out-empty">
-                <span class="label">Trag beide Werte ein, um Dein Potenzial zu sehen.</span>
+                <span class="label">Trag beide Werte ein, um dein Potenzial zu sehen.</span>
               </div>
               <div class="calc-out-filled" id="calc-out-result" hidden>
                 <div class="calc-out-row soft-good">
@@ -201,7 +201,7 @@
                   <span class="num" id="out-year">€ 0</span>
                 </div>
                 <div id="out-hint" class="calc-loss-hint">
-                  Pro Quartal verlierst Du bereits <strong>€ 0</strong>.
+                  Pro Quartal verlierst du bereits <strong>€ 0</strong>.
                 </div>
                 <div class="calc-context-hint calc-out-full" id="out-disclaimer" hidden>
                   Richtwert. Das Potenzial hängt von Marktgröße, Konkurrenz und Marge ab.
@@ -215,20 +215,6 @@
               </div>
             </div>
           </div>
-
-          <div class="calc-email">
-            <div class="calc-email-head">
-              <div>
-                <h3>Bekomme die 7 häufigsten Amazon PPC-Fehler als PDF.</h3>
-                <p>Kurze Checkliste, sofort umsetzbar. Keine weiteren Mails ohne Deine Zustimmung.</p>
-              </div>
-              <form class="calc-email-form" data-brevo-endpoint="https://e4a32bf5.sibforms.com/serve/MUIFAKSobru8Cju8s9Un5F-RS2usNm1y3GChQfuKqUapXQ2rzmBwvL_dnGOlxZ0p368-w4YRtulDlmBYdtU5gFai3O6nRhTc2qerdi6gampwaimkz9fN6qaTiGe_Sn5JwylH5gtV5izDdDZiQpse0kMSrEO7TZ30y60oYRySNSG_plKlCLmD4QusHQEJ4mXdktHC09Xl2g_BkoNCow==">
-                <input type="text" name="firstname" placeholder="Dein Vorname" required />
-                <input type="email" name="email" placeholder="deine@email.de" required />
-                <button class="btn btn-primary btn-sm" type="submit">PDF anfordern <span class="arrow">↗</span></button>
-              </form>
-            </div>
-          </div>
         </div>
 
       </div>
@@ -236,12 +222,11 @@
 
     <!-- ═══════════ FINAL CTA ═══════════ -->
     <section class="final-cta" id="kontakt">
-      <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-      <div class="cta-fade"></div>
+      <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="wrap">
         <span class="eyebrow reveal">Kontakt</span>
         <h2 class="reveal" style="--reveal-delay: 0.06s;">Zahlen gut, Account immer noch unklar? <span class="arrow">↗</span></h2>
-        <p class="lead reveal" style="--reveal-delay: 0.12s;">15 Minuten Erstgespräch, kein Pitch. Ich sage Dir, wo Dein Account aktuell steht und was als Nächstes sinnvoll ist.</p>
+        <p class="lead reveal" style="--reveal-delay: 0.12s;">15 Minuten Erstgespräch, kein Pitch. Ich sage dir, wo dein Account aktuell steht und was als Nächstes sinnvoll ist.</p>
         <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
           <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
             <div class="k-icon">
@@ -275,7 +260,7 @@
         <div class="trust reveal" style="--reveal-delay: 0.24s;">
           <span>Amazon Ads Certified</span>
           <span>Direkter Kontakt</span>
-          <span>Kein Lock-in</span>
+          <span>Danach monatlich kündbar</span>
         </div>
       </div>
     </section>
@@ -293,6 +278,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -308,6 +294,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -323,7 +310,7 @@
       <!-- FOOTER-NAV:END -->
       <div class="seo-footer-text">
         <p>
-          Der <strong>ACOS-Rechner</strong> von <strong>Leon-Vincent Gamradt</strong> (Amazon PPC Spezialist, Berlin) berechnet Dein Einsparpotenzial auf Basis von Ad Spend und aktuellem ACOS. Für alle weiteren Rechner: <a href="/rechner/">Rechner-Übersicht</a>. Begriffe erklärt im <a href="/glossar/acos/">ACOS-Glossar</a>. Tiefer einsteigen mit einem <a href="/amazon-ppc-audit/">Account-Audit</a>.
+          Der <strong>ACOS-Rechner</strong> von <strong>Leon-Vincent Gamradt</strong> (Amazon PPC Spezialist, Berlin) berechnet dein Einsparpotenzial auf Basis von Ad Spend und aktuellem ACOS. Für alle weiteren Rechner: <a href="/rechner/">Rechner-Übersicht</a>. Begriffe erklärt im <a href="/glossar/acos/">ACOS-Glossar</a>. Tiefer einsteigen mit einem <a href="/amazon-ppc-audit/">Account-Audit</a>.
         </p>
       </div>
     </div>
@@ -339,26 +326,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed', err); }
-      });
-    });
-  </script>
 
   <script>
     // ACOS/ROAS Rechner
@@ -424,8 +391,8 @@
               sp[0].textContent = '∞ ×'; sp[1].textContent = '5 ×';
               sp[2].textContent = '2,5 ×'; sp[3].textContent = '1,4 ×';
             } else {
-              sp[0].textContent = '0 %'; sp[1].textContent = '20 %';
-              sp[2].textContent = '40 %'; sp[3].textContent = '60 %+';
+              sp[0].textContent = '0%'; sp[1].textContent = '20%';
+              sp[2].textContent = '40%'; sp[3].textContent = '60%+';
             }
           }
         }
@@ -441,7 +408,7 @@
 
         if (c.mode === 'good' || c.mode === 'extreme') {
           var goodHtml = {
-            'lvl-aurora':    '<div class="calc-loss-hint">Das ist außergewöhnlich. Bist Du sicher, dass Du die richtigen Zahlen eingegeben hast?</div>',
+            'lvl-aurora':    '<div class="calc-loss-hint">Das ist außergewöhnlich. Bist du sicher, dass du die richtigen Zahlen eingegeben hast?</div>',
             'lvl-good':      '<div class="calc-growth-hint">Dein ACOS liegt im Sweet Spot. Zeit für Skalierung und organisches Wachstum.</div>',
             'lvl-good-edge': '<div class="calc-growth-hint">Noch solider Bereich. Die Marge wird knapper. Behalte den Ziel-ACOS im Blick.</div>'
           };
@@ -460,7 +427,7 @@
           outMonth.textContent    = fmt(growthMonth);
           outYear.textContent     = fmt(growthMonth * 12);
           outHint.className       = 'calc-growth-hint';
-          var growthSuffix = c.lvl === 'lvl-aurora' ? ' Dein ACOS ist ausgezeichnet.' : ' Noch Potenzial, das Du abholen kannst.';
+          var growthSuffix = c.lvl === 'lvl-aurora' ? ' Dein ACOS ist ausgezeichnet.' : ' Noch Potenzial, das du abholen kannst.';
           outHint.innerHTML       = 'Dieses Quartal liegen <strong>' + fmt(growthMonth * 3) + '</strong> Wachstum auf dem Tisch.' + growthSuffix;
           if (outDisclaimer) outDisclaimer.hidden = false;
           if (outCta) outCta.hidden = true;
@@ -475,7 +442,7 @@
             ? ' Hier brennt Budget. Ein Kampagnen-Audit lohnt sich.'
             : ' Erste Hebel: Negative Keywords und Gebotsanpassungen.';
           outHint.className       = 'calc-loss-hint';
-          outHint.innerHTML       = 'Pro Quartal verlierst Du bereits <strong>' + fmt(monthly * 3) + '</strong>.' + saveSuffix;
+          outHint.innerHTML       = 'Pro Quartal verlierst du bereits <strong>' + fmt(monthly * 3) + '</strong>.' + saveSuffix;
           if (outDisclaimer) outDisclaimer.hidden = true;
           if (outCta) outCta.hidden = !(c.lvl === 'lvl-bad' || c.lvl === 'lvl-warn-strong');
         }

@@ -1,11 +1,13 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>TACOS statt ACOS: Warum die meisten Amazon-Seller die falsche Metrik optimieren · BidWolf</title>
-  <meta name="description" content="ACOS sagt nur, wie teuer Deine Werbung war. TACOS sagt, ob Dein Gesamtgeschäft auf Amazon funktioniert. Warum dieser Unterschied Deine Strategie verändert." />
+  <title>TACOS statt ACOS: welche Metrik zählt · BidWolf</title>
+  <meta name="description" content="ACOS sagt nur, wie teuer deine Werbung war. TACOS sagt, ob dein Gesamtgeschäft auf Amazon funktioniert. Warum dieser Unterschied deine Strategie verändert." />
 
   <link rel="canonical" href="https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/" />
   <meta name="robots" content="index, follow" />
@@ -14,23 +16,23 @@
   <meta property="og:locale" content="de_DE" />
   <meta property="og:site_name" content="BidWolf" />
   <meta property="og:title" content="TACOS statt ACOS: Warum die meisten Amazon-Seller die falsche Metrik optimieren" />
-  <meta property="og:description" content="ACOS sagt nur, wie teuer Deine Werbung war. TACOS sagt, ob Dein Gesamtgeschäft auf Amazon funktioniert." />
+  <meta property="og:description" content="ACOS sagt nur, wie teuer deine Werbung war. TACOS sagt, ob dein Gesamtgeschäft auf Amazon funktioniert." />
   <meta property="og:url" content="https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/" />
   <meta property="article:published_time" content="2026-05-27" />
   <meta property="article:author" content="Leon-Vincent Gamradt" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="BidWolf, Amazon PPC Spezialist Berlin" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="TACOS statt ACOS: Warum die meisten Amazon-Seller die falsche Metrik optimieren" />
-  <meta name="twitter:description" content="ACOS sagt nur, wie teuer Deine Werbung war. TACOS sagt, ob Dein Gesamtgeschäft auf Amazon funktioniert." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:description" content="ACOS sagt nur, wie teuer deine Werbung war. TACOS sagt, ob dein Gesamtgeschäft auf Amazon funktioniert." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -68,7 +70,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -76,17 +78,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
-            <a href="#" role="menuitem" class="active"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
+            <a href="/blog/" role="menuitem" class="active"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
             <a href="/glossar/" role="menuitem"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -109,7 +110,7 @@
         <a href="/amazon-seo/" class="nav-sub nav-sub-end">Amazon SEO</a>
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
-        <a href="#" class="active">Blog</a>
+        <a href="/blog/" class="active">Blog</a>
         <a href="/glossar/">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
@@ -133,12 +134,12 @@
         </h1>
 
         <p class="article-lede reveal" style="--reveal-delay: 0.12s;">
-          ACOS sagt Dir, wie teuer Deine Werbung war. TACOS sagt Dir, ob Dein Gesamtgeschäft auf Amazon funktioniert. Das ist kein semantischer Unterschied, das ist ein strategischer.
+          ACOS sagt dir, wie teuer deine Werbung war. TACOS sagt dir, ob dein Gesamtgeschäft auf Amazon funktioniert. Das ist kein semantischer Unterschied, das ist ein strategischer.
         </p>
 
         <div class="article-body">
 
-          <p>Die häufigste Frage, die ich in Erstgesprächen bekomme, lautet sinngemäß: "Unser ACOS liegt bei 28 Prozent, das ist zu hoch, was können wir tun?" Meistens ist das die falsche Frage. Nicht weil 28 Prozent kein Problem wäre, sondern weil ACOS allein nicht sagt, ob ein Account gesund ist oder nicht. Dafür braucht man TACOS.</p>
+          <p>Die häufigste Frage, die ich in Erstgesprächen bekomme, lautet sinngemäß: "Unser ACOS liegt bei 28%, das ist zu hoch, was können wir tun?" Meistens ist das die falsche Frage. Nicht weil 28% kein Problem wäre, sondern weil ACOS allein nicht sagt, ob ein Account gesund ist oder nicht. Dafür braucht man TACOS.</p>
 
           <h2>Was ist ACOS?</h2>
 
@@ -146,7 +147,7 @@
 
           <div class="highlight-box">
             <p><strong>Formel:</strong> ACOS = Werbeausgaben ÷ durch Werbeumsatz × 100</p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 EUR Werbeausgaben, 2.000 EUR Werbeumsatz = 25 % ACOS</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 € Werbeausgaben, 2.000 € Werbeumsatz = 25% ACOS</p>
           </div>
 
           <p>ACOS misst ausschließlich den durch Klicks auf Anzeigen generierten Umsatz. Organische Verkäufe tauchen darin nicht auf. Das ist der entscheidende blinde Fleck.</p>
@@ -157,18 +158,18 @@
 
           <div class="highlight-box">
             <p><strong>Formel:</strong> TACOS = Werbeausgaben ÷ Gesamtumsatz (organisch + Werbeumsatz) × 100</p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 EUR Werbeausgaben, 5.000 EUR Gesamtumsatz = 10 % TACOS</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 € Werbeausgaben, 5.000 € Gesamtumsatz = 10% TACOS</p>
           </div>
 
-          <p>TACOS zeigt, wie viel Prozent Deines gesamten Amazon-Umsatzes Du für Werbung ausgibst. Das ist die Zahl, die wirklich etwas über die Profitabilität eines Accounts aussagt.</p>
+          <p>TACOS zeigt, wie viel Prozent deines gesamten Amazon-Umsatzes du für Werbung ausgibst. Das ist die Zahl, die wirklich etwas über die Profitabilität eines Accounts aussagt.</p>
 
           <h2>Warum ACOS allein in die Irre führt</h2>
 
           <p>Nehmen wir ein konkretes Beispiel mit zwei fiktiven Accounts, die denselben ACOS haben, aber in komplett unterschiedlicher Verfassung sind.</p>
 
-          <p><strong>Account A:</strong> 500 EUR Werbeausgaben, 2.000 EUR Werbeumsatz, 2.200 EUR Gesamtumsatz. ACOS: 25 %. TACOS: 22,7 %.</p>
+          <p><strong>Account A:</strong> 500 € Werbeausgaben, 2.000 € Werbeumsatz, 2.200 € Gesamtumsatz. ACOS: 25%. TACOS: 22,7%.</p>
 
-          <p><strong>Account B:</strong> 500 EUR Werbeausgaben, 2.000 EUR Werbeumsatz, 8.000 EUR Gesamtumsatz. ACOS: 25 %. TACOS: 6,25 %.</p>
+          <p><strong>Account B:</strong> 500 € Werbeausgaben, 2.000 € Werbeumsatz, 8.000 € Gesamtumsatz. ACOS: 25%. TACOS: 6,25%.</p>
 
           <p>Beide Accounts haben identischen ACOS. Aber Account B läuft viel gesünder, weil der überwiegende Teil des Umsatzes organisch entsteht. Account A ist fast vollständig abhängig von bezahlter Reichweite. Eine Budgetkürzung bei Account A würde den Umsatz einbrechen lassen. Bei Account B kaum.</p>
 
@@ -178,7 +179,7 @@
 
           <p>Der häufigste Fehler, den ich in Accounts sehe, ist nicht ein zu hoher ACOS. Es ist das Fehlen eines sinnvollen Zielwerts überhaupt.</p>
 
-          <p>Ein ACOS-Ziel von "unter 20 Prozent" klingt konkret, ist es aber nicht. Denn ohne zu wissen, wie hoch die tatsächliche Marge nach FBA-Kosten, Versand, Retourenquote und Amazon-Gebühren ist, ist ein ACOS-Zielwert eine Zahl ohne Bedeutung. Manchmal ist 35 % ACOS profitabel. Manchmal macht man bei 15 % noch Verlust.</p>
+          <p>Ein ACOS-Ziel von "unter 20%" klingt konkret, ist es aber nicht. Denn ohne zu wissen, wie hoch die tatsächliche Marge nach FBA-Kosten, Versand, Retourenquote und Amazon-Gebühren ist, ist ein ACOS-Zielwert eine Zahl ohne Bedeutung. Manchmal ist 35% ACOS profitabel. Manchmal macht man bei 15% noch Verlust.</p>
 
           <p>Das Erste, was ich in einem neuen Account mache, ist deshalb keine Gebotsoptimierung. Es ist eine Margenberechnung. Erst wenn ich weiß, ab welchem ACOS der Break-even liegt, kann ich sinnvoll optimieren.</p>
 
@@ -217,11 +218,11 @@
           <div class="article-faq">
             <div class="article-faq-item">
               <p class="article-faq-q">Was ist ein guter TACOS auf Amazon?</p>
-              <p class="article-faq-a">Es gibt keinen universell "guten" TACOS, da er stark von Kategorie, Marge und Produkt-Lifecycle abhängt. Als Orientierung: Etablierte Produkte mit starkem organischen Ranking liegen oft unter 10 %. Produkte in Launch-Phasen können deutlich höher liegen. Entscheidend ist nicht der absolute Wert, sondern die Richtung: Ein sinkender TACOS bei stabilem Umsatz ist ein gutes Zeichen.</p>
+              <p class="article-faq-a">Es gibt keinen universell "guten" TACOS, da er stark von Kategorie, Marge und Produkt-Lifecycle abhängt. Als Orientierung: Etablierte Produkte mit starkem organischen Ranking liegen oft unter 10%. Produkte in Launch-Phasen können deutlich höher liegen. Entscheidend ist nicht der absolute Wert, sondern die Richtung: Ein sinkender TACOS bei stabilem Umsatz ist ein gutes Zeichen.</p>
             </div>
             <div class="article-faq-item">
               <p class="article-faq-q">Wie berechne ich TACOS in Seller Central?</p>
-              <p class="article-faq-a">Seller Central zeigt TACOS nicht direkt an. Du brauchst die Gesamtausgaben aus dem Kampagnenmanager und den Gesamtumsatz aus den Business Reports. Das Verhältnis ergibt den TACOS. Im laufenden Management richte ich dafür ein Dashboard ein, das TACOS automatisch berechnet und täglich aktualisiert.</p>
+              <p class="article-faq-a">Seller Central zeigt TACOS nicht direkt an. Du brauchst die Gesamtausgaben aus dem Kampagnenmanager und den Gesamtumsatz aus den Business Reports. Das Verhältnis ergibt den TACOS. In den Paketen Growth und Scale steht TACOS im Monatsbericht.</p>
             </div>
             <div class="article-faq-item">
               <p class="article-faq-q">Kann ich TACOS senken, ohne den Umsatz zu gefährden?</p>
@@ -229,21 +230,7 @@
             </div>
             <div class="article-faq-item">
               <p class="article-faq-q">Was ist der Unterschied zwischen TACOS und ROAS?</p>
-              <p class="article-faq-a">ROAS (Return on Ad Spend) ist der Kehrwert des ACOS: Umsatz geteilt durch Werbeausgaben. ROAS von 4 entspricht einem ACOS von 25 %. ROAS bezieht sich wie ACOS nur auf Werbeumsatz, nicht auf den Gesamtumsatz. TACOS hat kein direktes ROAS-Äquivalent, weil es die organische Komponente bewusst einbezieht.</p>
-            </div>
-          </div>
-
-          <div class="calc-email" style="margin: 48px 0 40px;">
-            <div class="calc-email-head">
-              <div>
-                <h3>Bekomme die 7 häufigsten Amazon PPC-Fehler als PDF.</h3>
-                <p>Kurze Checkliste, sofort umsetzbar. Keine weiteren Mails ohne Deine Zustimmung.</p>
-              </div>
-              <form class="calc-email-form" data-brevo-endpoint="https://e4a32bf5.sibforms.com/serve/MUIFAKSobru8Cju8s9Un5F-RS2usNm1y3GChQfuKqUapXQ2rzmBwvL_dnGOlxZ0p368-w4YRtulDlmBYdtU5gFai3O6nRhTc2qerdi6gampwaimkz9fN6qaTiGe_Sn5JwylH5gtV5izDdDZiQpse0kMSrEO7TZ30y60oYRySNSG_plKlCLmD4QusHQEJ4mXdktHC09Xl2g_BkoNCow==">
-                <input type="text" name="firstname" placeholder="Dein Vorname" required />
-                <input type="email" name="email" placeholder="deine@email.de" required />
-                <button class="btn btn-primary btn-sm" type="submit">PDF anfordern <span class="arrow">↗</span></button>
-              </form>
+              <p class="article-faq-a">ROAS (Return on Ad Spend) ist der Kehrwert des ACOS: Umsatz geteilt durch Werbeausgaben. ROAS von 4 entspricht einem ACOS von 25%. ROAS bezieht sich wie ACOS nur auf Werbeumsatz, nicht auf den Gesamtumsatz. TACOS hat kein direktes ROAS-Äquivalent, weil es die organische Komponente bewusst einbezieht.</p>
             </div>
           </div>
 
@@ -261,12 +248,11 @@
 
     <!-- ═══════════ FINAL CTA ═══════════ -->
     <section class="final-cta" id="kontakt">
-      <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-      <div class="cta-fade"></div>
+      <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="wrap">
         <span class="eyebrow reveal">Kontakt</span>
         <h2 class="reveal" style="--reveal-delay: 0.06s;">Lass uns reden. <span class="arrow">↗</span></h2>
-        <p class="lead reveal" style="--reveal-delay: 0.12s;">15 Minuten. Kein Pitch. Scope und Preis klären wir gemeinsam im Erstgespräch.</p>
+        <p class="lead reveal" style="--reveal-delay: 0.12s;">15 Minuten. Kein Pitch. Im Erstgespräch kläre ich mit dir Umfang und Preis.</p>
         <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
           <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
             <div class="k-icon">
@@ -300,7 +286,7 @@
         <div class="trust reveal" style="--reveal-delay: 0.24s;">
           <span>Amazon Ads Certified</span>
           <span>Direkter Kontakt</span>
-          <span>Kein Lock-in</span>
+          <span>Danach monatlich kündbar</span>
         </div>
       </div>
     </section>
@@ -318,6 +304,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -333,6 +320,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -364,24 +352,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      var canvas = document.getElementById('gradient-canvas-cta');
-      if (canvas) canvas.style.background = staticBg;
-      try {
-        if (typeof Gradient !== 'undefined' && canvas) {
-          var g = new Gradient();
-          g.initGradient('#gradient-canvas-cta');
-        }
-      } catch (err) { console.warn('Gradient init failed', err); }
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

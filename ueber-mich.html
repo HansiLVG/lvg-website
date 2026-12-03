@@ -1,11 +1,13 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>Über mich · BidWolf · Amazon PPC Spezialist Berlin</title>
-  <meta name="description" content="Leon-Vincent Gamradt, Amazon PPC Spezialist aus Berlin. 5 Jahre Erfahrung, 100+ betreute Accounts, fünffach zertifiziert. Direkt an Deinem Account." />
+  <meta name="description" content="Leon-Vincent Gamradt, Amazon PPC Spezialist aus Berlin. 5 Jahre Erfahrung, 100+ betreute Accounts, fünffach zertifiziert. Direkt an deinem Account." />
 
   <link rel="canonical" href="https://bidwolf.de/ueber-mich.html" />
   <meta name="robots" content="index, follow" />
@@ -14,21 +16,21 @@
   <meta property="og:locale" content="de_DE" />
   <meta property="og:site_name" content="BidWolf" />
   <meta property="og:title" content="Über mich · BidWolf · Amazon PPC Spezialist" />
-  <meta property="og:description" content="Amazon PPC Spezialist aus Berlin. Kein Team, direkter Kontakt, wöchentliche Ergebnisse." />
+  <meta property="og:description" content="Amazon PPC Spezialist aus Berlin. Kein Team, direkter Kontakt, jede Woche ein Update." />
   <meta property="og:url" content="https://bidwolf.de/ueber-mich.html" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="BidWolf, Amazon PPC Spezialist Berlin" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Über mich · BidWolf · Amazon PPC Spezialist" />
-  <meta name="twitter:description" content="Amazon PPC Spezialist aus Berlin. Kein Team, direkter Kontakt, wöchentliche Ergebnisse." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:description" content="Amazon PPC Spezialist aus Berlin. Kein Team, direkter Kontakt, jede Woche ein Update." />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -69,7 +71,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -87,7 +89,6 @@
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -131,23 +132,18 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Amazon PPC Spezialist · Berlin
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           Kein Team. Nur ich. <span class="arrow">↗</span>
         </h1>
         <p class="lead reveal" style="--reveal-delay: 0.14s;">
-          Hinter BidWolf stecke ich, Leon-Vincent Gamradt. Keine Agentur, kein Junior-Betreuer, kein Account Manager. Nur ich, direkt an Deinem Account.
+          Hinter BidWolf stecke ich, Leon-Vincent Gamradt. Ich arbeite allein, ohne Team und ohne Account Manager dazwischen. Nur ich, direkt an deinem Account.
         </p>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ PORTRAIT + TEXT ═══════════ -->
@@ -156,11 +152,11 @@
       <div class="ueber-grid">
         <div class="ueber-text reveal">
           <span class="eyebrow">Über mich</span>
-          <h2 style="margin-top: 16px;">Senior-Level ohne Agentur-Overhead.</h2>
+          <h2 style="margin-top: 16px;">Warum ich allein arbeite.</h2>
 
           <p class="p1">Ich glaube, dass gute PPC-Arbeit Zeit braucht. Zeit, um einen Account wirklich zu verstehen, bevor man ihn verändert.</p>
 
-          <p>Zeit, um Marge zu denken, nicht nur ACOS-Wert. Zeit, um einen Schritt zurückzutreten und zu fragen: Was ist hier eigentlich das Problem?</p>
+          <p>Zeit, die Marge mitzudenken, nicht nur den ACOS. Zeit, um einen Schritt zurückzutreten und zu fragen: Was ist hier eigentlich das Problem?</p>
 
           <p>Das ist der Grund, warum ich mich selbstständig gemacht habe.</p>
 
@@ -187,6 +183,42 @@
             <span class="name">Leon-Vincent Gamradt</span>
             <span class="role">Amazon PPC · Berlin</span>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ WERDEGANG ═══════════ -->
+  <section id="werdegang">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Werdegang</span>
+        <h2>Fünf Jahre Amazon-Werbung, Station für Station.</h2>
+      </div>
+      <div class="steps-grid steps-grid--4 reveal" style="--reveal-delay: 0.06s;">
+        <div class="step-card">
+          <span class="s-idx">2021 bis 2024</span>
+          <h3>MAGIX Software</h3>
+          <div class="duration">Berlin · Ausbildung im E-Commerce</div>
+          <p>Hier habe ich angefangen. In meiner Ausbildung war ich für den Amazon-Marktplatz verantwortlich, als Seller und als Vendor, und habe die ersten eigenen Werbekampagnen geplant und gesteuert.</p>
+        </div>
+        <div class="step-card">
+          <span class="s-idx">2024</span>
+          <h3>Alcube</h3>
+          <div class="duration">Berlin · Marketplace Manager</div>
+          <p>Amazon, Otto und Kaufland nebeneinander. Werbung und Listings für Europa und die USA. Dort habe ich gelernt, wie stark eine Produktseite über den Erfolg einer Anzeige entscheidet.</p>
+        </div>
+        <div class="step-card">
+          <span class="s-idx">2024 bis 2026</span>
+          <h3>everrank</h3>
+          <div class="duration">Amazon-Agentur · PPC Manager</div>
+          <p>Über 80 Accounts, bis zu 50 gleichzeitig. Unter anderem habe ich die Werbung für ARTDECO, Bürostuhl24, Brauns-Heitmann, goovi, ANNY und CAMPWERK betreut, von der Kosmetik bis zur Campingausrüstung.</p>
+        </div>
+        <div class="step-card">
+          <span class="s-idx">Heute</span>
+          <h3>BidWolf</h3>
+          <div class="duration">Selbstständig · Berlin</div>
+          <p>Ich betreue wenige Marken gleichzeitig und mache jeden Handgriff selbst. Die Messlatte ist deine Marge, nicht der ACOS allein.</p>
         </div>
       </div>
     </div>
@@ -221,10 +253,10 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Marktplätze</span>
-        <h2>Acht Amazon-Märkte, aus der Praxis.</h2>
+        <h2>Neun Amazon-Märkte, aus der Praxis.</h2>
       </div>
       <p class="lead reveal" style="--reveal-delay: 0.06s; max-width: 720px;">
-        Amazon PPC hört nicht an der Landesgrenze auf. Ich habe Kampagnen auf den großen europäischen Marktplätzen und in den USA betreut und weiß, was sich pro Land ändert: CPC-Niveau, Wettbewerbsdichte, Suchverhalten.
+        Amazon PPC hört nicht an der Landesgrenze auf. Ich habe Kampagnen auf den großen europäischen Marktplätzen, in den USA und in Kanada betreut und weiß, was sich pro Land ändert: CPC-Niveau, Wettbewerbsdichte, Suchverhalten.
       </p>
       <div class="reveal" style="--reveal-delay: 0.12s; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px;">
         <span class="badge">Amazon.de</span>
@@ -235,14 +267,15 @@
         <span class="badge">Amazon.nl</span>
         <span class="badge">Amazon.pl</span>
         <span class="badge">Amazon.com (US)</span>
+        <span class="badge">Amazon.ca</span>
       </div>
       <div class="highlight-box reveal" style="--reveal-delay: 0.18s; margin-top: 28px;">
-        <span class="label">Was das für Deine Expansion bedeutet</span>
+        <span class="label">Was das für deine Expansion bedeutet</span>
         <p>
-          Eine Struktur, die in Deutschland profitabel läuft, lässt sich nicht per Copy-and-paste nach Frankreich übertragen. Keywords müssen lokalisiert statt übersetzt werden, Gebote ans lokale Preisniveau angepasst, Budgets nach Marktreife gestaffelt. Wenn Du in neue Marktplätze expandierst, begleite ich den PPC-Start von Tag eins.
+          Eine Struktur, die in Deutschland profitabel läuft, lässt sich nicht per Copy-and-paste nach Frankreich übertragen. Keywords müssen lokalisiert statt übersetzt werden, Gebote ans lokale Preisniveau angepasst, Budgets nach Marktreife gestaffelt. Wenn du in neue Marktplätze expandierst, begleite ich den PPC-Start von Tag eins.
         </p>
         <p style="margin-top: 12px; color: var(--text-muted); font-size: 14px;">
-          Im laufenden Management kostet jeder weitere Marktplatz pauschal 100 EUR pro Monat. <a href="preise/" style="color: var(--accent);">Preise ansehen ↗</a>
+          Im laufenden Management kostet jeder weitere Marktplatz pauschal 100 € pro Monat. <a href="preise/" style="color: var(--accent);">Preise ansehen ↗</a>
         </p>
       </div>
     </div>
@@ -253,7 +286,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Zertifikate</span>
-        <h2>Kein Pitch, nur Fakten.</h2>
+        <h2>Fünf Zertifikate der Amazon Ads Academy.</h2>
       </div>
       <div class="certs-grid reveal" style="--reveal-delay: 0.06s;">
         <button type="button" class="cert-card cert-card--green cert-card--view" data-cert-img="assets/zertifikat-sponsored-ads.webp" data-cert-alt="Abschlusszertifikat: Amazon-Zertifizierung für gesponserte Anzeigen, ausgestellt für Leon-Vincent Gamradt von der Amazon Ads Academy, September 2025">
@@ -264,6 +297,7 @@
           </div>
           <div>
             <div class="cert-name">Amazon Ads Certified, Sponsored Ads</div>
+            <div class="cert-date">Erworben im September 2025</div>
             <p class="cert-text">
               Grundlagen der Werbung auf Amazon: Kampagnenaufbau für Sponsored Products, Sponsored Brands und Sponsored Display, Gebote, Targeting und die Kennzahlen, die über Erfolg entscheiden.
             </p>
@@ -279,6 +313,7 @@
           </div>
           <div>
             <div class="cert-name">Amazon Ads Certified, Sponsored Ads Advanced</div>
+            <div class="cert-date">Erworben im Juli 2026</div>
             <p class="cert-text">
               Fortgeschrittene Kampagnenführung für Sponsored Products, Sponsored Brands und Sponsored Display. Die Advanced-Zertifizierung umfasst Portfolio-Strategien, Placement-Optimierung und margenbasierte Gebotslogik.
             </p>
@@ -295,6 +330,7 @@
           </div>
           <div>
             <div class="cert-name">Amazon Ads Certified, Retail</div>
+            <div class="cert-date">Erworben im Oktober 2026</div>
             <p class="cert-text">
               Retail-Grundlagen aus Werbesicht: Seller- und Vendor-Modelle, Fulfillment über Amazon, Seller Central und Vendor Central.
             </p>
@@ -311,6 +347,7 @@
           </div>
           <div>
             <div class="cert-name">Amazon Ads Certified, Amazon DSP</div>
+            <div class="cert-date">Erworben im Oktober 2026</div>
             <p class="cert-text">
               Programmatische Werbung mit Amazon DSP: Display- und Videoanzeigen auf und außerhalb von Amazon, gesteuert über Zielgruppen.
             </p>
@@ -327,6 +364,7 @@
           </div>
           <div>
             <div class="cert-name">Amazon Ads Certified, Marketing Cloud (AMC)</div>
+            <div class="cert-date">Erworben im September 2025</div>
             <p class="cert-text">
               SQL-basierte Analyse von Kampagnendaten auf Nutzerebene: Multi-Touch-Attribution, Audience-Segmentierung und Fragen, die Seller Central nicht beantworten kann.
             </p>
@@ -337,7 +375,7 @@
       <div class="highlight-box reveal" style="--reveal-delay: 0.12s; margin-top: 20px;">
         <span class="label">Was AMC konkret bedeutet</span>
         <p>
-          Mit AMC sehe ich, was Seller Central verbirgt: welche Kombination aus Sponsored Products, Brands und Display tatsächlich zum Kauf geführt hat. Was früher Bauchgefühl war, wird damit messbar. Das Ergebnis: weniger verschwendetes Budget, bessere Entscheidungen darüber, was skaliert und was abgeschaltet wird.
+          Mit AMC sehe ich, was Seller Central verbirgt: welche Kombination aus Sponsored Products, Brands und Display tatsächlich zum Kauf geführt hat. Was früher Bauchgefühl war, wird damit messbar. Das bedeutet weniger verschwendetes Budget und bessere Entscheidungen darüber, was skaliert und was abgeschaltet wird.
         </p>
         <p style="margin-top: 12px; color: var(--text-muted); font-size: 14px;">
           AMC ist im Growth- und Scale-Paket enthalten. <a href="preise/" style="color: var(--accent);">Pakete ansehen ↗</a>
@@ -356,19 +394,19 @@
       <div class="problem-grid reveal" style="grid-template-columns: 1fr 1fr;">
         <div class="problem-card">
           <span class="pc-num">01</span>
-          <p><strong style="color: var(--white);">Marge vor ACOS.</strong><br />Bevor ich ein Gebot anfasse, rechne ich aus, ab welchem ACOS Du überhaupt profitabel bist. Das klingt selbstverständlich, ist es aber nicht: Die meisten Accounts haben keinen Breakeven berechnet. Das Ergebnis ist entweder zu vorsichtiges Bieten, das Umsatz kostet, oder zu aggressives Bieten, das Marge kostet.</p>
+          <p><strong style="color: var(--heading);">Marge vor ACOS.</strong><br />Bevor ich ein Gebot anfasse, rechne ich aus, ab welchem ACOS du überhaupt profitabel bist. Das klingt selbstverständlich, ist es aber nicht: In den meisten Accounts, die ich übernommen habe, war der Break-even nicht berechnet. Das Ergebnis ist entweder zu vorsichtiges Bieten, das Umsatz kostet, oder zu aggressives Bieten, das Marge kostet.</p>
         </div>
         <div class="problem-card">
           <span class="pc-num">02</span>
-          <p><strong style="color: var(--white);">Direkter Kontakt.</strong><br />Kein Account Manager dazwischen. Du schreibst mir, ich antworte Dir. Meistens innerhalb weniger Stunden.</p>
+          <p><strong style="color: var(--heading);">Direkter Kontakt.</strong><br />Kein Account Manager dazwischen. Du schreibst mir, ich antworte dir. An Werktagen innerhalb von 24 Stunden.</p>
         </div>
         <div class="problem-card">
           <span class="pc-num">03</span>
-          <p><strong style="color: var(--white);">Ehrliche Einschätzung.</strong><br />Wenn Dein Listing das Problem ist, sage ich das. Mehr Budget in eine schwache Produktseite pumpen hilft niemandem. Aber ich sage auch, wenn PPC das eigentliche Problem ist und was dagegen zu tun ist. Ein ehrliches Gespräch kostet 15 Minuten. Ein Mandat, das nichts bringt, kostet drei Monate.</p>
+          <p><strong style="color: var(--heading);">Ehrliche Einschätzung.</strong><br />Wenn dein Listing das Problem ist, sage ich das. Mehr Budget in eine schwache Produktseite pumpen hilft niemandem. Aber ich sage auch, wenn PPC das eigentliche Problem ist und was dagegen zu tun ist. Ein ehrliches Gespräch kostet 15 Minuten. Ein Mandat, das nichts bringt, kostet drei Monate.</p>
         </div>
         <div class="problem-card">
           <span class="pc-num">04</span>
-          <p><strong style="color: var(--white);">Fokus statt Breite.</strong><br />Ich betreue absichtlich wenige Accounts gleichzeitig. Jeder Account hat eigene Mechaniken und braucht echtes Eindenken, kein Schema. Mehr Accounts bedeuten weniger Aufmerksamkeit pro Account. Das ist keine Tugend, das ist Arithmetik.</p>
+          <p><strong style="color: var(--heading);">Fokus statt Breite.</strong><br />Ich betreue absichtlich wenige Accounts gleichzeitig. Jeder Account hat eigene Mechaniken und braucht echtes Eindenken, kein Schema. Mehr Accounts bedeuten weniger Aufmerksamkeit pro Account. Das ist keine Tugend, das ist Arithmetik.</p>
         </div>
       </div>
     </div>
@@ -380,10 +418,10 @@
       <div class="highlight-box reveal" style="--reveal-delay: 0.06s;">
         <span class="label">Mehr als PPC</span>
         <p>
-          Wenn das Listing die Conversion bremst, kann ich auch das beheben. Content-Briefs für Titel, Bullet Points und A+ Content auf Basis Deiner Keywords und Zielgruppe. Als eigenständige Leistung, ohne laufenden Vertrag.
+          Wenn das Listing die Conversion bremst, kann ich auch das beheben. Content-Briefs für Titel, Bullet Points und A+ Content auf Basis deiner Keywords und Zielgruppe. Als eigenständige Leistung, ohne laufenden Vertrag.
         </p>
         <div style="margin-top: 16px;">
-          <a href="preise/#einmalig" class="l-link">Listing-Optimierung ab 150 EUR / ASIN <span class="arrow">↗</span></a>
+          <a href="preise/#einmalig" class="l-link">Listing-Optimierung ab 150 € / ASIN <span class="arrow">↗</span></a>
         </div>
       </div>
     </div>
@@ -399,15 +437,15 @@
       <div class="problem-grid reveal" style="--reveal-delay: 0.06s; grid-template-columns: 1fr 1fr 1fr;">
         <div class="problem-card">
           <span class="pc-num">01</span>
-          <p><strong style="color: var(--white);">Schema statt Analyse.</strong><br />ACOS zu hoch, Gebot runter. Repeat. Ohne Verständnis der Account-Struktur führt jede Optimierung ins Leere oder macht es schlimmer.</p>
+          <p><strong style="color: var(--heading);">Schema statt Analyse.</strong><br />ACOS zu hoch, Gebot runter. Repeat. Ohne Verständnis der Account-Struktur führt jede Optimierung ins Leere oder macht es schlimmer.</p>
         </div>
         <div class="problem-card">
           <span class="pc-num">02</span>
-          <p><strong style="color: var(--white);">Mehr Budget, gleiches Problem.</strong><br />Wenn das Listing schwach ist, rettet kein Werbebudget die Conversion. Das Symptom heißt hoher ACOS. Die Ursache liegt woanders.</p>
+          <p><strong style="color: var(--heading);">Mehr Budget, gleiches Problem.</strong><br />Wenn das Listing schwach ist, rettet kein Werbebudget die Conversion. Das Symptom heißt hoher ACOS. Die Ursache liegt woanders.</p>
         </div>
         <div class="problem-card">
           <span class="pc-num">03</span>
-          <p><strong style="color: var(--white);">Zu viele Kampagnen, keine Logik.</strong><br />20 ASINs in einer Kampagne, kein Zusammenhang zwischen Keywords und Produkten. Eine Änderung zieht unbeabsichtigt zehn andere mit.</p>
+          <p><strong style="color: var(--heading);">Zu viele Kampagnen, keine Logik.</strong><br />20 ASINs in einer Kampagne, kein Zusammenhang zwischen Keywords und Produkten. Eine Änderung zieht unbeabsichtigt zehn andere mit.</p>
         </div>
       </div>
     </div>
@@ -415,8 +453,7 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Kontakt</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">Lass uns reden. <span class="arrow">↗</span></h2>
@@ -454,7 +491,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -471,6 +508,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -486,6 +524,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -501,7 +540,7 @@
       <!-- FOOTER-NAV:END -->
       <div class="seo-footer-text">
         <p>
-          <strong>BidWolf</strong> ist die Amazon-PPC-Marke von <strong>Leon-Vincent Gamradt</strong>, selbstständiger <strong>Amazon PPC Spezialist</strong> aus <strong>Berlin</strong>. Fünffach Amazon Ads zertifiziert (Sponsored Ads, Sponsored Ads Advanced, Retail, Amazon DSP und Marketing Cloud), arbeite ich ausschließlich als <a href="amazon-ppc-freelancer/">Amazon PPC Freelancer</a>: persönlich, direkt und ohne Agentur-Overhead. Betreut werden Seller und Brands in <strong>DACH</strong> (Deutschland, Österreich, Schweiz) sowie weiteren EU-Märkten. Mehr zu meiner Arbeitsweise im <a href="faq.html">FAQ</a>, zu Preisen und Paketen auf der <a href="preise/">Preise-Seite</a> oder direkt <a href="kontakt.html">Kontakt</a> aufnehmen.
+          <strong>BidWolf</strong> ist die Amazon-PPC-Marke von <strong>Leon-Vincent Gamradt</strong>, selbstständiger <strong>Amazon PPC Spezialist</strong> aus <strong>Berlin</strong>. Fünffach Amazon Ads zertifiziert (Sponsored Ads, Sponsored Ads Advanced, Retail, Amazon DSP und Marketing Cloud), arbeite ich ausschließlich als <a href="amazon-ppc-freelancer/">Amazon PPC Freelancer</a>: persönlich und direkt. Ich betreue Seller und Marken in <strong>DACH</strong> (Deutschland, Österreich, Schweiz) und auf weiteren Amazon-Märkten in Europa und Nordamerika. Mehr zu meiner Arbeitsweise im <a href="faq.html">FAQ</a>, zu Preisen und Paketen auf der <a href="preise/">Preise-Seite</a> oder direkt <a href="kontakt.html">Kontakt</a> aufnehmen.
         </p>
       </div>
     </div>
@@ -519,26 +558,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="assets/app.js" defer></script>
 </body>
 </html>

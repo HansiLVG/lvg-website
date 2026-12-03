@@ -6,6 +6,45 @@
 (function () {
   'use strict';
 
+  /* ─── Hell/Dunkel ─────────────────────────────────────────────────
+     Standard ist hell. Wer dunkel wählt, bekommt data-theme="dark" auf <html>,
+     die Wahl bleibt per localStorage seitenübergreifend erhalten. Ein Inline-Skript
+     im <head> setzt das Attribut schon vor dem ersten Paint. */
+  var THEME_KEY = 'bidwolf-theme';
+  function initThemeToggle() {
+    var navRight = document.querySelector('.nav-right');
+    if (!navRight || navRight.querySelector('.nav-theme-btn')) return;
+    var root = document.documentElement;
+    var btn = document.createElement('button');
+    btn.className = 'nav-theme-btn';
+    btn.type = 'button';
+    btn.setAttribute('aria-label', 'Dunkelmodus ein- oder ausschalten');
+    btn.innerHTML =
+      '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>' +
+      '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+    btn.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false');
+    btn.addEventListener('click', function () {
+      var dark = root.getAttribute('data-theme') !== 'dark';
+      if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+      btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+      try { localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light'); } catch (e) {}
+    });
+    navRight.insertBefore(btn, navRight.querySelector('.nav-cta-secondary') || navRight.firstChild);
+
+    // Mobil: derselbe Schalter als Eintrag im Ausklappmenü
+    var mobileInner = document.querySelector('.nav-mobile-inner');
+    if (mobileInner) {
+      var mBtn = document.createElement('button');
+      mBtn.className = 'nav-mobile-theme';
+      mBtn.type = 'button';
+      var label = function () { return root.getAttribute('data-theme') === 'dark' ? 'Hellmodus' : 'Dunkelmodus'; };
+      mBtn.textContent = label();
+      mBtn.addEventListener('click', function () { btn.click(); mBtn.textContent = label(); });
+      mobileInner.appendChild(mBtn);
+    }
+  }
+
+
   /* ─── FAQ accordion (delegated, works for any .faq-item on the page) ─── */
   document.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('.faq-q');
@@ -493,6 +532,7 @@
 
   /* ─── Boot ─── */
   function boot() {
+    initThemeToggle();
     initMobileNav();
     initNavScroll();
     initNavDropdown();

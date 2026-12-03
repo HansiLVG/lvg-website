@@ -1,89 +1,117 @@
-# CLAUDE.md — BidWolf Website (V2)
+# CLAUDE.md — BidWolf Website
 
 Persönliche Website von Leon-Vincent Gamradt, Amazon PPC Spezialist Berlin.
 Statische HTML/CSS/JS-Website, kein Framework, kein Build-Schritt.
 Live auf [bidwolf.de](https://bidwolf.de) via GitHub Pages (Branch `main`).
 
-**V2-Design-Sprache:** Dark / Data-First / SaaS-Look. Space Grotesk + Inter, Hellgrün-Akzent, animierter WebGL-Mesh-Hintergrund.
+**Design-Sprache (Dezember 2026):** Hell als Standard (Creme), Dunkelmodus optional. Petrol als Markenfarbe, Wiedererkennung über das Streifenband mit diagonalem Bruch. Space Grotesk + Inter. Kein Shader, kein Gitter, keine Verläufe als Hintergrund.
 
 ## Projektstruktur
 
 ```
 website-main/
-├── index.html                      ← Homepage (Hero + Leistungen + ACOS-Rechner + …)
-├── ueber-mich.html                 ← Über mich
-├── faq.html                        ← Häufige Fragen
-├── kontakt.html                    ← Kontaktformular + Cal.com
-├── leistungen/index.html           ← Leistungs-Übersicht
-├── amazon-ppc-audit/index.html     ← Leistungsseite Audit
-├── amazon-ppc-management/index.html ← Leistungsseite Management
-├── amazon-ppc-strategie/index.html ← Leistungsseite Strategie
-├── amazon-seo/index.html           ← Landingpage Amazon SEO
-├── preise/index.html               ← Pricing
-├── rechner/index.html              ← Rechner-Hub (ACOS, Break-Even, …)
-├── blog/index.html                 ← Blog-Übersicht (+ Artikel-Unterordner)
-├── glossar/index.html              ← Glossar-Übersicht (+ Begriffs-Unterordner)
+├── index.html                      ← Startseite (Vorlage für alle Seiten)
+├── ueber-mich.html · faq.html · kontakt.html
+├── leistungen/ · amazon-ppc-audit/ · amazon-ppc-strategie/ · amazon-ppc-management/
+├── amazon-seo/ · amazon-ppc-freelancer/ · preise/
+├── rechner/ · blog/ · glossar/     ← Hubs mit Unterseiten
 ├── impressum.html · datenschutz.html · 404.html
 ├── sitemap.xml · robots.txt · llms.txt · CNAME · site.webmanifest
+├── favicon.ico · apple-touch-icon.png · android-chrome-*.png
 ├── assets/
-│   ├── styles.css                  ← Zentrale Styles (alle Seiten)
-│   ├── app.js                      ← Interaktion (Cookie-Banner, Reveal, ACOS-Rechner)
-│   ├── whatamesh.js                ← WebGL-Mesh-Gradient-Library (lokal gehostet)
-│   ├── logo-*.svg                  ← Logo-Varianten
-│   └── amazon-ppc-spezialist-berlin.webp ← Portrait (Hero + Über mich)
-└── fonts/                          ← Space Grotesk + Inter (lokal, woff2)
+│   ├── styles.css                  ← zentrale Styles (alle Seiten)
+│   ├── app.js                      ← Hell/Dunkel-Schalter, Nav, Cookie-Banner, Reveal, Rechner
+│   ├── logo-primary.svg            ← Lockup für dunklen Grund (Dunkelmodus, Footer)
+│   ├── logo-primary-ink.svg        ← Lockup für hellen Grund (Standard)
+│   ├── logo-icon.svg · logo-favicon.svg
+│   ├── og-image.png                ← Social-Vorschau 1200x630
+│   └── _generate-logos.py          ← erzeugt alle Logo- und Icon-Dateien
+├── _partials/footer-nav.html       ← Footer-Link-Raster (lokal)
+├── scripts/sync-footer-nav.js      ← schreibt das Footer-Raster in alle Seiten (lokal)
+├── _inject-components.js           ← schreibt die Nav in alle Seiten (lokal)
+└── fonts/                          ← Space Grotesk, Inter, Space Mono (lokal, woff2)
 ```
 
-## Design-Prinzipien V2 (Kurzfassung)
+„lokal" heißt: per `.gitignore` nicht im öffentlichen Repo.
 
-- **Typografie:** Space Grotesk (Headlines, Labels, Zahlen) + Inter (Body, Buttons)
-- **Farben:** Dunkler Hintergrund (`#0e1117`), heller Text auf 4 Opazitäten, Hellgrün-Akzent `#22c55e`
-- **Daten-Palette:** Orange `#FF9900` · Blue `#3b82f6` · Purple `#8B5CF6` (nur in Charts/Sparklines)
-- **Signal-/Statusfarben:** `--signal-warning` (Orange `#FF9900`, Achtung/Geld in Gefahr) · `--signal-danger` (Rot `#f87171`, kritisch/Fehler) · `--signal-caution` (Gelb `#fbbf24`, Optimierungsbedarf). Grün `--accent` = positiv. Orange ist semantisch belegt, nie als reine Deko an positiven Stellen (CTAs, Erfolg).
-- **Erweiterte Akzent-Palette (Design):** `--accent-blue` `#3b82f6` · `--accent-purple` `#8B5CF6` · `--accent-amber` `#fbbf24` · `--accent-orange` `#FF9900`, je mit `-dim`/`-border`-Variante. Für farbige Design-Akzente über Grün hinaus (Karten, Badges, Highlights). Blau und Lila sind semantisch frei; Amber und Orange bleiben primär Signalfarben und dürfen dekorativ nur bewusst gesetzt werden.
-- **Hero-Hintergrund:** Animierter WebGL-Mesh-Gradient via Whatamesh
-- **Hover-Pattern:** `translateY(-1px/-2px)` + `border-color` strong, kein Hintergrundfarbe-Hover
-- **Reveal:** IntersectionObserver-basierte Einblend-Animationen mit `--reveal-delay`
+## Farben und Tokens
 
-## CSS-Tokens (Auszug)
+Quelle der Wahrheit ist der Token-Block am Anfang von `assets/styles.css`. Hell steht auf `:root`, dunkel auf `:root[data-theme="dark"]` (derselbe Satz gilt für `.footer` und `.seo-footer`).
 
-```css
---bg:           #0e1117;
---bg-card:      #131820;
---bg-elevated:  #1a2030;
---text:         #f0f0f0;
---text-soft:    rgba(240,240,240,0.65);
---text-muted:   rgba(240,240,240,0.38);
---accent:       #22c55e;
---accent-dim:   rgba(34,197,94,0.12);
---accent-border:rgba(34,197,94,0.22);
---signal-warning:       #FF9900;   /* Orange: Achtung/Geld in Gefahr */
---signal-danger:        #f87171;   /* Rot: kritisch/Fehler */
---signal-caution:       #fbbf24;   /* Gelb: Optimierungsbedarf */
---border:       rgba(255,255,255,0.07);
---border-strong:rgba(255,255,255,0.14);
---maxw:  clamp(1100px, 80vw, 1440px);
---pad-x: 64px;
---serif: "Space Grotesk", system-ui, sans-serif;
---sans:  "Inter", system-ui, sans-serif;
+| Rolle | Hell | Dunkel |
+|---|---|---|
+| `--bg` | `#F0EBE1` Creme | `#141310` |
+| `--bg-card` / `--bg-elevated` | `#F8F5EE` / `#FFFDF8` | `#1C1A16` / `#24211C` |
+| `--heading` / `--text` | `#1B1A17` / `#2B2925` | `#ffffff` / `#F0EDE6` |
+| `--accent` (Petrol, Marke, Positiv-Signal) | `#1D6A65` | `#3FA79D` |
+| `--btn-bg` / `--btn-fg` | Petrol / Creme | Creme / Dunkel |
+
+Streifenpalette (in beiden Modi gleich): `--stripe-1` Rostrot `#CC4422` · `--stripe-2` Orange `#EB7722` · `--stripe-3` Senf `#EEAA2E` · `--stripe-4` Petrol `#1D6A65` · `--stripe-5` Blau `#1E5185`.
+
+- **Petrol** ist die Markenfarbe: Wolf, Buttons, Links, Eyebrow-Pfeil.
+- **Warme Töne** sind Streifen und Akzentflächen. **Senf nie als Textfarbe.**
+- **Akzent-Palette** für Farbrhythmus (Kennzahlen, Leistungen): `--accent-blue`, `--accent-purple` (Name historisch, Wert Rostrot), `--accent-orange`, `--accent-amber`, je mit `-dim`/`-border`. Hell sind die Werte auf Creme als Text lesbar (WCAG AA).
+- **Signalfarben:** `--signal-warning` (Achtung, Geld in Gefahr), `--signal-danger` (kritisch), `--signal-caution` (Optimierungsbedarf). Petrol ist positiv.
+- Keine Hex-Werte in Seiten oder Komponenten, immer Tokens. Neue Farbe = beide Modi definieren.
+
+## Hell und Dunkel
+
+- Standard ist hell. Dunkel setzt `data-theme="dark"` auf `<html>`, die Wahl liegt in `localStorage` unter `bidwolf-theme`.
+- Jede Seite hat im `<head>` als erstes das Kopfskript, das den Dunkelmodus vor dem ersten Paint setzt (kein heller Blitz). `_inject-components.js` ergänzt es, falls es fehlt.
+- Den Schalter baut `assets/app.js` (`initThemeToggle`) zur Laufzeit: Mond/Sonne in `.nav-right`, mobil als Eintrag „Dunkelmodus/Hellmodus" im Ausklappmenü. Nicht ins HTML schreiben.
+- Der **Footer bleibt immer dunkel**, auch im hellen Modus.
+- Jede Änderung in beiden Modi prüfen, Desktop und 375 px.
+
+## Logo
+
+- Hell: `.nav-brand` zeigt `logo-primary-ink.svg` als Hintergrund, das `<img>` (`logo-primary.svg`) bleibt unsichtbar im DOM für den Alt-Text. Dunkel: das `<img>` ist sichtbar.
+- Alle Logo-Dateien kommen aus `py assets/_generate-logos.py`: SVGs, `favicon.ico`, Apple- und Android-Icons (Petrol-Wolf auf Creme), `og-image.png` (Lockup über dem Streifenband). Farben stehen oben im Skript. Nach dem Lauf die `?v=`-Nummern der Icons bzw. des OG-Bilds in allen Seiten hochzählen.
+
+## Streifenband
+
+Wiederkehrendes Motiv, gleiche Form wie der LinkedIn-Header: drei Reihen Rost, Orange, Senf, die oberen zwei brechen im 45°-Winkel auf Petrol und Blau.
+
+```html
+<div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
 ```
+
+- Höhe je Reihe `--sh` (18 px, mobil 12 px), Bruchstelle `--brk` (62 %, mobil 56 %).
+- **Hero und Unterseiten-Hero:** als letztes Kind von `.hero` / `.sub-hero`, liegt absolut 40 px über der Unterkante und läuft über die volle Breite.
+- **Abschluss-CTA (`.final-cta`):** als erstes Kind, bildet die Oberkante.
+- Nicht als Deko in Karten oder Fließtext einsetzen.
+
+## Layout
+
+- **Hero der Startseite:** füllt den ersten Bildschirm, Inhalt vertikal mittig zwischen Nav und Band, Satzspiegel bis 1040 px. Unterzeile der Headline eine Stufe kleiner.
+- **Kanten:** Logo, Headlines und Sektionsinhalt stehen auf einer Linie (`.wrap` mit `--pad-x`, Nav innen mit demselben Abstand).
+- **Nav:** volle Leiste ab 1101 px, darunter Burger-Menü. Bis 1600 px enger gesetzt, damit alles in eine Zeile passt.
+- `--maxw: clamp(1100px, 80vw, 1440px)`, `--pad-x: 64px` (mobil 24 px).
+
+## Was es nicht gibt
+
+- **Keine Kapsel/Pille mit Punkt über einer Überschrift.** Kontext über einer Headline als schlichte Eyebrow-Zeile (Versalien, Petrol-Pfeil davor) oder gar nicht.
+- Kein Shader, kein WebGL, kein Gitter, keine Fade-Ebenen. Die frühere `whatamesh.js` ist gelöscht.
+- Keine Hintergrund-Hover. Hover-Muster: `translateY(-1px/-2px)` + stärkere Randfarbe.
 
 ## Technische Bausteine
 
-- **WebGL-Mesh-Hintergrund** (`whatamesh.js`, lokal): Hero-Canvas mit animiertem 4-Farben-Mesh, GPU-beschleunigt, `prefers-reduced-motion`-Fallback.
+- **Nav:** kommt aus `node _inject-components.js` (findet alle Seiten mit dem NAV-Kommentar). `href="#"` nur für die aktuelle Seite, der Bereich bekommt `class="active"`.
+- **Footer-Raster:** aus `_partials/footer-nav.html` via `node scripts/sync-footer-nav.js`.
 - **Cookie-Banner + Consent Mode:** Akzeptieren/Ablehnen vor GA-Aktivierung.
 - **Reveal-Animationen:** `class="reveal"` + optional `--reveal-delay` Inline-Style.
-- **JSON-LD-Schema:** Inline pro Seite (Person, ProfessionalService, WebSite auf Homepage; FAQPage, Service, BlogPosting auf Subseiten).
-- **Selbst gehostete Fonts:** Space Grotesk + Inter aus `/fonts/`, kein Google-CDN (DSGVO + Performance).
+- **JSON-LD-Schema:** inline pro Seite (Person, ProfessionalService, WebSite auf der Startseite; FAQPage, Service, BlogPosting auf Unterseiten).
+- **Selbst gehostete Fonts** aus `/fonts/`, kein Google-CDN (DSGVO + Performance).
 
 ## Stilregeln für sichtbare Texte (HART)
 
-- **Keine Gedankenstriche (— oder –)** in Website-Texten, auch nicht bei Bereichen (`20 bis 30 Prozent` statt `20–30`). Punkt oder Komma stattdessen. Ausnahme nur als gestalterisches Mittel in Überschriften.
+- **Keine Gedankenstriche (— oder –)** in Website-Texten, auch nicht bei Bereichen (`20 bis 30%` statt `20–30`). Punkt oder Komma stattdessen. Ausnahme nur als gestalterisches Mittel in Überschriften.
+- **Euro und Prozent als Zeichen:** `21,55 €`, `10%` (ohne Leerzeichen vor %).
 - **Keine KI-Floskeln** (sauber, vollständig, nachhaltig, datengetrieben, ganzheitlich, strategisch).
 - Korrekte Umlaute (ä, ö, ü, ß) überall.
 - Du-Anrede konsequent.
 
 ## Workflow-Regeln
 
+- **Vorschau:** immer `localhost:3000`.
 - **Commits:** Jede inhaltliche Änderung bekommt einen eigenen Commit mit sprechender Message.
 - **Push-Zeitpunkt:** Erst am Ende eines logischen Themenblocks pushen, nicht nach jeder Einzeldatei. Ausnahme: explizites „push" oder Sessionende.

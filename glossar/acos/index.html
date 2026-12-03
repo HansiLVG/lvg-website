@@ -1,10 +1,12 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>ACOS bei Amazon PPC: Definition, Formel, Optimierung · BidWolf</title>
+  <title>ACOS bei Amazon PPC: Definition, Formel · BidWolf</title>
   <meta name="description" content="ACOS bei Amazon PPC erklärt: Definition, Formel, Rechenbeispiel, Break-even-ACOS und konkrete Optimierungs-Hebel vom Spezialisten aus Berlin." />
 
   <link rel="canonical" href="https://bidwolf.de/glossar/acos/" />
@@ -16,7 +18,7 @@
   <meta property="og:title" content="ACOS bei Amazon PPC: Definition, Formel, Optimierung" />
   <meta property="og:description" content="ACOS einfach erklärt: Formel, Rechenbeispiel, Break-even-ACOS und konkrete Optimierungs-Hebel." />
   <meta property="og:url" content="https://bidwolf.de/glossar/acos/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ACOS bei Amazon PPC: Definition, Formel, Optimierung" />
   <meta name="twitter:description" content="ACOS einfach erklärt: Formel, Rechenbeispiel, Break-even-ACOS und konkrete Optimierungs-Hebel." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -77,7 +79,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -85,17 +87,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -119,7 +120,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -139,15 +140,9 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · KPI · Amazon PPC
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           ACOS. <span class="arrow">↗</span>
         </h1>
@@ -160,6 +155,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -186,40 +182,40 @@
 
           <div class="highlight-box">
             <p><strong>ACOS = Werbeausgaben ÷ Werbeumsatz × 100</strong></p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 EUR Werbeausgaben und 2.000 EUR Werbeumsatz ergeben 25 % ACOS.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 500 € Werbeausgaben und 2.000 € Werbeumsatz ergeben 25% ACOS.</p>
           </div>
 
           <p>ACOS misst ausschließlich den durch Klicks auf Anzeigen generierten Umsatz. Organische Verkäufe tauchen darin nicht auf. Das ist wichtig zu verstehen, weil es den entscheidenden blinden Fleck der Kennzahl markiert.</p>
 
           <h2>Was sagt mir ein hoher oder niedriger ACOS?</h2>
 
-          <p>Ein hoher ACOS bedeutet, dass Du viel Werbebudget für wenig Werbeumsatz ausgibst. Mögliche Ursachen: irrelevante Keywords, zu hohe Gebote, schwache Conversion auf der Produktseite oder ein Listing, das nicht überzeugt.</p>
+          <p>Ein hoher ACOS bedeutet, dass du viel Werbebudget für wenig Werbeumsatz ausgibst. Mögliche Ursachen: irrelevante Keywords, zu hohe Gebote, schwache Conversion auf der Produktseite oder ein Listing, das nicht überzeugt.</p>
 
-          <p>Ein niedriger ACOS bedeutet, dass Deine Werbung effizient ist. Aber Achtung: Ein sehr niedriger ACOS kann auch heißen, dass Du zu defensiv aussteuerst und Reichweite verschenkst, die Du eigentlich nutzen solltest.</p>
+          <p>Ein niedriger ACOS bedeutet, dass deine Werbung effizient ist. Aber Achtung: Ein sehr niedriger ACOS kann auch heißen, dass du zu defensiv aussteuerst und Reichweite verschenkst, die du eigentlich nutzen solltest.</p>
 
           <p>Beide Aussagen sind ohne Kontext wertlos. Der Kontext heißt Marge.</p>
 
           <h2>Break-even-ACOS: der einzige sinnvolle Zielwert</h2>
 
-          <p>Ein ACOS-Ziel von „unter 20 Prozent" klingt konkret, ist es aber nicht. Denn ohne zu wissen, wie hoch die tatsächliche Marge nach FBA-Kosten, Versand, Retourenquote und Amazon-Gebühren ist, ist ein ACOS-Zielwert eine Zahl ohne Bedeutung. Manchmal ist 35 % ACOS profitabel, manchmal macht man bei 15 % noch Verlust.</p>
+          <p>Ein ACOS-Ziel von „unter 20%" klingt konkret, ist es aber nicht. Denn ohne zu wissen, wie hoch die tatsächliche Marge nach FBA-Kosten, Versand, Retourenquote und Amazon-Gebühren ist, ist ein ACOS-Zielwert eine Zahl ohne Bedeutung. Manchmal ist 35% ACOS profitabel, manchmal macht man bei 15% noch Verlust.</p>
 
           <p>Der einzige sinnvolle Referenzwert ist der <strong>Break-even-ACOS</strong>. Das ist der ACOS, ab dem die Werbung gerade noch kostendeckend ist.</p>
 
           <div class="highlight-box">
             <p><strong>Break-even-ACOS = Bruttomarge in Prozent</strong></p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: Bei 30 % Bruttomarge liegt der Break-even-ACOS bei 30 %. Alles darunter ist profitabel, alles darüber ist Verlust.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: Bei 30% Bruttomarge liegt der Break-even-ACOS bei 30%. Alles darunter ist profitabel, alles darüber ist Verlust.</p>
           </div>
 
           <p>Bruttomarge bedeutet hier: Verkaufspreis abzüglich aller variablen Kosten (Wareneinsatz, FBA-Gebühr, Verkaufsgebühr, Versand, Retourenkosten). Erst wenn dieser Wert steht, ergibt eine ACOS-Diskussion überhaupt Sinn.</p>
 
-          <h2>Optimierungs-Hebel: So senkst Du Deinen ACOS</h2>
+          <h2>Optimierungs-Hebel: So senkst du deinen ACOS</h2>
 
           <ul>
             <li><strong>Negative Keywords:</strong> Such-Begriffe, die klicken aber nicht konvertieren, gezielt ausschließen. Der häufigste und wirksamste Hebel.</li>
             <li><strong>Match Type Splitting:</strong> Top-Performer aus Broad-Kampagnen in Exact-Kampagnen überführen, dort gezielt hochbieten und in der Broad-Quelle ausschließen.</li>
             <li><strong>Bid-Anpassung nach Placement:</strong> Top-of-Search performt oft anders als Product Pages. Plazierung-Modifier nutzen statt nur am Basisgebot zu drehen.</li>
             <li><strong>Listing-Conversion:</strong> Wenn die Produktseite schlecht konvertiert, hilft kein PPC-Hebel. A+ Content, Bilder und Titel prüfen.</li>
-            <li><strong>Kampagnenstruktur:</strong> Eine saubere Trennung von Auto, Broad, Phrase und Exact verhindert, dass das gleiche Keyword in mehreren Kampagnen gegen sich selbst bietet.</li>
+            <li><strong>Kampagnenstruktur:</strong> Eine klare Trennung von Auto, Broad, Phrase und Exact verhindert, dass das gleiche Keyword in mehreren Kampagnen gegen sich selbst bietet.</li>
           </ul>
 
           <h2>Häufige Fehler rund um ACOS</h2>
@@ -243,7 +239,7 @@
           <ul>
             <li><a href="../tacos/"><strong>TACOS</strong></a> (Total Advertising Cost of Sales): Verhältnis Werbeausgaben zu Gesamtumsatz</li>
             <li><a href="../roas/"><strong>ROAS</strong></a> (Return on Ad Spend): Kehrwert des ACOS, beschreibt das Vielfache des Werbeumsatzes je Euro Spend</li>
-            <li><a href="../cpc/"><strong>CPC</strong></a> (Cost per Click): Was kostet Dich ein Klick auf Deine Anzeige</li>
+            <li><a href="../cpc/"><strong>CPC</strong></a> (Cost per Click): Was kostet dich ein Klick auf deine Anzeige</li>
             <li><a href="../conversion-rate/"><strong>Conversion Rate</strong></a>: Wie viele Klicks führen zu einem Kauf</li>
             <li><strong>Break-even-ACOS</strong>: Der ACOS-Wert, ab dem Werbung kostendeckend ist (entspricht der Bruttomarge)</li>
           </ul>
@@ -259,12 +255,11 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
-      <h2 class="reveal" style="--reveal-delay: 0.06s;">Dein ACOS ist zu hoch und Du weißt nicht warum? <span class="arrow">↗</span></h2>
-      <p class="lead reveal" style="--reveal-delay: 0.12s;">In 48 Stunden zeige ich Dir, wo Dein Budget verbrennt und welche drei Hebel den größten Effekt auf Deinen ACOS haben.</p>
+      <h2 class="reveal" style="--reveal-delay: 0.06s;">Dein ACOS ist zu hoch und du weißt nicht warum? <span class="arrow">↗</span></h2>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">In 48 Stunden zeige ich dir, wo dein Budget verbrennt und welche drei Hebel den größten Effekt auf deinen ACOS haben.</p>
       <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
         <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
           <div class="k-icon">
@@ -298,7 +293,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -315,6 +310,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -330,6 +326,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -362,26 +359,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

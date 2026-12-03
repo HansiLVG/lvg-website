@@ -1,10 +1,12 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>CTR bei Amazon PPC: Definition, Benchmarks, Optimierung · BidWolf</title>
+  <title>CTR bei Amazon PPC: Definition, Benchmarks · BidWolf</title>
   <meta name="description" content="CTR bei Amazon PPC einfach erklärt. Formel, Benchmarks, was eine gute CTR ist und konkrete Optimierungs-Hebel. Vom Amazon PPC Spezialisten aus Berlin." />
 
   <link rel="canonical" href="https://bidwolf.de/glossar/ctr/" />
@@ -16,7 +18,7 @@
   <meta property="og:title" content="CTR bei Amazon PPC: Definition, Benchmarks, Optimierung" />
   <meta property="og:description" content="CTR einfach erklärt: Formel, Benchmarks und Optimierungs-Hebel für Amazon Ads." />
   <meta property="og:url" content="https://bidwolf.de/glossar/ctr/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CTR bei Amazon PPC: Definition, Benchmarks, Optimierung" />
   <meta name="twitter:description" content="CTR einfach erklärt: Formel, Benchmarks und Optimierungs-Hebel für Amazon Ads." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -77,7 +79,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -85,17 +87,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -119,7 +120,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -139,20 +140,14 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · KPI · Amazon PPC
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           CTR. <span class="arrow">↗</span>
         </h1>
         <p class="lead reveal" style="--reveal-delay: 0.14s;">
-          CTR steht für Click-Through Rate (Klickrate) und beschreibt, wie viel Prozent der Menschen, die Deine Anzeige sehen, auch darauf klicken. Die Anzeigen-Attraktivitäts-Kennzahl.
+          CTR steht für Click-Through Rate (Klickrate) und beschreibt, wie viel Prozent der Menschen, die deine Anzeige sehen, auch darauf klicken. Die Anzeigen-Attraktivitäts-Kennzahl.
         </p>
         <div class="hero-ctas reveal" style="--reveal-delay: 0.2s;">
           <a href="#formel" class="btn btn-primary">Zur Formel <span class="arrow">↗</span></a>
@@ -160,6 +155,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -177,7 +173,7 @@
         </h2>
 
         <p class="glossar-lede reveal" style="--reveal-delay: 0.12s;">
-          CTR misst, ob Deine Anzeige im Suchergebnis funktioniert. Sie ist die erste Stufe im Funnel: ohne Klick kein Kauf.
+          CTR misst, ob deine Anzeige im Suchergebnis funktioniert. Sie ist die erste Stufe im Funnel: ohne Klick kein Kauf.
         </p>
 
         <div class="article-body">
@@ -186,42 +182,42 @@
 
           <div class="highlight-box">
             <p><strong>CTR = Klicks ÷ Impressionen × 100</strong></p>
-            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 50 Klicks bei 10.000 Impressionen ergeben eine CTR von 0,5 %.</p>
+            <p style="margin-top: 8px; color: var(--text-muted);">Beispiel: 50 Klicks bei 10.000 Impressionen ergeben eine CTR von 0,5%.</p>
           </div>
 
-          <p>Eine Impression bedeutet, dass Deine Anzeige einer Person angezeigt wurde. Ob sie sie auch wirklich angeschaut hat, weiß Amazon nicht. Klick heißt, jemand hat aktiv darauf reagiert. Die CTR ist also der erste echte Indikator, ob Deine Anzeige für die Zielgruppe relevant aussieht.</p>
+          <p>Eine Impression bedeutet, dass deine Anzeige einer Person angezeigt wurde. Ob sie sie auch wirklich angeschaut hat, weiß Amazon nicht. Klick heißt, jemand hat aktiv darauf reagiert. Die CTR ist also der erste echte Indikator, ob deine Anzeige für die Zielgruppe relevant aussieht.</p>
 
           <h2>CTR-Benchmarks für Amazon</h2>
 
           <p>Amazon-CTRs sind deutlich niedriger als bei Google oder Meta, weil pro Suche viele Anzeigen gleichzeitig angezeigt werden. Als grobe Orientierung für Sponsored Products auf DE-Marktplatz:</p>
 
           <ul>
-            <li><strong>Unter 0,2 %:</strong> Schwach. Meist Targeting- oder Bildproblem.</li>
-            <li><strong>0,2 bis 0,4 %:</strong> Normal in vielen Kategorien.</li>
-            <li><strong>0,4 bis 0,8 %:</strong> Gut. Anzeige funktioniert.</li>
-            <li><strong>Über 0,8 %:</strong> Sehr gut, oft bei Brand-Keywords oder sehr relevantem Targeting.</li>
+            <li><strong>Unter 0,2%:</strong> Schwach. Meist Targeting- oder Bildproblem.</li>
+            <li><strong>0,2 bis 0,4%:</strong> Normal in vielen Kategorien.</li>
+            <li><strong>0,4 bis 0,8%:</strong> Gut. Anzeige funktioniert.</li>
+            <li><strong>Über 0,8%:</strong> Sehr gut, oft bei Brand-Keywords oder sehr relevantem Targeting.</li>
           </ul>
 
-          <p>Diese Benchmarks variieren stark nach Kategorie und Placement. Brand-Suchen liegen oft bei 2 bis 5 Prozent, generische Kategorie-Suchen darunter. Wichtiger als der absolute Wert ist die Richtung im Account.</p>
+          <p>Diese Benchmarks variieren stark nach Kategorie und Placement. Brand-Suchen liegen oft bei 2 bis 5%, generische Kategorie-Suchen darunter. Wichtiger als der absolute Wert ist die Richtung im Account.</p>
 
           <h2>Was sagt mir eine hohe oder niedrige CTR?</h2>
 
-          <p>Eine hohe CTR bedeutet, dass Dein Hauptbild, Titel und Preis auf dem Suchergebnis-Slot besser performen als der Wettbewerb. Die Zielgruppe ist gut getroffen, das Listing fällt positiv auf.</p>
+          <p>Eine hohe CTR bedeutet, dass dein Hauptbild, Titel und Preis auf dem Suchergebnis-Slot besser performen als der Wettbewerb. Die Zielgruppe ist gut getroffen, das Listing fällt positiv auf.</p>
 
-          <p>Eine niedrige CTR hat meist drei Ursachen: irrelevantes Targeting (Du erscheinst bei Suchen, die nicht zu Deinem Produkt passen), ein schwaches Hauptbild oder ein Preis, der vom Wettbewerb deutlich unterboten wird.</p>
+          <p>Eine niedrige CTR hat meist drei Ursachen: irrelevantes Targeting (du erscheinst bei Suchen, die nicht zu deinem Produkt passen), ein schwaches Hauptbild oder ein Preis, der vom Wettbewerb deutlich unterboten wird.</p>
 
           <h2>CTR und CPC hängen zusammen</h2>
 
           <p>Amazon belohnt Anzeigen mit hoher CTR indirekt. Anzeigen, die häufig geklickt werden, gelten als relevant, was zu besseren Auktions-Positionen bei gleichem oder sogar niedrigerem <a href="../cpc/">CPC</a> führen kann. Wer also nur den Bid erhöht, ohne die Anzeigen-Qualität zu verbessern, kämpft mit höheren Kosten gegen die Mechanik des Systems.</p>
 
-          <h2>Optimierungs-Hebel: So erhöhst Du Deine CTR</h2>
+          <h2>Optimierungs-Hebel: So erhöhst du deine CTR</h2>
 
           <ul>
             <li><strong>Hauptbild verbessern:</strong> Der größte Hebel auf der gesamten Plattform. Klares Produkt, hoher Kontrast, gut erkennbar auf Mobile. Im Zweifel A/B-Tests über die Listing-Experimente nutzen.</li>
             <li><strong>Titel optimieren:</strong> Die ersten 40 bis 60 Zeichen sind entscheidend, weil sie auch auf Mobile vollständig angezeigt werden. Wichtigste Keywords vorne.</li>
             <li><strong>Bewertungen erhöhen:</strong> Sterne und Reviewzahl erscheinen im Such-Slot. Unter 50 Bewertungen oder unter 4,0 Sternen ist die CTR fast immer schwach.</li>
             <li><strong>Preis-Wettbewerb prüfen:</strong> Wenn Wettbewerber im selben Slot deutlich günstiger sind, leidet die CTR. Manchmal liegt das Problem nicht in der Anzeige, sondern in der Preisstrategie.</li>
-            <li><strong>Negative Keywords:</strong> Irrelevante Suchen ausschließen, damit Du nur bei tatsächlich passenden Suchanfragen erscheinst.</li>
+            <li><strong>Negative Keywords:</strong> Irrelevante Suchen ausschließen, damit du nur bei tatsächlich passenden Suchanfragen erscheinst.</li>
             <li><strong>Match Type Refinement:</strong> Broad-Kampagnen erzeugen viele Impressionen aus weit gestreuten Suchen. Wenn die CTR dort schwach ist, müssen einzelne Top-Performer in Exact überführt werden.</li>
           </ul>
 
@@ -255,11 +251,10 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
-      <h2 class="reveal" style="--reveal-delay: 0.06s;">CTR zu schwach und Du weißt nicht wo der Hebel liegt? <span class="arrow">↗</span></h2>
+      <h2 class="reveal" style="--reveal-delay: 0.06s;">CTR zu schwach und du weißt nicht wo der Hebel liegt? <span class="arrow">↗</span></h2>
       <p class="lead reveal" style="--reveal-delay: 0.12s;">Im Audit sehe ich, ob das Problem im Targeting, im Hauptbild oder im Preis-Wettbewerb liegt. Mit konkreten Empfehlungen pro Hebel.</p>
       <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
         <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
@@ -294,7 +289,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -311,6 +306,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -326,6 +322,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -358,26 +355,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

@@ -1,10 +1,12 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Negative Keywords bei Amazon PPC: Definition, Strategie, Best Practices · BidWolf</title>
+  <title>Negative Keywords bei Amazon PPC erklärt · BidWolf</title>
   <meta name="description" content="Negative Keywords bei Amazon PPC erklärt: Was sie sind, wie man sie findet und wie man ACOS damit senkt. Mit Beispielen aus der Account-Praxis." />
 
   <link rel="canonical" href="https://bidwolf.de/glossar/negative-keywords/" />
@@ -16,7 +18,7 @@
   <meta property="og:title" content="Negative Keywords bei Amazon PPC: Definition, Strategie, Best Practices" />
   <meta property="og:description" content="Negative Keywords bei Amazon PPC einfach erklärt: Was sie sind, wie man sie findet und wie man ACOS damit senkt." />
   <meta property="og:url" content="https://bidwolf.de/glossar/negative-keywords/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Negative Keywords bei Amazon PPC: Definition, Strategie, Best Practices" />
   <meta name="twitter:description" content="Negative Keywords bei Amazon PPC einfach erklärt: Was sie sind, wie man sie findet und wie man ACOS damit senkt." />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -77,7 +79,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -85,17 +87,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -119,7 +120,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -139,15 +140,9 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · Targeting · Optimierung
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           Negative Keywords. <span class="arrow">↗</span>
         </h1>
@@ -160,6 +155,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -197,7 +193,7 @@
 
           <h2>Warum Negative Keywords so wichtig sind</h2>
 
-          <p>Ein frisch aufgesetzter Account ohne Negative Keywords verschwendet typischerweise 20 bis 40 Prozent des Budgets für Suchanfragen, die nicht konvertieren. Das ist kein hypothetisches Szenario, sondern der Regelfall, wenn Search Term Reports nicht regelmäßig ausgewertet werden.</p>
+          <p>Ein frisch aufgesetzter Account ohne Negative Keywords verschwendet typischerweise 20 bis 40% des Budgets für Suchanfragen, die nicht konvertieren. Das ist kein hypothetisches Szenario, sondern der Regelfall, wenn Search Term Reports nicht regelmäßig ausgewertet werden.</p>
 
           <p>Negative Keywords lösen zwei Probleme gleichzeitig:</p>
           <ol>
@@ -271,12 +267,11 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">Dein Budget geht für Klicks drauf, die nie konvertieren? <span class="arrow">↗</span></h2>
-      <p class="lead reveal" style="--reveal-delay: 0.12s;">Im Account-Audit schaue ich mir Search Term Reports und Negative-Keywords-Struktur an und zeige Dir, wo das Budget sinnlos verbrennt.</p>
+      <p class="lead reveal" style="--reveal-delay: 0.12s;">Im Account-Audit schaue ich mir Search Term Reports und Negative-Keywords-Struktur an und zeige dir, wo das Budget sinnlos verbrennt.</p>
       <div class="kontakt-grid reveal" style="--reveal-delay: 0.18s; max-width: 720px; margin: 48px auto 0;">
         <a class="kontakt-card kontakt-card-primary" href="../../kontakt.html#termin">
           <div class="k-icon">
@@ -310,7 +305,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -327,6 +322,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -342,6 +338,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -374,26 +371,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>

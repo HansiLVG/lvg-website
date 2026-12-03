@@ -1,6 +1,8 @@
 ﻿<!doctype html>
 <html lang="de-DE">
 <head>
+  <!-- Dunkelmodus vor dem ersten Paint setzen (Standard ist hell) -->
+  <script>(function(){try{if(localStorage.getItem('bidwolf-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
@@ -16,7 +18,7 @@
   <meta property="og:title" content="Bid Strategy bei Amazon PPC erklärt" />
   <meta property="og:description" content="Down only, Up and down und Fixed Bids im Vergleich. Welche Bid Strategy passt zu welcher Kampagne?" />
   <meta property="og:url" content="https://bidwolf.de/glossar/bid-strategy/" />
-  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta property="og:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -24,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bid Strategy bei Amazon PPC erklärt" />
   <meta name="twitter:description" content="Down only, Up and down und Fixed Bids im Vergleich. Welche Bid Strategy passt zu welcher Kampagne?" />
-  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=1" />
+  <meta name="twitter:image" content="https://bidwolf.de/assets/og-image.png?v=2" />
 
-  <link rel="icon" href="/favicon.ico?v=5" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=5" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-favicon.svg?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="../../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -76,7 +78,7 @@
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/amazon-ppc-audit/" role="menuitem"><strong>Account-Audit</strong><small>Diagnose in 48 Stunden</small></a>
-            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Vollständiger Neuaufbau</small></a>
+            <a href="/amazon-ppc-strategie/" role="menuitem"><strong>Strategie-Aufbau</strong><small>Neuaufbau von Grund auf</small></a>
             <a href="/amazon-ppc-management/" role="menuitem"><strong>Kampagnenmanagement</strong><small>Laufende Betreuung</small></a>
             <a href="/amazon-seo/" role="menuitem"><strong>Amazon SEO</strong><small>Listing-Optimierung</small></a>
           </div>
@@ -84,17 +86,16 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <div class="nav-group">
-          <a href="#" class="nav-group-trigger active">
+          <a href="/rechner/" class="nav-group-trigger active">
             Ressourcen
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown" role="menu">
             <a href="/blog/" role="menuitem"><strong>Blog</strong><small>Amazon PPC Artikel</small></a>
-            <a href="#" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
+            <a href="/glossar/" role="menuitem" class="active"><strong>Glossar</strong><small>PPC-Begriffe erklärt</small></a>
             <a href="/rechner/" role="menuitem"><strong>Rechner</strong><small>ACOS, Bid, Budget</small></a>
           </div>
         </div>
-      
         <a href="/faq.html">FAQ</a>
       </div>
       <div class="nav-right">
@@ -118,7 +119,7 @@
         <a href="/preise/">Preise</a>
         <a href="/ueber-mich.html">Über mich</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="active">Glossar</a>
+        <a href="/glossar/" class="active">Glossar</a>
         <a href="/rechner/">Rechner</a>
         <a href="/faq.html">FAQ</a>
         <a href="/kontakt.html">Kontakt</a>
@@ -138,15 +139,9 @@
   </div>
 
   <!-- ═══════════ SUB-HERO ═══════════ -->
-  <header class="sub-hero sub-hero-shader">
-    <canvas id="gradient-canvas-sub" data-transition-in></canvas>
-    <div class="sub-hero-fade"></div>
+  <header class="sub-hero">
     <div class="wrap">
       <div class="hero-inner">
-        <span class="badge reveal" style="--reveal-delay: 0s;">
-          <span class="dot"></span>
-          Glossar · Kampagnensteuerung · Gebote
-        </span>
         <h1 class="reveal" style="--reveal-delay: 0.06s;">
           Bid Strategy. <span class="arrow">↗</span>
         </h1>
@@ -159,6 +154,7 @@
         </div>
       </div>
     </div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
   <!-- ═══════════ ARTIKEL ═══════════ -->
@@ -187,22 +183,22 @@
 
           <h2>Die drei Optionen im Vergleich</h2>
 
-          <p><strong>Dynamic Bids — down only</strong><br />
+          <p><strong>Dynamic Bids (down only)</strong><br />
           Amazon senkt dein Gebot, wenn ein Klick unwahrscheinlich zur Conversion führt. Anheben ist nicht möglich. Das ist die defensive Variante und der Standard für neue Kampagnen ohne Daten-Basis.</p>
 
-          <p><strong>Dynamic Bids — up and down</strong><br />
-          Amazon darf dein Gebot um bis zu 100 Prozent erhöhen (auf Top-of-Search-Placements) oder um bis zu 50 Prozent auf anderen Placements. Bei niedriger Conversion-Wahrscheinlichkeit wird gesenkt. Gut für Kampagnen, die nachweislich profitabel laufen.</p>
+          <p><strong>Dynamic Bids (up and down)</strong><br />
+          Amazon darf dein Gebot um bis zu 100% erhöhen (auf Top-of-Search-Placements) oder um bis zu 50% auf anderen Placements. Bei niedriger Conversion-Wahrscheinlichkeit wird gesenkt. Gut für Kampagnen, die nachweislich profitabel laufen.</p>
 
           <p><strong>Fixed Bids</strong><br />
-          Dein Gebot bleibt exakt so, wie du es eingestellt hast. Keine Anpassung durch Amazon. Maximale Kontrolle, ideal für saubere Test-Setups.</p>
+          Dein Gebot bleibt exakt so, wie du es eingestellt hast. Keine Anpassung durch Amazon. Maximale Kontrolle, ideal für kontrollierte Tests.</p>
 
           <div class="highlight-box">
             <p><strong>Rechenbeispiel: Up and down</strong></p>
-            <p style="margin-top: 8px;">Du setzt ein Gebot von 0,50 EUR. Bei Up and down kann Amazon daraus machen:</p>
+            <p style="margin-top: 8px;">Du setzt ein Gebot von 0,50 €. Bei Up and down kann Amazon daraus machen:</p>
             <ul style="margin-top: 8px;">
-              <li>Top of Search, hohe Conversion-Wahrscheinlichkeit: bis zu 1,00 EUR (+100 Prozent)</li>
-              <li>Product Pages, hohe Conversion-Wahrscheinlichkeit: bis zu 0,75 EUR (+50 Prozent)</li>
-              <li>Beliebiges Placement, niedrige Conversion-Wahrscheinlichkeit: zum Beispiel 0,30 EUR</li>
+              <li>Top of Search, hohe Conversion-Wahrscheinlichkeit: bis zu 1,00 € (+100%)</li>
+              <li>Product Pages, hohe Conversion-Wahrscheinlichkeit: bis zu 0,75 € (+50%)</li>
+              <li>Beliebiges Placement, niedrige Conversion-Wahrscheinlichkeit: zum Beispiel 0,30 €</li>
             </ul>
             <p style="margin-top: 8px; color: var(--text-muted);">Dein durchschnittlicher CPC kann also deutlich vom Basisgebot abweichen.</p>
           </div>
@@ -213,9 +209,9 @@
 
           <p><strong>Wechsel zu Up and down, wenn Daten da sind.</strong> Sobald eine Kampagne 50 oder mehr Conversions hat und der ACOS unter deinem Ziel liegt, ist Up and down einen Test wert. Du nutzt dann Amazons Algorithmus, um profitable Klicks aggressiver zu sichern.</p>
 
-          <p><strong>Fixed Bids für Tests.</strong> Wenn du ein neues Keyword-Set oder ein neues Produkt testest, gibt dir Fixed Bids saubere CPC-Werte ohne Algorithmus-Verzerrung.</p>
+          <p><strong>Fixed Bids für Tests.</strong> Wenn du ein neues Keyword-Set oder ein neues Produkt testest, gibt dir Fixed Bids vergleichbare CPC-Werte ohne Algorithmus-Verzerrung.</p>
 
-          <p><strong>Top-of-Search Placement Modifier separat steuern.</strong> Der Placement Modifier (zum Beispiel +50 Prozent auf Top of Search) wirkt zusätzlich zur Bid Strategy. Bei Up and down kannst du also doppelte Erhöhungen bekommen. Rechne das durch, bevor du beides hochziehst.</p>
+          <p><strong>Top-of-Search Placement Modifier separat steuern.</strong> Der Placement Modifier (zum Beispiel +50% auf Top of Search) wirkt zusätzlich zur Bid Strategy. Bei Up and down kannst du also doppelte Erhöhungen bekommen. Rechne das durch, bevor du beides hochziehst.</p>
 
           <h2>Häufige Fehler</h2>
 
@@ -223,7 +219,7 @@
 
           <p><strong>Fixed Bids ohne Monitoring.</strong> Fixed Bids geben Kontrolle, aber keine Automatik. Wenn du das Setup einmal aufsetzt und nicht mehr ansiehst, verpasst du Reaktionen auf Marktveränderungen.</p>
 
-          <p><strong>Bid Strategy mit Placement Modifier verwechseln.</strong> Beides beeinflusst dein effektives Gebot, aber unabhängig voneinander. Ein +100 Prozent Placement Modifier auf Top of Search plus Up and down kann dein Gebot vervierfachen.</p>
+          <p><strong>Bid Strategy mit Placement Modifier verwechseln.</strong> Beides beeinflusst dein effektives Gebot, aber unabhängig voneinander. Ein +100% Placement Modifier auf Top of Search plus Up and down kann dein Gebot vervierfachen.</p>
 
           <p><strong>Alle Kampagnen mit derselben Strategie.</strong> Eine Brand-Defense-Kampagne hat andere Anforderungen als eine Discovery-Auto-Kampagne. Eine einheitliche Bid Strategy für alles ist eine vergebene Chance.</p>
 
@@ -247,8 +243,7 @@
 
   <!-- ═══════════ FINAL CTA ═══════════ -->
   <section class="final-cta" id="kontakt">
-    <canvas id="gradient-canvas-cta" data-transition-in></canvas>
-    <div class="cta-fade"></div>
+    <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
       <span class="eyebrow reveal">Audit</span>
       <h2 class="reveal" style="--reveal-delay: 0.06s;">Nicht sicher, welche Bid Strategy für welche Kampagne passt? <span class="arrow">↗</span></h2>
@@ -288,7 +283,7 @@
       <div class="trust reveal" style="--reveal-delay: 0.24s;">
         <span>Amazon Ads Certified</span>
         <span>Direkter Kontakt</span>
-        <span>Kein Lock-in</span>
+        <span>Danach monatlich kündbar</span>
       </div>
     </div>
   </section>
@@ -305,6 +300,7 @@
             <li><a href="/amazon-ppc-strategie/">Strategie-Aufbau</a></li>
             <li><a href="/amazon-ppc-management/">Kampagnen-Management</a></li>
             <li><a href="/amazon-seo/">Amazon SEO</a></li>
+            <li><a href="/amazon-ppc-agentur-wechseln/">Agentur wechseln</a></li>
           </ul>
         </div>
         <div class="seo-footer-col">
@@ -320,6 +316,7 @@
           <h3>Über</h3>
           <ul>
             <li><a href="/ueber-mich.html">Über mich</a></li>
+            <li><a href="/nachweise/">Nachweise</a></li>
             <li><a href="/preise/">Preise</a></li>
             <li><a href="/kontakt.html">Kontakt</a></li>
           </ul>
@@ -352,26 +349,6 @@
   </footer>
 
   <!-- ═══════════ SCRIPTS ═══════════ -->
-  <script src="../../assets/whatamesh.js" defer></script>
-  <script>
-    window.addEventListener('DOMContentLoaded', function () {
-      var staticBg =
-        "radial-gradient(ellipse 70% 50% at 28% 28%, rgba(34,197,94,0.42), transparent 60%)," +
-        "radial-gradient(ellipse 60% 50% at 82% 60%, rgba(30,64,175,0.48), transparent 60%)," +
-        "radial-gradient(ellipse 60% 55% at 60% 92%, rgba(107,33,168,0.42), transparent 60%)," +
-        "#0f172a";
-      ['gradient-canvas-sub', 'gradient-canvas-cta'].forEach(function (id) {
-        var canvas = document.getElementById(id);
-        if (canvas) canvas.style.background = staticBg;
-        try {
-          if (typeof Gradient !== 'undefined' && canvas) {
-            var g = new Gradient();
-            g.initGradient('#' + id);
-          }
-        } catch (err) { console.warn('Gradient init failed for #' + id, err); }
-      });
-    });
-  </script>
   <script src="../../assets/app.js" defer></script>
 </body>
 </html>
