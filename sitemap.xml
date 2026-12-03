@@ -324,11 +324,17 @@
     <loc>https://bidwolf.de/impressum.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/legal-notice/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/legal-notice/" />
   </url>
   <url>
     <loc>https://bidwolf.de/datenschutz.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/datenschutz.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/privacy-policy/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-ppc-agentur-wechseln/</loc>
@@ -681,5 +687,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/rechner/break-even-acos/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/calculators/break-even-acos/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/calculators/break-even-acos/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/legal-notice/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/impressum.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/legal-notice/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/legal-notice/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/privacy-policy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/datenschutz.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/privacy-policy/" />
   </url>
 </urlset>
