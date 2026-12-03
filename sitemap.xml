@@ -1,19 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bidwolf.de/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/" />
   </url>
   <url>
     <loc>https://bidwolf.de/leistungen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/leistungen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/services/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-ppc-management/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-management/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-management/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-management/" />
   </url>
   <url>
     <loc>https://bidwolf.de/amazon-ppc-audit/</loc>
@@ -39,21 +48,33 @@
     <loc>https://bidwolf.de/preise/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/preise/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/pricing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/pricing/" />
   </url>
   <url>
     <loc>https://bidwolf.de/ueber-mich.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/ueber-mich.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/about/" />
   </url>
   <url>
     <loc>https://bidwolf.de/faq.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/faq/" />
   </url>
   <url>
     <loc>https://bidwolf.de/kontakt.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/kontakt.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/contact/" />
   </url>
   <url>
     <loc>https://bidwolf.de/blog/</loc>
@@ -219,5 +240,61 @@
     <loc>https://bidwolf.de/nachweise/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/services/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/leistungen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/services/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/amazon-ppc-management/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/amazon-ppc-management/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/amazon-ppc-management/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/amazon-ppc-management/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/pricing/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/preise/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/pricing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/pricing/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/about/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/ueber-mich.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/about/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/contact/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/kontakt.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/contact/" />
+  </url>
+  <url>
+    <loc>https://bidwolf.de/en/faq/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bidwolf.de/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bidwolf.de/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bidwolf.de/en/faq/" />
   </url>
 </urlset>
