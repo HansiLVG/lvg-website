@@ -50,7 +50,7 @@ Streifenpalette (in beiden Modi gleich): `--stripe-1` Rostrot `#CC4422` · `--st
 
 - **Petrol** ist die Markenfarbe: Wolf, Buttons, Links, Eyebrow-Pfeil.
 - **Warme Töne** sind Streifen und Akzentflächen. **Senf nie als Textfarbe.**
-- **Akzent-Palette** für Farbrhythmus (Kennzahlen, Leistungen): `--accent-blue`, `--accent-purple` (Name historisch, Wert Rostrot), `--accent-orange`, `--accent-amber`, je mit `-dim`/`-border`. Hell sind die Werte auf Creme als Text lesbar (WCAG AA).
+- **Akzent-Palette** für Farbrhythmus (Kennzahlen, Leistungen, Prozess-Schritte in der Folge Petrol, Orange, Blau, Rost; im Glossar steht jede Farbe für eine Kategorie, die Filter-Knöpfe sind die Legende): `--accent-blue`, `--accent-purple` (Name historisch, Wert Rostrot), `--accent-orange`, `--accent-amber`, je mit `-dim`/`-border`. Hell sind die Werte auf Creme als Text lesbar (WCAG AA).
 - **Signalfarben:** `--signal-warning` (Achtung, Geld in Gefahr), `--signal-danger` (kritisch), `--signal-caution` (Optimierungsbedarf). Petrol ist positiv.
 - Keine Hex-Werte in Seiten oder Komponenten, immer Tokens. Neue Farbe = beide Modi definieren.
 

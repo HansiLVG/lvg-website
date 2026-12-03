@@ -3754,6 +3754,25 @@ main a[href*="/glossar/"]:hover {
 .leistung-row:nth-child(3) .l-link { color: var(--accent-blue); }
 .leistung-row:nth-child(4) .l-idx,
 .leistung-row:nth-child(4) .l-link { color: var(--accent-purple); }
+/* Prozess-Schritte in derselben Folge wie die Leistungszeilen */
+.steps-grid .step-card:nth-child(2) .s-idx { color: var(--accent-orange); }
+.steps-grid .step-card:nth-child(2) .s-idx::before { background: var(--accent-orange); }
+.steps-grid .step-card:nth-child(3) .s-idx { color: var(--accent-blue); }
+.steps-grid .step-card:nth-child(3) .s-idx::before { background: var(--accent-blue); }
+.steps-grid .step-card:nth-child(4) .s-idx { color: var(--accent-purple); }
+.steps-grid .step-card:nth-child(4) .s-idx::before { background: var(--accent-purple); }
+
+/* Glossar: Farbe = Kategorie, die Filter-Knöpfe sind die Legende */
+.blog-card[data-cat],
+.filter-btn[data-filter="kennzahlen"]         { --cat: var(--accent); }
+.blog-card[data-cat="anzeigenformate"],
+.filter-btn[data-filter="anzeigenformate"]    { --cat: var(--accent-orange); }
+.blog-card[data-cat="kampagnensteuerung"],
+.filter-btn[data-filter="kampagnensteuerung"] { --cat: var(--accent-blue); }
+.blog-card[data-cat="analyse"],
+.filter-btn[data-filter="analyse"]            { --cat: var(--accent-purple); }
+.blog-card[data-cat] .blog-card-meta { color: var(--cat); }
+.filter-btn[data-filter]:not([data-filter="all"]):not(.active) { color: var(--cat); }
 
 /* Hell-/Dunkel-Schalter in der Nav (per app.js eingefügt) */
 .nav-theme-btn {
