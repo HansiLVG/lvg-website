@@ -112,6 +112,7 @@ Wiederkehrendes Motiv, gleiche Form wie der LinkedIn-Header: drei Reihen Rost, O
 
 ## Workflow-Regeln
 
+- **Eine Arbeitskopie (hart, seit 03.12.2026):** Die Website wird nur in `projects/website-main` auf Branch `main` bearbeitet. Keine Feature-Branches, keine Worktrees, keine Kopien in anderen Ordnern. `main` ist live. Alte Stände gibt es nur als Tags (`live-alt-2026-12`, `v1-final`, `archiv/*`), nie als Arbeitsgrundlage.
 - **Vorschau:** immer `localhost:3000`.
 - **Commits:** Jede inhaltliche Änderung bekommt einen eigenen Commit mit sprechender Message.
 - **Push-Zeitpunkt:** Erst am Ende eines logischen Themenblocks pushen, nicht nach jeder Einzeldatei. Ausnahme: explizites „push" oder Sessionende.
