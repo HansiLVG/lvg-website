@@ -2249,7 +2249,7 @@ section[id] { scroll-margin-top: 72px; }
 }
 .vergleich-col.vergleich-me {
   border-color: var(--accent-border);
-  border-left: 3px solid var(--accent);
+  background: var(--accent-dim);
 }
 .vergleich-head {
   font-family: var(--serif);
