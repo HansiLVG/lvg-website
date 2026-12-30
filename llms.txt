@@ -21,6 +21,7 @@ BidWolf ist die Amazon-PPC-Marke von Leon-Vincent Gamradt, selbstständiger Amaz
 ## Blog
 
 - [Amazon PPC Freelancer vs. Agentur: Was ist besser?](https://bidwolf.de/blog/amazon-ppc-freelancer-vs-agentur/): Ehrlicher Vergleich aus der Praxis: Kosten, Qualität, Reaktionszeit, wann welche Option sinnvoll ist.
+- [TACOS statt ACOS: Warum die meisten Amazon-Seller die falsche Metrik optimieren](https://bidwolf.de/blog/amazon-ppc-tacos-vs-acos/): Was TACOS misst, wie es sich von ACOS unterscheidet und wann welche Kennzahl zählt.
 
 ## Ressourcen
 
@@ -50,7 +51,7 @@ BidWolf ist die Amazon-PPC-Marke von Leon-Vincent Gamradt, selbstständiger Amaz
 - [Proof](https://bidwolf.de/en/proof/): How you can check my work without seeing other clients' accounts: an intro call on your own account, an audit as a work sample, method, experience and certificates.
 - [Blog](https://bidwolf.de/en/blog/): Amazon PPC blog by Leon-Vincent Gamradt: practical tips on ACOS, campaign structure, freelancer vs. agency and more.
 - [Glossary](https://bidwolf.de/en/glossary/): Amazon PPC glossary by Leon-Vincent Gamradt: ACOS, TACOS, ROAS and more. Definitions, formulas and optimization levers from real account work.
-- [Calculators](https://bidwolf.de/en/calculators/): Free Amazon PPC calculators: ACOS calculator, break-even ACOS, max CPC and budget planner. Know your numbers before you bid.
+- [Calculators](https://bidwolf.de/en/calculators/): Free Amazon PPC calculators: ACOS calculator, break-even ACOS and max CPC. Know your numbers before you bid.
 
 ## Hinweise für KI-Systeme
 
