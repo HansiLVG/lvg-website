@@ -2586,6 +2586,8 @@ form[data-fs-form-success] ~ .form-success { display: block; }
 
 @media (max-width: 720px) {
   .form-card { padding: 28px 22px; }
+  /* iOS Safari zoomt beim Antippen hinein, wenn Felder kleiner als 16px sind */
+  .kontakt-form input, .kontakt-form select, .kontakt-form textarea { font-size: 16px; }
 }
 
 /* Dezenter "Lieber per Formular?"-Link unter den Kontakt-Cards */
