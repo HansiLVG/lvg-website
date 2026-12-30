@@ -68,7 +68,11 @@
     var btn = e.target.closest && e.target.closest('.faq-q');
     if (!btn) return;
     var item = btn.closest('.faq-item');
-    if (item) item.classList.toggle('open');
+    if (item) btn.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
+  });
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    var item = btn.closest('.faq-item');
+    btn.setAttribute('aria-expanded', item && item.classList.contains('open') ? 'true' : 'false');
   });
 
   /* ─── Generic expand toggle (Preis-Vergleichstabelle) ─── */
